@@ -1,0 +1,13 @@
+{
+  "schema": "eog.elwha_ordered_snapshot_paths.v1",
+  "status": "FROZEN_BEFORE_ORDERED_PATH_CALCULATION",
+  "base_sha": "1a1dc403323effe691bf9baec5b0ca83fd4d1261",
+  "input_sha256": "3ffd464c3328aaf40ee07ae58941625618cf5b1836f938f7c58c5d4f5f5a5782",
+  "parent_receipt_sha256": "2915c718303a8b84900c2d9fb5161658acff0dad7b996d18cff7a453e4a379f9",
+  "design": "Reuse exactly the 18 grid/origin/section panels, 22 dates, and two fixed anchors per panel of parent receipt; reproduce parent union and individual distances first. Both anchor orientations, not upstream/downstream labels. No selection based on ordered result.",
+  "model": "Time-expanded graph: undirected edges inside each observed snapshot with parent weights, forward zero-distance edges only between identical grid cells present at consecutive observed dates. Start in first snapshot, end in last; waiting at common cells allowed; unlimited within-snapshot travel and zero-distance intersnapshot carry are explicit idealizations. No interpolation, no travel-speed calibration, no claim of actual continuity during unobserved gaps.",
+  "primary": "For each 18 x 2 orientation full series compare union lower bound U, ordered minimum D, best single snapshot S. Expect U<=D<=S. Report strict D>U and D<S at 1e-7 m, fraction of prior pooled shortcut removed (D-U)/(S-U), direction asymmetry. Retain zero differences. Per panel both directions use same anchor pair.",
+  "secondary": "For each of 378 adjacent complete-date pairs and two orientations repeat ordered comparison; retain actual gap days, including omitted incomplete dates. Compare pair pooled and best single distances to parent. No inferential p-values; nested dependent comparisons.",
+  "oracle": "Independent heap propagation of arbitrary initial costs within each snapshot vs explicit sparse layered directed graph SciPy Dijkstra. Check all full and pair orientations. Parent distances independently reproduced; stop if tolerance 1e-7 m violated. Record no feasible path as null, not zero.",
+  "limits": "Conditional geometric distance only; no fish data, flow direction, depth, duration, empirical passability, species parameter, causal dam effect or EOG-WF endpoint. Draft only."
+}
