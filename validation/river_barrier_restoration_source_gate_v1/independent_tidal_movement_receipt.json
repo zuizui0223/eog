@@ -1,0 +1,111 @@
+{
+  "schema": "eog.independent_tidal_movement_gate.receipt.v1",
+  "status": "RESERVED_CAOE_EXIT_EVENT_COMPATIBILITY_ONLY",
+  "protocol_commit": "14af4d5b0900034dea62d94f3625ed13c33069d6",
+  "discovery": "First five distinct primary source families in merged result order; TrackdAT catalogue index skipped as non-primary. Follow-up exact-title queries restricted to those families; no further candidate discovery.",
+  "roster": [
+    {
+      "order": 1,
+      "source": "https://www.fisheries.noaa.gov/inport/item/18067",
+      "name": "NOAA fish-friendly tide gates",
+      "status": "not qualified",
+      "reason": "Independent minute sensor data and flow/gate state documented; no linked individual movement or passage-event table identified in this logger release."
+    },
+    {
+      "order": 2,
+      "source": "https://doi.org/10.3390/ani16193014",
+      "name": "Cao'e River fishway sonar",
+      "status": "reserved first plausible, reduced endpoint only",
+      "reason": "Public supplement Dataset S1 contains fish passage and tidal-level data. 961 observed 30-minute intervals; exit-section crossings, no persistent individual IDs, entrance timestamps or individual transit time. Five fixed hydraulic simulations and assumed lag scenarios, not validated continuous access. Cannot validate individual movement or gamma."
+    },
+    {
+      "order": 3,
+      "source": "https://doi.org/10.1002/rra.3967",
+      "name": "Sea lamprey at marine–freshwater barrier",
+      "status": "not qualified for immediate public access",
+      "reason": "Tagged fish detections plus operator discharge at 10-minute resolution; raw data available on reasonable request, no open archive verified; 20–26 May discharge gap."
+    },
+    {
+      "order": 4,
+      "source": "https://lifewatch.be/imis?dasid=9221&module=dataset",
+      "name": "Den Oever telemetry",
+      "status": "embargo STOP",
+      "reason": "Animal data under moratorium until 2030-03-31."
+    },
+    {
+      "order": 5,
+      "source": "https://doi.org/10.5061/dryad.51c59zwm3",
+      "name": "Leizhou shorebird GPS",
+      "status": "not qualified",
+      "reason": "Public 16 focal individuals, 4 species, UTC fix timestamps and static habitat map from one Sentinel-2 scene; independently calibrated tidal inundation/elevation and matched water levels not supplied in inspected metadata. Do not replace reserved system on outcome."
+    }
+  ],
+  "reserved": {
+    "doi": "10.3390/ani16193014",
+    "publication_date": "2026-09-24",
+    "pmc": "PMC13663515",
+    "supplement_url": "https://www.mdpi.com/article/10.3390/ani16193014/s1",
+    "pmc_supplement_locator": "animals-16-03014-s001.zip",
+    "archive_identity_verified": false,
+    "metadata_link_retrieval": "web open inaccessible; local environment DNS unavailable for tested public data hosts; no supplementary payload requested locally",
+    "monitoring": {
+      "intervals": 961,
+      "minutes_per_interval": 30,
+      "dates": 30,
+      "effort_hours": 480.5,
+      "season_intervals": [
+        529,
+        432
+      ],
+      "season_days": [
+        21,
+        9
+      ],
+      "years": [
+        2025,
+        2026
+      ]
+    },
+    "geometry": {
+      "fishway_centerline_m": 482.5,
+      "entrance_exit_gates": "fully open during monitoring; hydraulic access varies with tide, not observed mechanical closure",
+      "source_hydraulic_scenarios": {
+        "seaward_levels_m": [
+          4.14,
+          3.8,
+          2.97,
+          1.16,
+          0.2
+        ],
+        "screening_at_seaward_level_m": 1.16,
+        "mean_entrance_depth_m": 0.55,
+        "screened_hours_per_normalized_12h_cycle": [
+          5.7,
+          6.2
+        ],
+        "simulated_local_connectivity_loss_at_m": 0.2
+      },
+      "transit_assumptions": {
+        "effective_distance_m": 530,
+        "assumed_ground_speed_m_s": [
+          0.05,
+          0.3
+        ],
+        "approximate_lag_h": [
+          0.5,
+          3
+        ]
+      }
+    },
+    "outcomes_exposed": "Published aggregate passage patterns, seasonal counts/ratios and lag sensitivity including 33.9% autumn overlap described by article. No blind discovery or novelty claim for tidal association or lag sensitivity.",
+    "blockers": [
+      "Actual supplement schema and timestamp time zone/datum not verified; environmental and count columns may be mixed.",
+      "Need independent time-series access classification and lag bounds; hydraulic screening not necessary biological threshold, five stationary simulations do not prove continuous access.",
+      "Prior entry and residence in pools, re-crossing and detection identity unresolved; no individual trajectory or measured mobility threshold. For missing past windows, retain unknown rather than closed."
+    ]
+  },
+  "raw_response_files_opened": 0,
+  "raw_response_rows_parsed": 0,
+  "ecological_scores": 0,
+  "decision": "Narrow to a retrospective exit-event compatibility audit conditional on independent entrance screen and transit assumptions. No candidate presently fully qualifies for biological gamma or full-trajectory validation. Keep EOG-WF 3/31/3 unchanged."
+}

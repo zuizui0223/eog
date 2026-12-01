@@ -1,0 +1,15 @@
+{
+  "schema": "eog.independent_tidal_movement_gate.v1",
+  "status": "FROZEN_BEFORE_SOURCE_DISCOVERY",
+  "base_sha": "5e2942fff7c7448b45843a564edcd0ec62ed80fc",
+  "scope": "Separate retrospective biological synchronization qualification; not a fourth EOG-WF endpoint. No reuse of sealed McKee 2h, no Elwha fish response or previous EOG-WF scores. No outcome-based candidate selection.",
+  "search_queries": [
+    "fish acoustic telemetry tidal gate fish passage timestamp gate opening water level data repository",
+    "animal GPS tidal flat movements tide water level individual timestamps Dryad data shorebird tidal habitat"
+  ],
+  "selection": "Review first five distinct primary study/data families in merged search order (or all if fewer); reserve first whose metadata supports individually time-stamped locations or passage detections, independent time-varying environmental access, linkable time/space reference and public data provenance. If none fully qualified, reserve first plausible and report blockers. No additional candidate replacement based on outcomes. Article aggregate outcomes may already be public; retrospective, not blind discovery.",
+  "independent_environment": "Measured gate/sluice operation records or observed water level + independently surveyed elevation/geometry; no reconstruction of availability from the same animal detections; gauge lag and vertical datum must be explicit.",
+  "endpoint": "Prospective to raw response inspection: conditional necessary access and timing windows for observed movement events, plus a static all-times baseline. Biological observations are positive witnesses, not absence. Compare envelope size as well as compatibility; no efficacy or causal claim. If only point detections and no identified movement, limit to access at detection or paired transition compatibility; no fabricated trajectory.",
+  "access": "Metadata only in this gate. No raw individual response files or post data opened. Do not retry earlier denied source or request sealed EOG-WF response. If exact metadata or file acquisition is blocked, save concrete intake contract and stop before scoring.",
+  "report": "Ranked roster, source identifiers and independent-environment requirements, candidate reservation/STOP, no inferred empirical result."
+}

@@ -1,0 +1,10 @@
+{
+  "status": "OFFLINE_INTERVAL_SOFTWARE_TEST_ONLY",
+  "ternary_registries": 243,
+  "bin_lag_cases": 2187,
+  "independent_support_comparisons": 4374,
+  "canonical_witnesses": 3,
+  "mismatches": 0,
+  "observed_response_rows": 0,
+  "biological_scores": 0
+}

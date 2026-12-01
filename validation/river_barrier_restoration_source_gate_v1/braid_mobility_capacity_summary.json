@@ -1,0 +1,215 @@
+{
+  "scope": "Conditional geometry capacity only; no fish or measured temporal persistence.",
+  "input_sha256": "3ffd464c3328aaf40ee07ae58941625618cf5b1836f938f7c58c5d4f5f5a5782",
+  "pooling_sha256": "2915c718303a8b84900c2d9fb5161658acff0dad7b996d18cff7a453e4a379f9",
+  "ordered_sha256": "599f7f7d84036895487a80cd48f6139004da2dfa8ef912d6fc19b06044e26d7d",
+  "result_sha256": "edb834c2639c229067232beba04dfddb0111f5064284bbcf2294c70a1f30d689",
+  "runner_sha256": "0de8ab057597e7b0707bec8a2a0de8ff60d9ea694660e0134c8dc9e60b59ee51",
+  "total_days": 5923,
+  "checks": {
+    "parent_distances": 468,
+    "independent_endpoint_and_ratio_decisions": 1152,
+    "mismatches": 0
+  },
+  "n": 144,
+  "ratios": [
+    1.0,
+    1.25,
+    1.5,
+    2.0,
+    3.0,
+    4.0
+  ],
+  "schedules": {
+    "midpoint": {
+      "n": 36,
+      "capacity_m_day_min_med_max": [
+        0.717950070723095,
+        1.423122449016618,
+        1.8518497987138651
+      ],
+      "ratio_to_pooled_min_med_max": [
+        1.2464881578819282,
+        1.3201466198853182,
+        1.4993160478561876
+      ],
+      "ratio_to_ordered_min_med_max": [
+        1.1170821656927994,
+        1.2037304173831616,
+        1.4068802189753449
+      ],
+      "above_static_single": 36,
+      "below_static_single": 0,
+      "ratio_feasible_counts": [
+        0,
+        1,
+        36,
+        36,
+        36,
+        36
+      ],
+      "direction_nonoverlap": 17,
+      "direction_relative_difference_min_med_max": [
+        0.0,
+        0.012679809388403296,
+        0.07771499235697266
+      ]
+    },
+    "left": {
+      "n": 36,
+      "capacity_m_day_min_med_max": [
+        0.7072556790207315,
+        1.3955498123609058,
+        1.8713401907951415
+      ],
+      "ratio_to_pooled_min_med_max": [
+        1.2305076485596527,
+        1.3127062641265068,
+        1.5093380496918667
+      ],
+      "ratio_to_ordered_min_med_max": [
+        1.1062208962807771,
+        1.1831683589703303,
+        1.4285361962906766
+      ],
+      "above_static_single": 36,
+      "below_static_single": 0,
+      "ratio_feasible_counts": [
+        0,
+        2,
+        35,
+        36,
+        36,
+        36
+      ],
+      "direction_nonoverlap": 17,
+      "direction_relative_difference_min_med_max": [
+        0.0,
+        0.030758162649900056,
+        0.06060269304143273
+      ]
+    },
+    "right": {
+      "n": 36,
+      "capacity_m_day_min_med_max": [
+        0.7058823152985485,
+        1.4077848932431842,
+        1.8453151955557932
+      ],
+      "ratio_to_pooled_min_med_max": [
+        1.247166838788385,
+        1.3057823383217104,
+        1.4894200120483698
+      ],
+      "ratio_to_ordered_min_med_max": [
+        1.0972090492136426,
+        1.1894615391108525,
+        1.3497471504767102
+      ],
+      "above_static_single": 36,
+      "below_static_single": 0,
+      "ratio_feasible_counts": [
+        0,
+        2,
+        36,
+        36,
+        36,
+        36
+      ],
+      "direction_nonoverlap": 18,
+      "direction_relative_difference_min_med_max": [
+        0.00034415066775750347,
+        0.02563148638819579,
+        0.06684184535974724
+      ]
+    },
+    "uniform": {
+      "n": 36,
+      "capacity_m_day_min_med_max": [
+        0.668580254331083,
+        1.4729850395674757,
+        1.8444236019805902
+      ],
+      "ratio_to_pooled_min_med_max": [
+        1.2238713408692241,
+        1.3201697881201746,
+        1.5725288381109719
+      ],
+      "ratio_to_ordered_min_med_max": [
+        1.0988783646462115,
+        1.2000553225195705,
+        1.4893793029134195
+      ],
+      "above_static_single": 36,
+      "below_static_single": 0,
+      "ratio_feasible_counts": [
+        0,
+        6,
+        32,
+        36,
+        36,
+        36
+      ],
+      "direction_nonoverlap": 11,
+      "direction_relative_difference_min_med_max": [
+        0.0,
+        0.017573702413640535,
+        0.11111321669026464
+      ]
+    }
+  },
+  "timing_sensitivity": {
+    "nonoverlap_any_schedule": 36,
+    "max_min_capacity_ratio_min_med_max": [
+      1.013225292172055,
+      1.0447856339541672,
+      1.125441693773514
+    ],
+    "possible_at_ratios": [
+      0,
+      8,
+      36,
+      36,
+      36,
+      36
+    ],
+    "all_schedules_at_ratios": [
+      0,
+      0,
+      32,
+      36,
+      36,
+      36
+    ]
+  },
+  "midpoint_by_section": {
+    "LR": {
+      "n": 12,
+      "ratio_min_med_max": [
+        1.2887560862172194,
+        1.3421812971195402,
+        1.4392091539062117
+      ],
+      "above_static_single": 12
+    },
+    "MR": {
+      "n": 12,
+      "ratio_min_med_max": [
+        1.2464881578819282,
+        1.2917546657244736,
+        1.3147259610295623
+      ],
+      "above_static_single": 12
+    },
+    "CR": {
+      "n": 12,
+      "ratio_min_med_max": [
+        1.3096615549126565,
+        1.3416545035828267,
+        1.4993160478561876
+      ],
+      "above_static_single": 12
+    }
+  },
+  "max_relative_bracket_width": 9.96000720646546e-06
+}

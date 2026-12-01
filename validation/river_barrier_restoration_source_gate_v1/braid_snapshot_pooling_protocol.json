@@ -1,0 +1,36 @@
+{
+  "schema": "eog.elwha_braid_snapshot_pooling.v1",
+  "status": "FROZEN_BEFORE_NETWORK_SCORING_AFTER_UPLOAD_SCHEMA_INSPECTION",
+  "base_sha": "f69358dcec7a49d2928407b03c791e332e60b2bb",
+  "input": {
+    "file": "Elwha_River_braids_2006_to_2022.zip",
+    "sha256": "3ffd464c3328aaf40ee07ae58941625618cf5b1836f938f7c58c5d4f5f5a5782",
+    "provenance": "user-uploaded archive matching official DOI 10.5066/P13RXGHA metadata; publisher checksum not independently verified",
+    "crs": 6339
+  },
+  "scope": "Exploratory physical geometry audit; no fish records, causal restoration effect, survey crosswalk or demographic calibration. Frozen EOG-WF 3/31/3 unchanged.",
+  "dates": "Use intersection of dates with all three sections. Metadata typo 200800813 -> 20080813 per filename. Preserve missing dates.",
+  "graph": {
+    "scales_m": [
+      20,
+      40,
+      80
+    ],
+    "origins_fraction": [
+      [
+        0,
+        0
+      ],
+      [
+        0.5,
+        0.5
+      ]
+    ],
+    "construction": "Densify each segment to intervals <= grid/4. Floor coordinates to grid cells with origin fraction; consecutive distinct cells receive undirected edges, weights grid times Euclidean index distance. No adjacency-only edges or connections between separate multipart parts. Same-cell identification is a modeling assumption."
+  },
+  "anchors": "Select farthest Euclidean pair of cells common to all complete dates, ties lexicographic; independent of path costs. Fewer than two common cells unresolved. Same anchors within panel, may vary across representations.",
+  "primary": "Compare all-date edge union shortest path with shortest finite same-date path. Union-only if all same-date paths unavailable; strict shortcut if union shorter by >1e-7 m. Ties not interpreted as false paths. Record each same-date distance and selected union path common-date support. No trajectory-time claim.",
+  "secondary": "Consecutive complete-date pairs, same anchors; compare pair-union shortest path against best of two snapshots. No interpolation.",
+  "checks": "ZIP caps/CRC/sidecar/CRS/schema/feature validity; coverage/date checks; actual versus recorded length diagnostic; union distance never exceeds a finite same-date distance; strict shortcut has no date containing every selected edge.",
+  "stop": "No fish movement, absence, conservation efficacy or new empirical EOG-WF endpoint. No main merge."
+}

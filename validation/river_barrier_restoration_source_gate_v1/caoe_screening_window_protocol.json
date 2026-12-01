@@ -1,0 +1,9 @@
+{
+  "schema": "eog.caoe_screening_window_identifiability.v1",
+  "status": "FROZEN_BEFORE_CONDITIONAL_CALCULATION",
+  "source": "https://doi.org/10.3390/ani16193014",
+  "input": "Published normalized 12-hour cycle, screening duration endpoints 5.7 and 6.2 h, approximate assumed transit range 0.5–3 h. No individual outcome rows. Window location and continuity unknown; explicitly hypothetical one contiguous periodic interval anchored at arbitrary phase zero. Not the observed hydraulic sequence.",
+  "estimand": "For any fixed lag tau, exit support A shifted by tau. Across lag worlds [0.5,3], compute union (some lag) and intersection (every fixed lag, at same exit phase). On circular time interval, under one contiguous entry window, exact durations; compare static full-cycle coverage. Show boundary and independent one-minute tick arithmetic using integer minute grid with exact half-open endpoints and all inclusive integer lags 30..180. Tick grid is verification of these particular integer inputs, not true biological time resolution.",
+  "limitations": "Screening threshold not a hard necessary fish barrier; lag bounds approximate hypotheses not measured; residence/re-crossing can exceed them; periodic 12h not actual tide duration; not a gamma estimate, causal effect, or raw response score. No claims of a particular tidal phase, because start phase arbitrary. All lag worlds support at same instant != each lag has some possible instant in an observation bin.",
+  "next_gate": "Only after verified supplement and environmental/response split, compute observed chronological candidate exit sets including missing-data uncertainty. Freeze tide timestamps/datum, physical screening and lag worlds before evaluating count bins. Compare support coverage and incompatibility; no treating zero counts as absence."
+}

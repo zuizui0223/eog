@@ -1,0 +1,109 @@
+{
+  "checks": {
+    "parent_brackets": 144,
+    "no_perturbation": 792,
+    "global_scaling": 72,
+    "full_dp_recomputation": 216,
+    "independent_heap": 72
+  },
+  "perturbations": {
+    "0.5": {
+      "n": 792,
+      "increases": 253,
+      "decreases": 539,
+      "unchanged": 0,
+      "relative_change_min_med_max": [
+        -0.0514356721253274,
+        -0.0056478403325569415,
+        0.059849554505461366
+      ],
+      "worst_change_per_orientation_min_med_max": [
+        -0.004111040474676919,
+        0.014006709833475295,
+        0.059849554505461366
+      ],
+      "adverse_windows_per_orientation_min_med_max": [
+        0.0,
+        4.5,
+        21.0
+      ],
+      "orientations_any_increase": 30,
+      "maximizing_dates": {
+        "20130831": 3,
+        "20121224": 4,
+        "20121108": 5,
+        "20200909": 1,
+        "20090827": 3,
+        "20220309": 2,
+        "20060625": 5,
+        "20210908": 2,
+        "20171212": 1,
+        "20220912": 3,
+        "20150303": 1,
+        "20180905": 2,
+        "20130213": 4
+      }
+    },
+    "0.0": {
+      "n": 792,
+      "increases": 208,
+      "decreases": 584,
+      "unchanged": 0,
+      "relative_change_min_med_max": [
+        -0.06756004440774299,
+        -0.011372753597114815,
+        0.051643119067755316
+      ],
+      "worst_change_per_orientation_min_med_max": [
+        -0.008188418031403022,
+        0.01863052070646609,
+        0.051643119067755316
+      ],
+      "adverse_windows_per_orientation_min_med_max": [
+        0.0,
+        4.0,
+        17.0
+      ],
+      "orientations_any_increase": 27,
+      "maximizing_dates": {
+        "20220309": 3,
+        "20080813": 3,
+        "20121224": 4,
+        "20160930": 2,
+        "20190903": 2,
+        "20200909": 1,
+        "20090827": 3,
+        "20060625": 4,
+        "20130831": 3,
+        "20150303": 2,
+        "20180905": 1,
+        "20121108": 1,
+        "20220912": 2,
+        "20160111": 2,
+        "20130213": 3
+      }
+    }
+  },
+  "normalized_capacity": [
+    {
+      "ratio": 1.25,
+      "possible": 7,
+      "robust": 0
+    },
+    {
+      "ratio": 1.5,
+      "possible": 36,
+      "robust": 36
+    },
+    {
+      "ratio": 2.0,
+      "possible": 36,
+      "robust": 36
+    }
+  ],
+  "synchronization_ratio_min_med_max": [
+    1.1170847501359977,
+    1.203732761574561,
+    1.4068831264957484
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "eog.caoe_supplement_intake.receipt.v1",
+  "status": "HOLD_ACCESS_VERIFIED",
+  "protocol_commit": "071b949afc32811ded4cb8f0082bd8e061fd0337",
+  "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13663515/supplementaryFiles",
+  "doi": "10.3390/ani16193014",
+  "local": {
+    "attempts": 1,
+    "error_type": "URLError",
+    "diagnostic": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "ci": {
+    "head_sha": "2f9406e01e9ae0120359b54d1bbd469e20bb9480",
+    "run_id": 46664670296,
+    "job_id": 142703233409,
+    "artifact_id": 15496626451,
+    "artifact_bytes": 376,
+    "artifact_sha256": "1941711e7e969a77f37379872ec39facaac5282722562c6a591a8133507be8f1",
+    "verified_download": true,
+    "receipt": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13663515/supplementaryFiles",
+      "requests": 1,
+      "response_rows_parsed": 0,
+      "response_access_authorized": false,
+      "scores": 0,
+      "status": "HOLD_REQUEST_OR_ARCHIVE",
+      "error_type": "HTTPError",
+      "http_error_code": 503
+    }
+  },
+  "decision": "One local DNS failure and one CI HTTP503 on this endpoint. No actual archive or response obtained. Do not treat green CI as successful retrieval. No further automatic requests; no alternate candidate. Source HOLD retained."
+}

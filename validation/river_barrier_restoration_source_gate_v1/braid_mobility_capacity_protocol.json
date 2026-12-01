@@ -1,0 +1,21 @@
+{
+  "schema": "eog.elwha_mobility_capacity.v1",
+  "status": "FROZEN_BEFORE_CAPACITY_SCORING",
+  "base_sha": "52a35000d4fa6f75a44637b5f91c28bc11c1d021",
+  "input_sha256": "3ffd464c3328aaf40ee07ae58941625618cf5b1836f938f7c58c5d4f5f5a5782",
+  "pooling_sha256": "2915c718303a8b84900c2d9fb5161658acff0dad7b996d18cff7a453e4a379f9",
+  "ordered_sha256": "599f7f7d84036895487a80cd48f6139004da2dfa8ef912d6fc19b06044e26d7d",
+  "parent_runner_sha256": "40b95c53f31f1a938d6a80cfe01b5491024eaa3a2015f9888eddc51a3d0e5e05",
+  "design": "Reuse all 18 parent panels, 22 complete dates and fixed anchor pairs. Both orientations. Check parent graph and distances before scoring. No anchor or panel selection.",
+  "estimand": "Minimum hypothetical distance capacity v (m/day) such that one trajectory can cross from source at first date to target at last date. Within snapshot i, distance at most v*w_i, via same-cell carry between consecutive snapshots; can wait. A snapshot graph is treated as stationary over its allocated duration, NOT a measured persistence statement.",
+  "schedules": {
+    "midpoint": "Half adjacent observed gaps per snapshot, half gap at either endpoint; primary",
+    "left": "Gap to next date allocated to earlier snapshot; last duration zero",
+    "right": "Gap since prior date allocated to later snapshot; first duration zero",
+    "uniform": "Total span divided equally among all 22 snapshots; timing counterfactual, not observed gap schedule"
+  },
+  "computation": "For fixed v, successive truncated multi-source graph distances propagate reachable cell sets. Monotone bisection, infeasible lower and feasible upper; start zero, upper=max over finite single-snapshot v needed at positive-duration snapshots, safe loose upper with factor 2. Stop relative bracket width <=1e-5 of pooled benchmark U/T; max 60 steps. Conservative numeric edge-distance tolerance 1e-9 m; interval is numerical, not a statistical CI or exact real arithmetic proof.",
+  "benchmarks": "Pooled U/T and ordered distance D/T are lower bounds in declared model. Static best-single S/T allows entire span on one selected observed graph and is NOT a bound for temporal feasibility. Report min/median/max ratios using midpoint of final bracket, count strict differences with nonoverlapping brackets. Report feasibility at normalized capacity 1,1.25,1.5,2,3,4 times U/T. Compare orientations within a schedule and timing allocations within panel/orientation; report no p-values.",
+  "validation": "Independent Python heap-based truncated search verifies both bracket endpoints and frozen ratio decisions against SciPy sparse min-only Dijkstra. Test artificial path and disjoint carry witness. Reproduce parent full pooled, single and ordered distances for all panels. Fail closed on discrepancy. Zero-duration layers allow waiting but not positive-length movement.",
+  "limits": "Exploratory physical geometry, not observed movement, fish swimming speeds, causal dam removal, response data, historical interpolation validation or temporal persistence. Dependent sensitivity panels. No fourth EOG-WF endpoint; 3/31/3 unchanged. Draft only."
+}

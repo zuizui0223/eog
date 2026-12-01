@@ -1,0 +1,39 @@
+name: EOG Caoe supplement manifest only
+on:
+  pull_request:
+    types: [synchronize]
+    paths:
+      - ".github/workflows/eog-caoe-supplement-intake.yml"
+      - "validation/river_barrier_restoration_source_gate_v1/caoe_supplement_intake.py"
+      - "validation/river_barrier_restoration_source_gate_v1/caoe_supplement_intake_protocol.json"
+permissions:
+  contents: read
+jobs:
+  archive-manifest:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Offline safety fixtures
+        run: python validation/river_barrier_restoration_source_gate_v1/caoe_supplement_intake.py --self-test
+      - name: Exactly one official supplementary archive request on enable commit
+        run: |
+          if [ "$(git log -1 --format=%s)" != "Enable one-shot Caoe Europe PMC supplement manifest" ]; then
+            echo "SKIP_NOT_ENABLE_COMMIT"
+            exit 0
+          fi
+          python validation/river_barrier_restoration_source_gate_v1/caoe_supplement_intake.py --output caoe_manifest_receipt.json
+      - name: Archive manifest only
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: caoe-supplement-manifest-only
+          path: caoe_manifest_receipt.json
+          if-no-files-found: ignore
+          retention-days: 30

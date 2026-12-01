@@ -1,0 +1,141 @@
+{
+  "input_sha256": "3ffd464c3328aaf40ee07ae58941625618cf5b1836f938f7c58c5d4f5f5a5782",
+  "parent_receipt_sha256": "2915c718303a8b84900c2d9fb5161658acff0dad7b996d18cff7a453e4a379f9",
+  "result_sha256": "599f7f7d84036895487a80cd48f6139004da2dfa8ef912d6fc19b06044e26d7d",
+  "runner_sha256": "40b95c53f31f1a938d6a80cfe01b5491024eaa3a2015f9888eddc51a3d0e5e05",
+  "checks": {
+    "parent_distances": 1188,
+    "ordered_layered_oracle": 792,
+    "mismatches": 0
+  },
+  "full": {
+    "n": 36,
+    "pooled_shortcut": 36,
+    "ordered_gt_pooled": 36,
+    "ordered_lt_best_single": 36,
+    "pooled_shortcut_removed_fraction_min_median_max": [
+      0.2857142857142857,
+      0.6688047989978951,
+      0.8982543201157608
+    ],
+    "penalty_pct_of_pooled_min_median_max": [
+      2.689786672083117,
+      10.447860474783754,
+      20.552339840113916
+    ],
+    "ordered_shorter_than_single_pct_min_median_max": [
+      1.3204105855692576,
+      4.063835438541048,
+      7.816259309208185
+    ],
+    "ordered_equals_best_single": 0,
+    "ordered_equals_pooled": 0
+  },
+  "pairs": {
+    "n": 756,
+    "pooled_shortcut": 730,
+    "ordered_gt_pooled": 709,
+    "ordered_lt_best_single": 468,
+    "pooled_shortcut_removed_fraction_min_median_max": [
+      0,
+      0.8651239283050962,
+      1.0000000000000777
+    ],
+    "penalty_pct_of_pooled_min_median_max": [
+      0,
+      2.175068638404376,
+      8.502277133487425
+    ],
+    "ordered_shorter_than_single_pct_min_median_max": [
+      -3.998554995501643e-14,
+      0.304295126474041,
+      5.392700846518695
+    ],
+    "ordered_equals_best_single": 288,
+    "ordered_equals_pooled": 47
+  },
+  "full_orientation_asymmetry": 18,
+  "pair_orientation_asymmetry": 297,
+  "full_orientation_difference_m_min_median_max": [
+    18.57864376269208,
+    115.14718625761316,
+    413.72583002030296
+  ],
+  "pair_gap_days_min_median_max": [
+    46,
+    204,
+    780
+  ],
+  "by_section": {
+    "LR": {
+      "n": 12,
+      "pooled_shortcut": 12,
+      "ordered_gt_pooled": 12,
+      "ordered_lt_best_single": 12,
+      "pooled_shortcut_removed_fraction_min_median_max": [
+        0.5122870751431873,
+        0.7241505498729403,
+        0.8982543201157608
+      ],
+      "penalty_pct_of_pooled_min_median_max": [
+        7.7383215849954174,
+        12.088423852603562,
+        20.552339840113916
+      ],
+      "ordered_shorter_than_single_pct_min_median_max": [
+        1.3204105855692576,
+        3.8461517287464817,
+        7.202210103949634
+      ],
+      "ordered_equals_best_single": 0,
+      "ordered_equals_pooled": 0
+    },
+    "MR": {
+      "n": 12,
+      "pooled_shortcut": 12,
+      "ordered_gt_pooled": 12,
+      "ordered_lt_best_single": 12,
+      "pooled_shortcut_removed_fraction_min_median_max": [
+        0.42819056800711813,
+        0.7109138294224353,
+        0.8693838710530617
+      ],
+      "penalty_pct_of_pooled_min_median_max": [
+        5.0554871559985575,
+        10.596519958937797,
+        13.981473866080782
+      ],
+      "ordered_shorter_than_single_pct_min_median_max": [
+        1.8095605520879838,
+        3.2706407497097176,
+        7.3602005071085905
+      ],
+      "ordered_equals_best_single": 0,
+      "ordered_equals_pooled": 0
+    },
+    "CR": {
+      "n": 12,
+      "pooled_shortcut": 12,
+      "ordered_gt_pooled": 12,
+      "ordered_lt_best_single": 12,
+      "pooled_shortcut_removed_fraction_min_median_max": [
+        0.2857142857142857,
+        0.624763932063481,
+        0.7337616473537479
+      ],
+      "penalty_pct_of_pooled_min_median_max": [
+        2.689786672083117,
+        9.140045498298175,
+        12.972913952970694
+      ],
+      "ordered_shorter_than_single_pct_min_median_max": [
+        3.116861389852632,
+        4.963000684287602,
+        7.816259309208185
+      ],
+      "ordered_equals_best_single": 0,
+      "ordered_equals_pooled": 0
+    }
+  },
+  "scope": "Exploratory physical geometry; no fish response, movement calibration or new EOG-WF endpoint."
+}
