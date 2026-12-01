@@ -1,0 +1,31 @@
+{
+  "status": "CONDITIONAL_CONTIGUOUS_SCREENING_WINDOW_ONLY",
+  "period_minutes": 720,
+  "lag_minute_range": [
+    30,
+    180
+  ],
+  "lag_worlds_on_verification_grid": 151,
+  "rows": [
+    {
+      "entry_minutes": 342,
+      "possible_exit_minutes": 492,
+      "common_exit_minutes": 192,
+      "outside_all_lags_minutes": 228,
+      "entry_fraction": 0.475,
+      "possible_fraction": 0.6833333333333333,
+      "common_fraction": 0.26666666666666666
+    },
+    {
+      "entry_minutes": 372,
+      "possible_exit_minutes": 522,
+      "common_exit_minutes": 222,
+      "outside_all_lags_minutes": 198,
+      "entry_fraction": 0.5166666666666667,
+      "possible_fraction": 0.725,
+      "common_fraction": 0.30833333333333335
+    }
+  ],
+  "raw_response_rows": 0,
+  "biological_scores": 0
+}
