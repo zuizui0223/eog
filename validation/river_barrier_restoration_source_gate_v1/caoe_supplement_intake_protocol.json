@@ -1,0 +1,19 @@
+{
+  "schema": "eog.caoe_supplement_intake.v1",
+  "status": "FROZEN_BEFORE_ARCHIVE_FETCH",
+  "base_sha": "4d4f05a19e6e6b74fb5e5e4e3ea6ea0a2a5a428c",
+  "doi": "10.3390/ani16193014",
+  "pmcid": "PMC13663515",
+  "expected_member": "animals-16-03014-s001.zip",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13663515/supplementaryFiles",
+  "provenance": "Publisher and PMC both describe Dataset S1. Europe PMC public supplementaryFiles REST route, same PMCID, not a replacement candidate.",
+  "max_local_attempts": 1,
+  "max_ci_attempts": 1,
+  "timeout_seconds": 25,
+  "compressed_limit_bytes": 67108864,
+  "uncompressed_limit_bytes": 268435456,
+  "max_entries": 1000,
+  "redirects": false,
+  "analysis": "Archive acquisition only on exact public endpoint. Inspect central-directory metadata and CRC for outer archive, identify exactly one nested publisher ZIP by basename, inspect nested member names/types/sizes/CRCs only. Compute both SHA256. No response table opened or parsed by analysis code, no raw archive committed/exported, no raw XML/CSV row printed. CRC reads compressed payload bytes, not a blinded physical file custody claim. No source identity claim based on filename alone; publisher checksum not supplied. If no nested exact member, HOLD and report manifest; no guessing file identity.",
+  "stop": "No new biological endpoint or scoring. Source clock/datum and split still required. No repeated automatic request after one enable commit. EOG-WF 3/31/3 unchanged."
+}
