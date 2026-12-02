@@ -1,0 +1,119 @@
+{
+  "schema": "eog.unified_manuscript_scope.v1",
+  "status": "PROPOSED_INTEGRATION_NOT_SUBMISSION_READY",
+  "base": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+  "source_pins": {
+    "main": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+    "dynamic_theory": "82ca3e5e12c36f82c8c366ea141c05ac947426ec",
+    "geometry_archive": "d39c1724c493da0fd23b21aeac8bd312a9d4c473"
+  },
+  "core": [
+    {
+      "id": "inverse",
+      "path": "manuscript/bam_identifiability/MANUSCRIPT_DRAFT_V4_JBI.md",
+      "blob": "54ddc7449b34ac779cb42e4ba75b16ea925b0a20",
+      "counts": [
+        0,
+        25,
+        159,
+        275,
+        565,
+        768
+      ],
+      "denominator": 768
+    },
+    {
+      "id": "target",
+      "path": "docs/bam_counterfactual_identifiability_v1_result.md",
+      "blob": "ea07459d29a723bfd4810bbb8a56305982afbb71",
+      "counts": [
+        25,
+        174,
+        636
+      ],
+      "denominator": 768,
+      "shared_truth_cases_with_inverse": true
+    },
+    {
+      "id": "universe",
+      "path": "docs/bam_ecological_expansion_margin_v1_result.md",
+      "blob": "f898f5e67cba48e0a03d0481b017734c22eb1bf0",
+      "release_counts": {
+        "A": [
+          652,
+          646,
+          34
+        ],
+        "B": [
+          705,
+          693,
+          34
+        ],
+        "M": [
+          732,
+          691,
+          34
+        ]
+      },
+      "universe_sizes": [
+        64,
+        2592,
+        "unrestricted same-G decomposition closure"
+      ]
+    },
+    {
+      "id": "dormant",
+      "path": "docs/bam_future_target_evidence_v1_result.md",
+      "blob": "529e995424ea9f5f39681b1710b5926c16107488",
+      "state_impossible": [
+        10,
+        0,
+        10
+      ],
+      "unresolved": [
+        132,
+        270,
+        68
+      ]
+    },
+    {
+      "id": "topology",
+      "path": "docs/eog_original_idea_marginal_topology_v10_result.md",
+      "blob": "15c21a6df88f76d84165e430f8d7b60832717ae0",
+      "same_masks": true,
+      "chain_retained": 0.538,
+      "star_retained": 1
+    },
+    {
+      "id": "duration",
+      "path": "validation/continuous_schedule_theory_v1/README.md",
+      "ref": "82ca3e5e12c36f82c8c366ea141c05ac947426ec",
+      "capacity": [
+        1,
+        1.5,
+        3
+      ],
+      "evidence_type": "constructed exact witness, not ecology frequency"
+    },
+    {
+      "id": "joint_evidence",
+      "path": "docs/bam_joint_uncertainty_lattice_v1_result.md",
+      "blob": "67c169251ccea18f7e60b2c8124891ca2f07b9d3",
+      "strict_interactions": 51,
+      "denominator": 387
+    }
+  ],
+  "no_new_scoring": true,
+  "no_raw_response_access": true,
+  "no_parallel_overlapping_submissions": true,
+  "eogwf": "unchanged 3/31/3; excluded from integrated claim",
+  "journal_primary": "Journal of Biogeography",
+  "journal_alternative": "The American Naturalist",
+  "blockers": [
+    "full integrated draft not yet assembled",
+    "new figure and citation audits",
+    "new anonymous reproduction package with pinned evidence",
+    "author/title-page and AI disclosures",
+    "explicit final submission approval"
+  ]
+}
