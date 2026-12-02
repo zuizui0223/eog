@@ -69,7 +69,7 @@ The first answers whether a vector works in at least one whole hypothesis; the s
 
 For alternative singleton sources $s$, let $h_s=\max_{x\in P}d(s,x)$, with $d$ the directed shortest hop distance and infinity if unreachable. At fixed thresholds, some-source compatibility holds for $H\geq\min_s h_s$ and all-source compatibility for $H\geq\max_s h_s$. Source ambiguity occurs exactly in the intervening interval. When a common baseline source core is strongly connected, the finite difference between the extrema is bounded by its directed diameter. Increasing $H$ expands each feasible set but need not reduce their difference monotonically.
 
-A diagnostic allowance of up to $j$ unexplained positive targets defines a different, explicitly weakened evidence contract. For a fixed source set and environmental/barrier restrictions, a single-step required geographic radius can be expressed as the $(|P|-j)$th order statistic of target-wise minimum eligible source distances (infinite if too few have finite distances). This is not a licence to declare the remaining observations erroneous. A lower radius obtained by expanding the candidate origins does not imply that any alternative origin actually founded the population.
+A diagnostic allowance of up to $j$ unexplained positive targets defines a different, explicitly weakened evidence contract. For a fixed source set and environmental/barrier restrictions, for $0\leq j<|P|$, a single-step required geographic radius can be expressed as the $(|P|-j)$th order statistic of target-wise minimum eligible source distances (infinite if too few have finite distances). This is not a licence to declare the remaining observations erroneous. A lower radius obtained by expanding the candidate origins does not imply that any alternative origin actually founded the population.
 
 ### 2.4. BAM as an inverse projection and future transformations
 
@@ -187,7 +187,7 @@ The central contribution is to treat the feasible set of distribution-forming ex
 
 ## Data availability
 
-The integrated paper uses existing frozen simulation protocols, mathematical constructions, results and code. A new V2 anonymised review archive, supporting result atlas and figure sources must be assembled and verified before submission. No new species observations were collected or scored for this draft.
+The integrated paper uses existing frozen simulation protocols, mathematical constructions, results and code. A supporting result atlas has been drafted. The V2 figure sources and new anonymised review archive must be assembled and verified before submission. No new species observations were collected or scored for this draft.
 
 ## References
 Atkinson, A.C. & Cox, D.R. (1974). Planning experiments for discriminating between models. *Journal of the Royal Statistical Society: Series B*, 36, 321–334. https://doi.org/10.1111/j.2517-6161.1974.tb01010.x
