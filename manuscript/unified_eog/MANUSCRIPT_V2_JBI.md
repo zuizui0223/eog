@@ -28,7 +28,11 @@ We approach this problem through three related but distinct questions. What addi
 
 Environmental Occupancy Geometry (EOG) links these questions by keeping environmental geometry, geographical transitions and observation compatibility distinct. Its inverse output is not a unique inferred route or an unqualified species-level dispersal estimate. Instead, we define the feasible region of joint ecological requirements and the target values associated with compatible worlds. An explicit minimum requirement frontier describes the boundary of that feasible region. Forecasts and interventions are evaluated within complete worlds, rather than by combining individually favourable assumptions that cannot hold together.
 
-Equifinality, partial identification, model discrimination and temporal network analysis are established research areas (Beven & Freer, 2001; Atkinson & Cox, 1974; Yanco et al., 2020; Holme & Saramäki, 2012; Kalouptsidi et al., 2020; Simpson & Maclaren, 2024). We do not claim that graph search, Pareto optimisation or prediction under parameter ambiguity is generally novel. Our contribution is a specific biogeographic formulation connecting the geometry of observations to joint minimum requirements, world-coherent responses and the identification of consequential information. We evaluate its logical distinctions with exact examples and controlled known-truth experiments, not with an estimate of their prevalence in natural species.
+These questions build on several established lines of research. Critical dispersal scales and stepping-stone sensitivity are longstanding landscape-graph topics (Keitt et al., 1997), and functional habitat integrates environmental suitability with geographic and topological accessibility (Van Moorter et al., 2023). Dispersal can also be estimated from repeated occupancy when the process and detection assumptions are defensible (Hall et al., 2018); our minimum requirements are not such parameter estimates. Dynamic BAM theory already recognises the difficulty of disentangling movement from niche effects and the need to specify ancestral sources (Soberón & Osorio-Olvera, 2023).
+
+There is an equally important mathematical precedent. The falsification frontier identifies the smallest assumption relaxations that avoid model falsification, and the falsification adaptive set projects the identified sets on that frontier (Masten & Poirier, 2021). Multiobjective bottleneck optimisation is also established (Gorski et al., 2012). MRR is an occurrence-conditioned, ecological specialisation of this family of ideas, not a new generic Pareto principle. For biogeographic inference, however, a minimally compatible explanation need not exhaust the possible future responses: larger compatible relaxations or alternative source hypotheses may change the conclusion. The minimal boundary and the full compatible-world family therefore answer different questions.
+
+Equifinality, counterfactual partial identification and target-oriented prediction and experiment design are established (Beven & Freer, 2001; Atkinson & Cox, 1974; Yanco et al., 2020; Kalouptsidi et al., 2020; Simpson & Maclaren, 2024). We bring these ideas to a common biogeographic problem: joint requirements for observed ranges, the possible future responses of coherent ecological worlds, and the evidence needed to resolve consequential disagreement. Temporal paths and changing connectivity windows are likewise established (Kempe et al., 2002; Holme & Saramäki, 2012; Zeigler & Fagan, 2014). Our contribution is the specific conditional inference formulation, illustrated by exact constructions and controlled known-truth experiments, not a new general graph algorithm or an estimate of how frequently these effects occur in nature.
 
 ## 2. Materials and Methods
 
@@ -67,6 +71,8 @@ $$\mathcal M_{\exists}=\operatorname{ParetoMin}\left(\bigcup_{h\in\mathcal H}\ma
 \mathcal M_{\forall}=\operatorname{ParetoMin}\left(\bigcap_{h\in\mathcal H}\mathcal F_h\right).$$
 The first answers whether a vector works in at least one whole hypothesis; the second requires the same vector to accommodate every declared hypothesis, though routes can differ. The intersection is of feasible regions, not of their minimal points. These alternatives require commensurable axis definitions, and do not assign probabilities to sources.
 
+Minimum assumptions are not a prior distribution or an assertion that the generating world lies on the frontier. Retain the hypothesis labels in the joint feasible family $\mathcal S_P=\{(h,u):u\in\mathcal F_h(P)\}$. Projecting a future target over all of $\mathcal S_P$ is distinct from projecting it only over the minimum-relaxation subset. The latter can omit feasible responses. For a fixed hypothesis on a finite monotone threshold lattice, a binary reachability target that is itself nondecreasing in the relaxation vector is true for every feasible vector exactly when it is true at every hypothesis-specific minimum. In contrast, failure at all minima need not imply failure at all feasible vectors. Neither conclusion automatically extends to arbitrary ecological response targets or to a pooled existential frontier that can discard hypotheses. Supporting Information S2.1 gives the exact argument and a constructed counterexample.
+
 For alternative singleton sources $s$, let $h_s=\max_{x\in P}d(s,x)$, with $d$ the directed shortest hop distance and infinity if unreachable. At fixed thresholds, some-source compatibility holds for $H\geq\min_s h_s$ and all-source compatibility for $H\geq\max_s h_s$. Source ambiguity occurs exactly in the intervening interval. When a common baseline source core is strongly connected, the finite difference between the extrema is bounded by its directed diameter. Increasing $H$ expands each feasible set but need not reduce their difference monotonically.
 
 A diagnostic allowance of up to $j$ unexplained positive targets defines a different, explicitly weakened evidence contract. For a fixed source set and environmental/barrier restrictions, for $0\leq j<|P|$, a single-step required geographic radius can be expressed as the $(|P|-j)$th order statistic of target-wise minimum eligible source distances (infinite if too few have finite distances). This is not a licence to declare the remaining observations erroneous. A lower radius obtained by expanding the candidate origins does not imply that any alternative origin actually founded the population.
@@ -95,7 +101,7 @@ For a fixed nonempty finite set $\mathcal D$ of coherent temporal path-demand ve
 $$v_*(w)=\min_{d\in\mathcal D}\max_i d_i/w_i.$$
 If $T=\sum_iw_i$ and $D=\min_d\sum_i d_i>0$, then $v_*T/D\geq1$. This scheduling premium distinguishes the total shortest distance from the ability to complete its individual segments within their windows.
 
-For a declared family of time allocations $\mathcal W$, possible capacity is $\min_{w\in\mathcal W}v_*(w)$, schedule-specific robust capacity is $\max_{w\in\mathcal W}v_*(w)$ and fixed-path robust capacity is $\min_d\max_{w\in\mathcal W}\max_i d_i/w_i$. Their ordering follows from the minimax inequality. The middle value allows full knowledge of each schedule; it is not an online animal policy. The fixed-path feasibility regions are convex, but their union need not be, so a vertex-only uncertainty audit can fail.
+For a declared family of time allocations $\mathcal W$, possible capacity is $\min_{w\in\mathcal W}v_*(w)$, schedule-specific robust capacity is $\max_{w\in\mathcal W}v_*(w)$ and fixed-path robust capacity is $\min_d\max_{w\in\mathcal W}\max_i d_i/w_i$. Their ordering follows from the minimax inequality. The middle value allows full knowledge of each schedule; it is not an online animal policy. This is the ecological interpretation of the established distinction between fixed and adjustable robust decisions (Ben-Tal et al., 2004). For box-constrained schedules with fixed total duration, the fixed-path feasibility regions are convex, but their union need not be, so a vertex-only uncertainty audit can fail.
 
 ### 2.6. Loss, restoration and common intervention requirements
 
@@ -103,7 +109,7 @@ A physical intervention is not the same operation as relaxing an inferential thr
 
 For a declared damaged set $L$, define the minimal destructive sets $\mathcal C=\min_{\subseteq}\{K\subseteq L:\neg F(K)\}$ and minimal repair sets $\mathcal A=\min_{\subseteq}\{R\subseteq L:F(L\setminus R)\}$. Repair is restricted to the original graph edges. A repair succeeds precisely when it intersects every minimal destructive set. Hence the two families are mutual minimal hitting-set duals; they need not have equal minimum cardinalities. An empty cut family permits no-action repair; an empty set as a cut marks intact infeasibility. This conditional graph restoration is not ecological regeneration.
 
-The cut that destroys at least one world's reachability differs from the cut that eliminates all possible reachability. A robust repair must use the same selected sites across worlds, although subsequent routes may differ. For positive additive site costs the minimum cost for possible restoration cannot exceed the minimum cost for all-world restoration when both are feasible. The reference implementations enumerate minimal families or use exact bounds for a minimum-cost decision. Output explosion can make full frontier enumeration impracticable without invalidating the finite estimand.
+The cut that destroys at least one world's reachability differs from the cut that eliminates all possible reachability. A robust repair must use the same selected sites across worlds, although subsequent routes may differ. For positive additive site costs the minimum cost for possible restoration cannot exceed the minimum cost for all-world restoration when both are feasible. The reference implementations enumerate minimal families or use exact bounds for a minimum-cost decision. Output explosion can make full frontier enumeration impracticable without invalidating the finite estimand. Robust optimisation has previously been applied to conservation planning (Haider et al., 2018); here the action targets are explicitly conditioned on the occurrence-compatible worlds, rather than presented as a new generic optimisation technique.
 
 ### 2.7. Evidence design and evaluation
 
@@ -161,7 +167,7 @@ In the joint ecological–observation experiment, 51/387 unique-fiber-by-target 
 
 ### 4.1. Minimum requirements, not unique historical explanations
 
-The MRR frontier makes the inverse problem operational. An observed range can rule out a combination of assumptions while remaining consistent with several non-dominated repairs to the model. These alternatives can involve larger geographical steps, greater environmental tolerance or a different barrier permission. A scalar composite distance would conceal the difference, and independently optimal components may form an impossible explanation. The frontier reveals exactly which extra assumptions are necessary jointly within the declared graph. It does not establish which assumption is biologically true.
+The MRR frontier makes the inverse problem operational. An observed range can rule out a combination of assumptions while remaining consistent with several non-dominated repairs to the model. These alternatives can involve larger geographical steps, greater environmental tolerance or a different barrier permission. A scalar composite distance would conceal the difference, and independently optimal components may form an impossible explanation. The frontier reveals exactly which extra assumptions are necessary jointly within the declared graph. It does not establish which assumption is biologically true. This parallels the minimal-nonfalsification principle of Masten & Poirier (2021). Crucially, our full-family target projections do not assume that the true relaxation is minimal. For example, a target requiring both a larger geographic step and greater environmental tolerance can remain unreachable at each of two alternative one-axis minimum requirements, yet become reachable under their joint, larger relaxation. Reporting only the minimum frontier would then overstate exclusion. Conversely, a reachability guarantee at every hypothesis-specific minimum is preserved under additional monotone relaxation in those same hypotheses. These are different inferential claims, and the latter requires that the target itself be monotone.
 
 This interpretation also changes the meaning of origin uncertainty. A required geographic threshold conditioned on a particular source is not a universal minimum for the species. Alternative origins and intermediate habitats can alter that requirement. Independent information about sources or barrier semantics can make the inverse boundary tighter, while adding arbitrary hypothetical sources can trivially weaken it. The appropriate inference is therefore conditional, rather than an estimate of unobserved dispersal reconstructed solely from endpoint presences.
 
@@ -181,7 +187,7 @@ Intervention targets expose these distinctions particularly clearly. Expanded ge
 
 An informative survey need not identify every uncertainty. If competing worlds agree on the response, additional evidence may add mechanism knowledge without changing that response. If complete present-state evidence cannot distinguish competing futures, a perturbation, direct parameter assay or independent transition measurement may be required. If measurement error has full support, statistical risk and logical exclusion must be reported separately.
 
-Our results are exact or conditional on finite declared inputs. They are not natural frequencies, calibrated movement limits, posterior probabilities or empirical conservation effects. Several panels reuse worlds, and failed design or acquisition gates remain part of the evidence record. The temporal examples do not demonstrate animal foresight; field use requires defensible availability, source, detection, movement and action contracts. No claim of generic new graph, Pareto or optimisation mathematics is made. A dedicated closest-prior audit and final figure/reproduction audit are required before submission.
+Our results are exact or conditional on finite declared inputs. They are not natural frequencies, calibrated movement limits, posterior probabilities or empirical conservation effects. Several panels reuse worlds, and failed design or acquisition gates remain part of the evidence record. The temporal examples do not demonstrate animal foresight; field use requires defensible availability, source, detection, movement and action contracts. No claim of generic new graph, Pareto or optimisation mathematics is made. A targeted closest-prior audit positions the framework as a biogeographic specialisation rather than a claim of mathematical priority; it does not establish the absence of other related work. The integrated anonymous reproduction archive and author approvals are still required before submission.
 
 The central contribution is to treat the feasible set of distribution-forming explanations as the common object linking minimum necessary constraints, conditional future responses and the information required to resolve them. Biogeographic inference can then report what is necessary, what is only possible, what is excluded by the declared alternatives, and why further evidence matters.
 
@@ -190,17 +196,32 @@ The central contribution is to treat the feasible set of distribution-forming ex
 The integrated paper uses existing frozen simulation protocols, mathematical constructions, results and code. A supporting result atlas has been drafted. The V2 figure sources and new anonymised review archive must be assembled and verified before submission. No new species observations were collected or scored for this draft.
 
 ## References
+
 Atkinson, A.C. & Cox, D.R. (1974). Planning experiments for discriminating between models. *Journal of the Royal Statistical Society: Series B*, 36, 321–334. https://doi.org/10.1111/j.2517-6161.1974.tb01010.x
 
 Beale, C.M., Brewer, M.J. & Lennon, J.J. (2014). A new statistical framework for the quantification of covariate associations with species distributions. *Methods in Ecology and Evolution*, 5, 421–432. https://doi.org/10.1111/2041-210X.12174
+
+Ben-Tal, A., Goryashko, A., Guslitzer, E. & Nemirovski, A. (2004). Adjustable robust solutions of uncertain linear programs. *Mathematical Programming*, 99, 351–376. https://doi.org/10.1007/s10107-003-0454-y
 
 Beven, K. & Freer, J. (2001). Equifinality, data assimilation, and uncertainty estimation in mechanistic modelling of complex environmental systems using the GLUE methodology. *Journal of Hydrology*, 249, 11–29. https://doi.org/10.1016/S0022-1694(01)00421-8
 
 Elith, J. & Leathwick, J.R. (2009). Species distribution models: ecological explanation and prediction across space and time. *Annual Review of Ecology, Evolution, and Systematics*, 40, 677–697. https://doi.org/10.1146/annurev.ecolsys.110308.120159
 
+Gorski, J., Klamroth, K. & Ruzika, S. (2012). Generalized multiple objective bottleneck problems. *Operations Research Letters*, 40, 276–281. https://doi.org/10.1016/j.orl.2012.03.007
+
+Haider, Z., Charkhgard, H. & Kwon, C. (2018). A robust optimization approach for solving problems in conservation planning. *Ecological Modelling*, 368, 288–297. https://doi.org/10.1016/j.ecolmodel.2017.12.006
+
+Hall, L.A., Van Schmidt, N.D. & Beissinger, S.R. (2018). Validating dispersal distances inferred from autoregressive occupancy models with genetic parentage assignments. *Journal of Animal Ecology*, 87, 691–702. https://doi.org/10.1111/1365-2656.12811
+
 Holme, P. & Saramäki, J. (2012). Temporal networks. *Physics Reports*, 519, 97–125. https://doi.org/10.1016/j.physrep.2012.03.001
 
 Kalouptsidi, M., Kitamura, Y., Lima, L. & Souza-Rodrigues, E.A. (2020). Partial identification and inference for dynamic models and counterfactuals. *NBER Working Paper*, 26761. https://doi.org/10.3386/w26761
+
+Keitt, T.H., Urban, D.L. & Milne, B.T. (1997). Detecting critical scales in fragmented landscapes. *Conservation Ecology*, 1(1), 4. https://ecologyandsociety.org/vol1/iss1/art4/
+
+Kempe, D., Kleinberg, J. & Kumar, A. (2002). Connectivity and inference problems for temporal networks. *Journal of Computer and System Sciences*, 64, 820–842. https://doi.org/10.1006/jcss.2002.1829
+
+Masten, M.A. & Poirier, A. (2021). Salvaging falsified instrumental variable models. *Econometrica*, 89, 1449–1469. https://doi.org/10.3982/ECTA17969
 
 Simpson, M.J. & Maclaren, O.J. (2024). Making predictions using poorly identified mathematical models. *Bulletin of Mathematical Biology*, 86, 80. https://doi.org/10.1007/s11538-024-01294-0
 
@@ -210,7 +231,11 @@ Soberón, J. & Osorio-Olvera, L. (2023). A dynamic theory of the area of distrib
 
 Soberón, J. & Peterson, A.T. (2005). Interpretation of models of fundamental ecological niches and species' distributional areas. *Biodiversity Informatics*, 2. https://doi.org/10.17161/bi.v2i0.4
 
+Van Moorter, B., Kivimäki, I., Panzacchi, M., Saura, S., Niebuhr, B.B., Strand, O. & Saerens, M. (2023). Habitat functionality: integrating environmental and geographic space in niche modeling for conservation planning. *Ecology*, 104, e4105. https://doi.org/10.1002/ecy.4105
+
 Yanco, S.W., McDevitt, A., Trueman, C.N., Hartley, L. & Wunder, M.B. (2020). A modern method of multiple working hypotheses to improve inference in ecology. *Royal Society Open Science*, 7, 200231. https://doi.org/10.1098/rsos.200231
+
+Zeigler, S.L. & Fagan, W.F. (2014). Transient windows for connectivity in a changing world. *Movement Ecology*, 2, 1. https://doi.org/10.1186/2051-3933-2-1
 
 ## Figure legends (V2)
 

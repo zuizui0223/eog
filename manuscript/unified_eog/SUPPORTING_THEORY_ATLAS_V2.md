@@ -43,6 +43,23 @@ Finally, positive-evidence nesting requires a fixed forward contract. In the fin
 
 Sources: docs/occurrence_conditioned_minrelax_v1.md; docs/occurrence_conditioned_source_analyst_v2.md; docs/occurrence_conditioned_source_minrelax_v2.md through v4; docs/result_inventory/MINIMUM_REQUIRED_RELAXATION_AUDIT_20261120.md; docs/result_inventory/MATHEMATICAL_DEEP_AUDIT_20261120.md. The archived Glanville/tern diagnostic evidence and source uncertainty remain provenance, not a new independent ecological validation.
 
+### S2.1. A minimal compatible boundary is not the full future-response set
+
+This is an editorial clarification of the existing finite MRR/target framework, not a newly scored experiment. It explicitly distinguishes the analogue of a falsification-adaptive projection (Masten & Poirier, 2021) from a projection over every declared compatible relaxation.
+
+Assume a fixed hypothesis $h$, a finite threshold lattice with coordinate order, nonempty upward-closed feasibility $F_h$ and its set of minima $M_h$. Let $t_h(u)$ be a binary target that is nondecreasing in $u$ (for example, reachability in a fixed graph whose only change is admitting additional edges). Each $u\in F_h$ dominates some $m\in M_h$: repeatedly descend to a smaller feasible element until minimality, which terminates on the finite lattice. Consequently,
+$\bigwedge_{u\in F_h}t_h(u)=\bigwedge_{m\in M_h}t_h(m).$
+One direction is subset inclusion; for the other, choose such an $m$ below each $u$ and use monotonicity. No analogous equality is guaranteed for the existential target on minima:
+$\bigvee_{m\in M_h}t_h(m)\leq\bigvee_{u\in F_h}t_h(u).$
+
+For an exact two-axis witness let $u\in\{0,1\}^2$. A source reaches the observed positive via either of two branches: one needs $(1,0)$ and the other $(0,1)$. The unobserved target requires a separate edge with threshold $(1,1)$. Use a fixed graph containing both branches and that target from the start; the same two-step horizon applies. Then
+$F_h=\{(1,0),(0,1),(1,1)\},\quad M_h=\{(1,0),(0,1)\}.$
+The unobserved target fails at both minima but succeeds at $(1,1)$. Minimum requirements diagnose what is necessary to explain the observations; they do not justify exclusion of the target across all compatible assumptions.
+
+For multiple hypotheses, the equality for robust binary reachability extends if the projection retains each labelled pair $(h,m)$ with $m\in M_h$ for every nonempty $F_h$. It need not hold after discarding dominated minima across different hypotheses. For instance, on a one-axis domain $\{0,1,2\}$, hypothesis 1 explains the positive from threshold 1 and always reaches the target at feasible thresholds; hypothesis 2 explains it from threshold 2 and never reaches the target. Both predicates are monotone within each hypothesis. The global existential frontier $\{1\}$ preserves only hypothesis 1 if used as a world filter. Its apparent target guarantee does not hold over the full joint family.
+
+For arbitrary targets (e.g. exact maps, nonlinear span changes, demographic outcomes, or counterfactuals that change the transition semantics), even the fixed-hypothesis monotonicity premise may fail. Keep full-world target evaluation unless a valid target-specific reduction is proved. These set facts do not constitute new general optimisation mathematics, field validation, or a recommendation to privilege minimum relaxations as true.
+
 ## S3. World-indexed inference, target identity and analyst uncertainty
 
 For nonempty S, retain the per-world reachable sets, possible union, robust intersection, unresolved difference and excluded complement. Marginal possible nodes do not necessarily co-occur in one world. Under fixed evidence and nested worlds, possible expands and robust/excluded can shrink. Fixed evidence is critical. For a target Q, identification is singleton projection. If Q factors through C, C-identification suffices; otherwise a fiber of C can contain more than one future value. The V1 supporting theory S1–S2 remains valid.

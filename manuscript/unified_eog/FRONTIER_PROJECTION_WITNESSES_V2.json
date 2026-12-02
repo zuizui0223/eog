@@ -1,0 +1,66 @@
+{
+  "fixed_world": {
+    "feasible": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "minima": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "target_by_point": [
+      false,
+      false,
+      true
+    ]
+  },
+  "global_world": {
+    "domain": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "id": "h1",
+        "feasible": [
+          1,
+          2
+        ],
+        "target": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "h2",
+        "feasible": [
+          2
+        ],
+        "target": [
+          false
+        ]
+      }
+    ],
+    "global_min": [
+      1
+    ]
+  },
+  "note": "Finite constructive illustrations for editorial clarification, not independent ecology."
+}
