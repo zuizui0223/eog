@@ -1,0 +1,3029 @@
+{
+  "schema": "eog.unified_review_allowlist.v2",
+  "science_head": "0fa95f4be0eec66f9b7d88a876469fc6482d1939",
+  "dynamic_source": "82ca3e5e12c36f82c8c366ea141c05ac947426ec",
+  "scope": "Synthetic theory/code and selected frozen results only. No external response data or sealed holdout. Original byte checks before review-copy metadata redaction.",
+  "files": [
+    {
+      "path": "benchmarks/__init__.py",
+      "archive_path": "benchmarks/__init__.py",
+      "blob_sha": "8530a0b44a40825cb187e5bae97d904e8f881eb2",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/audit_known_truth_bam_v2_1_residual.py",
+      "archive_path": "benchmarks/audit_known_truth_bam_v2_1_residual.py",
+      "blob_sha": "c03e3c6a08f7f7cdd298df16e0b5b3e134307b9f",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/audit_known_truth_bam_v2_2_aliases.py",
+      "archive_path": "benchmarks/audit_known_truth_bam_v2_2_aliases.py",
+      "blob_sha": "db259a3279c0621aef1baa902a91754de2f39656",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/audit_restrictiveness_ambiguity_v3_1.py",
+      "archive_path": "benchmarks/audit_restrictiveness_ambiguity_v3_1.py",
+      "blob_sha": "c1031499b5e845666be3089452b2aa834bded4e6",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/bam_detection_effort_v1.py",
+      "archive_path": "benchmarks/bam_detection_effort_v1.py",
+      "blob_sha": "1f1b7b8583ec7903cba6fa90b967f9b528472139",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/bam_detection_prior_calibration_v1.py",
+      "archive_path": "benchmarks/bam_detection_prior_calibration_v1.py",
+      "blob_sha": "cc356cce07b8d16ea6e585c5e6dc12ba3780b027",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/bam_geometry_response_envelopes_v1.py",
+      "archive_path": "benchmarks/bam_geometry_response_envelopes_v1.py",
+      "blob_sha": "1ce70283e0bb483d1a64687f9c1a139653b6cb2e",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/bam_one_bit_error_v1.py",
+      "archive_path": "benchmarks/bam_one_bit_error_v1.py",
+      "blob_sha": "b6c50017e34d3ff4ea2840465eb9fea03d107b89",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/bam_one_missed_G_v1.py",
+      "archive_path": "benchmarks/bam_one_missed_G_v1.py",
+      "blob_sha": "28de3af76406fcc4cbe9c129769bb076058edf8a",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/bam_partial_local_assays_v1.py",
+      "archive_path": "benchmarks/bam_partial_local_assays_v1.py",
+      "blob_sha": "5bb6be182590cdeb1eb6d5b4b823bf3fd66c84a3",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/bam_systematic_site_error_v1.py",
+      "archive_path": "benchmarks/bam_systematic_site_error_v1.py",
+      "blob_sha": "ddf0cb84f74a1f37a7d002b0acc5431da9474bcb",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/independent_multilandscape_bam_generator_v4.py",
+      "archive_path": "benchmarks/independent_multilandscape_bam_generator_v4.py",
+      "blob_sha": "04d111641e731f8c1b3fa3d7b1e9443f2b6a3225",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/independent_stochastic_bam_generator.py",
+      "archive_path": "benchmarks/independent_stochastic_bam_generator.py",
+      "blob_sha": "b0669a4ded9785323492cfda3930ebab3b570fda",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/occurrence_conditioned_minrelax_v1.py",
+      "archive_path": "benchmarks/occurrence_conditioned_minrelax_v1.py",
+      "blob_sha": "6f1d5f7adaafb1e4350ddd178e84e5c18056ad5e",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/occurrence_conditioned_source_analyst_v2.py",
+      "archive_path": "benchmarks/occurrence_conditioned_source_analyst_v2.py",
+      "blob_sha": "76e1c4bfd157c0ad3a36c174e2a43c08743fa878",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/occurrence_conditioned_source_minrelax_v2.py",
+      "archive_path": "benchmarks/occurrence_conditioned_source_minrelax_v2.py",
+      "blob_sha": "c08d995e8bafd6d785171719a61f2efdbd123e52",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/occurrence_conditioned_source_minrelax_v3.py",
+      "archive_path": "benchmarks/occurrence_conditioned_source_minrelax_v3.py",
+      "blob_sha": "0240e5502e0d7f29b71c99beba5771fab84d65bf",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/occurrence_conditioned_source_minrelax_v4.py",
+      "archive_path": "benchmarks/occurrence_conditioned_source_minrelax_v4.py",
+      "blob_sha": "3fda961f59e3781ca7172c1750e787e8bd66d3d8",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_bam_counterfactual_identifiability_v1.py",
+      "archive_path": "benchmarks/run_bam_counterfactual_identifiability_v1.py",
+      "blob_sha": "5dfbc2bd98d31286d76891ba15627046350a6de1",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_bam_decision_robustness_margin_v1.py",
+      "archive_path": "benchmarks/run_bam_decision_robustness_margin_v1.py",
+      "blob_sha": "53d1981f7f702f3a78559feabd9649a35e9941af",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_bam_ecological_expansion_margin_v1.py",
+      "archive_path": "benchmarks/run_bam_ecological_expansion_margin_v1.py",
+      "blob_sha": "728352d8dd3126be86f7514623c9089d7fa68e52",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_bam_future_assay_observation_v1.py",
+      "archive_path": "benchmarks/run_bam_future_assay_observation_v1.py",
+      "blob_sha": "17daf0e3519ea39dfb1909ba1612fd98f88b42be",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_bam_future_target_evidence_v1.py",
+      "archive_path": "benchmarks/run_bam_future_target_evidence_v1.py",
+      "blob_sha": "1e9d74ae2698182452009dd4c423d604c5e1491a",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_bam_geometry_768_v1.py",
+      "archive_path": "benchmarks/run_bam_geometry_768_v1.py",
+      "blob_sha": "00d8192f72cb7eb32809d8db802d32ca6119243f",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_bam_geometry_bridge_v0.py",
+      "archive_path": "benchmarks/run_bam_geometry_bridge_v0.py",
+      "blob_sha": "4ecec2dbb7dbb42393f9000970f081f51ace7276",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_bam_joint_uncertainty_lattice_v1.py",
+      "archive_path": "benchmarks/run_bam_joint_uncertainty_lattice_v1.py",
+      "blob_sha": "1ad3f3090d2c47354d4a721578ae310fcffd7dc4",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_bam_one_axis_paired_v1.py",
+      "archive_path": "benchmarks/run_bam_one_axis_paired_v1.py",
+      "blob_sha": "31118c68b353f9958f66c4182e7a6b7c08425d8b",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_bam_stochastic_assay_risk_v1.py",
+      "archive_path": "benchmarks/run_bam_stochastic_assay_risk_v1.py",
+      "blob_sha": "f6a54849266e99fcbce6295be55e7e19b1ca8404",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_bam_structured_counterfactuals_v1.py",
+      "archive_path": "benchmarks/run_bam_structured_counterfactuals_v1.py",
+      "blob_sha": "192258504aa63c5f45b27b3728e5349f24758199",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_bam_target_quotient_v1.py",
+      "archive_path": "benchmarks/run_bam_target_quotient_v1.py",
+      "blob_sha": "8538f27f81175c464c5730e0c46651fad89094c6",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_bam_targeted_measurement_audit.py",
+      "archive_path": "benchmarks/run_bam_targeted_measurement_audit.py",
+      "blob_sha": "b9fa8fde7ba412ae325ec7cb5acb7610e5007e43",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_asof_time_provenance_v44.py",
+      "archive_path": "benchmarks/run_eog_asof_time_provenance_v44.py",
+      "blob_sha": "a15f8323e973f59dcde7c30393e47132e35a9eac",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_imperfect_provenance_sampling_v39.py",
+      "archive_path": "benchmarks/run_eog_imperfect_provenance_sampling_v39.py",
+      "blob_sha": "43641974ab9be7cfbc4e45bf2cad7d0051cef253",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_age_dependent_present_state_v25.py",
+      "archive_path": "benchmarks/run_eog_original_idea_age_dependent_present_state_v25.py",
+      "blob_sha": "961901633e29edc7b47fab6343e540fc56f241ff",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_analyst_worlds_v3.py",
+      "archive_path": "benchmarks/run_eog_original_idea_analyst_worlds_v3.py",
+      "blob_sha": "5387655100b1d7b7361d284c19d8b88f115f846f",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_colonization_age_memory_v24.py",
+      "archive_path": "benchmarks/run_eog_original_idea_colonization_age_memory_v24.py",
+      "blob_sha": "eb9d84ebde0624656822a034d097778267c9c8e2",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_cost_aware_adaptive_v15.py",
+      "archive_path": "benchmarks/run_eog_original_idea_cost_aware_adaptive_v15.py",
+      "blob_sha": "92d53eca9b8d23065d2b58403985fa2567c329ef",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_cost_information_value_v17.py",
+      "archive_path": "benchmarks/run_eog_original_idea_cost_information_value_v17.py",
+      "blob_sha": "aac04bfc9eb8fc0bc8ded23d16750b7f40491b4c",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_cost_uncertain_policy_v16.py",
+      "archive_path": "benchmarks/run_eog_original_idea_cost_uncertain_policy_v16.py",
+      "blob_sha": "ab5cb63b8e4565119b6e19eab1e492189088799c",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_directed_temporal_flow_v5.py",
+      "archive_path": "benchmarks/run_eog_original_idea_directed_temporal_flow_v5.py",
+      "blob_sha": "8a0b5b721310c91ca78a7a61efb8314450f70151",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_evidence_target_boundaries_v6.py",
+      "archive_path": "benchmarks/run_eog_original_idea_evidence_target_boundaries_v6.py",
+      "blob_sha": "5774d5e50226e477ccf408059c68a4115ca15df3",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_expansion_direction_v7.py",
+      "archive_path": "benchmarks/run_eog_original_idea_expansion_direction_v7.py",
+      "blob_sha": "adabc2fc061d72aa31bca868d33aa52194f93d16",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_future_proof_evidence_v9.py",
+      "archive_path": "benchmarks/run_eog_original_idea_future_proof_evidence_v9.py",
+      "blob_sha": "e71e92eae335ad7e1fcdc897a33c1ffeb4e0c104",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_history_observability_v22.py",
+      "archive_path": "benchmarks/run_eog_original_idea_history_observability_v22.py",
+      "blob_sha": "58235134c7e0c689fe5b7293464f6a3f3b32d4a9",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_history_to_state_process_family_v26.py",
+      "archive_path": "benchmarks/run_eog_original_idea_history_to_state_process_family_v26.py",
+      "blob_sha": "3d3dfc0d0749fd92e3907c139c8260d52ecd492d",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_marginal_topology_v10.py",
+      "archive_path": "benchmarks/run_eog_original_idea_marginal_topology_v10.py",
+      "blob_sha": "51bd0433a2a078cc5dfe79b3f92f42b28cd8775e",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_occurrence_information_v4.py",
+      "archive_path": "benchmarks/run_eog_original_idea_occurrence_information_v4.py",
+      "blob_sha": "e241ebf89abe9478e9bebf1d692c6185cca41df7",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_provenance_observability_v23.py",
+      "archive_path": "benchmarks/run_eog_original_idea_provenance_observability_v23.py",
+      "blob_sha": "839258315c6e9249fd8ec1bd137afac0abcb075d",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_random_relational_v13.py",
+      "archive_path": "benchmarks/run_eog_original_idea_random_relational_v13.py",
+      "blob_sha": "b169669a4d68c14c66fd6a1c32e80127ddc2eb25",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_random_relational_v14.py",
+      "archive_path": "benchmarks/run_eog_original_idea_random_relational_v14.py",
+      "blob_sha": "0c6b116de8e612b242cbe22b7ad46df35ae112fd",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_random_topology_v12.py",
+      "archive_path": "benchmarks/run_eog_original_idea_random_topology_v12.py",
+      "blob_sha": "e9f512fbf2503aee1aefc265bde2e3de2162b3b9",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_source_confluence_v19.py",
+      "archive_path": "benchmarks/run_eog_original_idea_source_confluence_v19.py",
+      "blob_sha": "34a8e28f49aafd486c556180a49981c0b98ae83a",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_source_history_memory_v21.py",
+      "archive_path": "benchmarks/run_eog_original_idea_source_history_memory_v21.py",
+      "blob_sha": "ecf8a5d28e01d561fc8a57daecf1a5d21e7a6838",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_source_placement_v18.py",
+      "archive_path": "benchmarks/run_eog_original_idea_source_placement_v18.py",
+      "blob_sha": "b88eaab16427a635c7e6b9f8a9262975e71d7c3c",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_source_turnover_v20.py",
+      "archive_path": "benchmarks/run_eog_original_idea_source_turnover_v20.py",
+      "blob_sha": "67e6a443791fa00ec28e1b938a0312b2070be55e",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_target_aware_evidence_planning_v7.py",
+      "archive_path": "benchmarks/run_eog_original_idea_target_aware_evidence_planning_v7.py",
+      "blob_sha": "d82ee2c875e44c47f32dc1b5d57becae4b80dff1",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_target_relational_v11.py",
+      "archive_path": "benchmarks/run_eog_original_idea_target_relational_v11.py",
+      "blob_sha": "906f5d5aaa8d4266ab8bd6db6fc0c61f2be4ba68",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_virtual_worlds_v1.py",
+      "archive_path": "benchmarks/run_eog_original_idea_virtual_worlds_v1.py",
+      "blob_sha": "40d7c169872295da1684bd1124af34b22c062086",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_virtual_worlds_v2.py",
+      "archive_path": "benchmarks/run_eog_original_idea_virtual_worlds_v2.py",
+      "blob_sha": "5ee1f41c3781a0dbdf4d96f235c3f0b5c77c2c43",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_world_growth_v8.py",
+      "archive_path": "benchmarks/run_eog_original_idea_world_growth_v8.py",
+      "blob_sha": "54119ea9db7ca74aa02c88067c40c77b3289be0e",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_original_idea_world_universe_v6.py",
+      "archive_path": "benchmarks/run_eog_original_idea_world_universe_v6.py",
+      "blob_sha": "1555d350a77709f3974b4cbf255f7bfabb6d631a",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_provenance_ecological_state_v41.py",
+      "archive_path": "benchmarks/run_eog_provenance_ecological_state_v41.py",
+      "blob_sha": "c4da3ded8e8d817e8d1714638108eeae29d8bd67",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_provenance_placement_multiseed_v40.py",
+      "archive_path": "benchmarks/run_eog_provenance_placement_multiseed_v40.py",
+      "blob_sha": "3d0ed965a7d4d9ebe277559ec931707cdc474017",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_eog_provenance_uncertainty_v42.py",
+      "archive_path": "benchmarks/run_eog_provenance_uncertainty_v42.py",
+      "blob_sha": "790e1334dd4aa5c57f8ccb6bd96ab039ebf80343",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_independent_stochastic_bam_v3.py",
+      "archive_path": "benchmarks/run_independent_stochastic_bam_v3.py",
+      "blob_sha": "887390b38729ac2c7faf6c4b121fca5621b91e57",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_independent_stochastic_temporal_v3_2.py",
+      "archive_path": "benchmarks/run_independent_stochastic_temporal_v3_2.py",
+      "blob_sha": "73a4dcc5565944c0f57fa37362d238e78cc5be3b",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_known_truth_bam_v2_1.py",
+      "archive_path": "benchmarks/run_known_truth_bam_v2_1.py",
+      "blob_sha": "8091c02ec3fd7dfcafde5c8417ba40479dced078",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_known_truth_bam_v2_2.py",
+      "archive_path": "benchmarks/run_known_truth_bam_v2_2.py",
+      "blob_sha": "215a1fe307a5741eb23a417eb15cc94d14062614",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_known_truth_bam_v2_3.py",
+      "archive_path": "benchmarks/run_known_truth_bam_v2_3.py",
+      "blob_sha": "af1e1f2875d88ad03edd9d4eddaf2b628b6bc977",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_known_truth_bam_v2.py",
+      "archive_path": "benchmarks/run_known_truth_bam_v2.py",
+      "blob_sha": "152113558c15b6b1735080bcea9fe9ac676f6f9b",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_known_truth_bam_v3.py",
+      "archive_path": "benchmarks/run_known_truth_bam_v3.py",
+      "blob_sha": "2da0168c442b46559696518a0f300953aba6340e",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/run_multilandscape_stochastic_bam_v4.py",
+      "archive_path": "benchmarks/run_multilandscape_stochastic_bam_v4.py",
+      "blob_sha": "766a5fe2ce0feb2cd76923d80353041b1a684adf",
+      "kind": "code"
+    },
+    {
+      "path": "benchmarks/world_coherent_reachability_boundary.py",
+      "archive_path": "benchmarks/world_coherent_reachability_boundary.py",
+      "blob_sha": "6301a698a1a08ca54f2d483f44ced45026042965",
+      "kind": "code"
+    },
+    {
+      "path": "docs/bam_counterfactual_identifiability_v1_result.md",
+      "archive_path": "docs/bam_counterfactual_identifiability_v1_result.md",
+      "blob_sha": "ea07459d29a723bfd4810bbb8a56305982afbb71",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/bam_decision_robustness_margin_v1.md",
+      "archive_path": "docs/bam_decision_robustness_margin_v1.md",
+      "blob_sha": "68fe114dcc0aa07213b2bdd1b5b70ed92107be88",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/bam_ecological_expansion_margin_v1_result.md",
+      "archive_path": "docs/bam_ecological_expansion_margin_v1_result.md",
+      "blob_sha": "f898f5e67cba48e0a03d0481b017734c22eb1bf0",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/bam_future_target_evidence_v1_result.md",
+      "archive_path": "docs/bam_future_target_evidence_v1_result.md",
+      "blob_sha": "529e995424ea9f5f39681b1710b5926c16107488",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/bam_geometry_768_v1.md",
+      "archive_path": "docs/bam_geometry_768_v1.md",
+      "blob_sha": "344b493c24f6139fcfb7af8dfa90c286f4269dd5",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/bam_geometry_response_envelopes_v1.md",
+      "archive_path": "docs/bam_geometry_response_envelopes_v1.md",
+      "blob_sha": "b70541737c650a9966cf6d7c4166b2bc9d86b159",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/bam_joint_uncertainty_lattice_v1_result.md",
+      "archive_path": "docs/bam_joint_uncertainty_lattice_v1_result.md",
+      "blob_sha": "67c169251ccea18f7e60b2c8124891ca2f07b9d3",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/bam_stochastic_assay_risk_v1_result.md",
+      "archive_path": "docs/bam_stochastic_assay_risk_v1_result.md",
+      "blob_sha": "664f400749d14980147e84dd7c90341b8505bf99",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/bam_structured_counterfactuals_v1_result.md",
+      "archive_path": "docs/bam_structured_counterfactuals_v1_result.md",
+      "blob_sha": "2fc791a926e114643a2e578f1b2fded063a52d35",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/eog_distributional_history_mainline_v1.md",
+      "archive_path": "docs/eog_distributional_history_mainline_v1.md",
+      "blob_sha": "3b5a4f60ad72fbf4b35200e6e34bc3b1d1b873b7",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/eog_original_idea_analyst_worlds_v3_result.md",
+      "archive_path": "docs/eog_original_idea_analyst_worlds_v3_result.md",
+      "blob_sha": "080cca2a8dbc483f343fb2849b27ba1d0368f558",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/eog_original_idea_cost_aware_adaptive_v15_result.md",
+      "archive_path": "docs/eog_original_idea_cost_aware_adaptive_v15_result.md",
+      "blob_sha": "d7aea85582bb54e3bf7540a8b5364ff04971b0d9",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/eog_original_idea_cost_information_value_v17_result.md",
+      "archive_path": "docs/eog_original_idea_cost_information_value_v17_result.md",
+      "blob_sha": "e35fbfb3aa9d1873bd49c130f82e8f6ddd4525ea",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/eog_original_idea_cost_uncertain_policy_v16_result.md",
+      "archive_path": "docs/eog_original_idea_cost_uncertain_policy_v16_result.md",
+      "blob_sha": "b4a58d4ea0395ee1d6b6bd72cba1de8e720c6e98",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/eog_original_idea_directed_temporal_flow_v5_result.md",
+      "archive_path": "docs/eog_original_idea_directed_temporal_flow_v5_result.md",
+      "blob_sha": "287ae02361a83f1f9de9c98921dedfd0e9c32df9",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/eog_original_idea_future_proof_evidence_v9_result.md",
+      "archive_path": "docs/eog_original_idea_future_proof_evidence_v9_result.md",
+      "blob_sha": "6abd54f862d67408f2aacfd512ed0ef857cb8c75",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/eog_original_idea_history_to_state_process_family_v26_result.md",
+      "archive_path": "docs/eog_original_idea_history_to_state_process_family_v26_result.md",
+      "blob_sha": "349e59fae03d467ab1c3cc386eab1d50b1df0cf0",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/eog_original_idea_marginal_topology_v10_result.md",
+      "archive_path": "docs/eog_original_idea_marginal_topology_v10_result.md",
+      "blob_sha": "15c21a6df88f76d84165e430f8d7b60832717ae0",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/eog_original_idea_provenance_observability_v23_result.md",
+      "archive_path": "docs/eog_original_idea_provenance_observability_v23_result.md",
+      "blob_sha": "701de5ae29e8dd4e614bf04edd5f57c0d08252d7",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/eog_original_idea_random_relational_v14_result.md",
+      "archive_path": "docs/eog_original_idea_random_relational_v14_result.md",
+      "blob_sha": "ff33b5218bce70227628fe792001d60038ead49d",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/eog_original_idea_random_topology_v12_result.md",
+      "archive_path": "docs/eog_original_idea_random_topology_v12_result.md",
+      "blob_sha": "2aae856b335ae48d88e6ef0affc6b7ec89d1e99a",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/eog_original_idea_source_history_memory_v21_result.md",
+      "archive_path": "docs/eog_original_idea_source_history_memory_v21_result.md",
+      "blob_sha": "ff332f65ec0a22e46ed243f0b5a47e01fd07e930",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/eog_original_idea_source_placement_v18_result.md",
+      "archive_path": "docs/eog_original_idea_source_placement_v18_result.md",
+      "blob_sha": "e94fb0c8b9f1a2b609eb8832889de73f0b9846c0",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/eog_original_idea_target_aware_evidence_planning_v7_result.md",
+      "archive_path": "docs/eog_original_idea_target_aware_evidence_planning_v7_result.md",
+      "blob_sha": "7c2dc18c45d6f835a4f318d2f5712eccbf056858",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/eog_original_idea_virtual_worlds_v1_result.md",
+      "archive_path": "docs/eog_original_idea_virtual_worlds_v1_result.md",
+      "blob_sha": "3023140f573c01f3374eb8408ffa2d8b9b7891e4",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/eog_original_idea_virtual_worlds_v2_result.md",
+      "archive_path": "docs/eog_original_idea_virtual_worlds_v2_result.md",
+      "blob_sha": "341ac38657b08fdde8bd0cd30570aab4a0827a38",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/eog_provenance_placement_multiseed_v40.md",
+      "archive_path": "docs/eog_provenance_placement_multiseed_v40.md",
+      "blob_sha": "d862b751e1cbbdce5e94783a6d1d788c3bc0517b",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/eog_source_opportunity_vs_target_diagnosticity_v45.md",
+      "archive_path": "docs/eog_source_opportunity_vs_target_diagnosticity_v45.md",
+      "blob_sha": "3d76ab70dbf2986524fe06615ae72bc2e7178f6e",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/eog_v3_joint_world_engine.md",
+      "archive_path": "docs/eog_v3_joint_world_engine.md",
+      "blob_sha": "7d9cb4c9f28460f35a9d876c11ef6802f060482e",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/eog_virtual_world_ecology_synthesis_v1.md",
+      "archive_path": "docs/eog_virtual_world_ecology_synthesis_v1.md",
+      "blob_sha": "9d4a29bb6032ede08d047b1c4319294ccabcc135",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/known_truth_development_mainline.md",
+      "archive_path": "docs/known_truth_development_mainline.md",
+      "blob_sha": "9a5af2c6141e732062638772b7cb289d96e56d2e",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/occurrence_conditioned_minrelax_v1.md",
+      "archive_path": "docs/occurrence_conditioned_minrelax_v1.md",
+      "blob_sha": "5951d7dd8dc470c9e583f682175493194fadd4d8",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/occurrence_conditioned_source_analyst_v2.md",
+      "archive_path": "docs/occurrence_conditioned_source_analyst_v2.md",
+      "blob_sha": "8a67687d9ca6694b0e471afe914f65c8e62d0c71",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/occurrence_conditioned_source_minrelax_v2.md",
+      "archive_path": "docs/occurrence_conditioned_source_minrelax_v2.md",
+      "blob_sha": "5e321075d676114b6214f70fb9b25714965d2aff",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/occurrence_conditioned_source_minrelax_v3.md",
+      "archive_path": "docs/occurrence_conditioned_source_minrelax_v3.md",
+      "blob_sha": "b4521e7534af6ff2066eda216906e29e2232c219",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/occurrence_conditioned_source_minrelax_v4.md",
+      "archive_path": "docs/occurrence_conditioned_source_minrelax_v4.md",
+      "blob_sha": "a589545f5a65c5058adbe1d797ceee680d598220",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/result_inventory/MATHEMATICAL_AND_KNOWN_TRUTH.md",
+      "archive_path": "docs/result_inventory/MATHEMATICAL_AND_KNOWN_TRUTH.md",
+      "blob_sha": "aa13a5ba5107265e244ceb2f8d43aeffc1d2a837",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/result_inventory/MATHEMATICAL_DEEP_AUDIT_20261120.md",
+      "archive_path": "docs/result_inventory/MATHEMATICAL_DEEP_AUDIT_20261120.md",
+      "blob_sha": "71ce1b998bc1e834a5e5b3e0d6926711729e9a36",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/support_topology_stress_results.md",
+      "archive_path": "docs/support_topology_stress_results.md",
+      "blob_sha": "1815f1207ccf1a87c9c7a97ae3791619e809d6b1",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/temporal_path_quantifier_certificate_20261122.md",
+      "archive_path": "docs/temporal_path_quantifier_certificate_20261122.md",
+      "blob_sha": "888d3ed5aa72b118f89ab47020539d177a54be18",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/world_coherent_reachability_boundary_20261122.md",
+      "archive_path": "docs/world_coherent_reachability_boundary_20261122.md",
+      "blob_sha": "c2e6d89a7ae5f3c34178733c4446937bde59b6e5",
+      "kind": "summary"
+    },
+    {
+      "path": "docs/world_path_quantifier_certificate_20261122.md",
+      "archive_path": "docs/world_path_quantifier_certificate_20261122.md",
+      "blob_sha": "da9aa093ad2aa87b9edff6a002d9efa27554bdc8",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/build_figures_v2.mjs",
+      "archive_path": "manuscript/unified_eog/build_figures_v2.mjs",
+      "blob_sha": "0aea2bf1d2a6b8c9c736b5314cf4ba87c02a382a",
+      "kind": "code"
+    },
+    {
+      "path": "manuscript/unified_eog/extract_figure_data_v2.mjs",
+      "archive_path": "manuscript/unified_eog/extract_figure_data_v2.mjs",
+      "blob_sha": "efce708e3e1114c6d55a39c1ba79065152043ff7",
+      "kind": "code"
+    },
+    {
+      "path": "manuscript/unified_eog/FIGURE_DATA_V1.json",
+      "archive_path": "manuscript/unified_eog/FIGURE_DATA_V1.json",
+      "blob_sha": "e26d580b4787ceb0176f3dcbbbff0bf6a16435ca",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/FIGURE_DATA_V2.json",
+      "archive_path": "manuscript/unified_eog/FIGURE_DATA_V2.json",
+      "blob_sha": "b5b374b1a10c5a91c53e1433bd8d3b1399f0fed3",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/figures_v2/figure_1.svg",
+      "archive_path": "manuscript/unified_eog/figures_v2/figure_1.svg",
+      "blob_sha": "abaebc386a8414fc33da58cd1de36597b3fc40e5",
+      "kind": "figure"
+    },
+    {
+      "path": "manuscript/unified_eog/figures_v2/figure_2.svg",
+      "archive_path": "manuscript/unified_eog/figures_v2/figure_2.svg",
+      "blob_sha": "afe0dc132c05dd6c195d5f66ce4893541a5e6c55",
+      "kind": "figure"
+    },
+    {
+      "path": "manuscript/unified_eog/figures_v2/figure_3.svg",
+      "archive_path": "manuscript/unified_eog/figures_v2/figure_3.svg",
+      "blob_sha": "71ee555147acba6cfef4151e9a699373a7004d62",
+      "kind": "figure"
+    },
+    {
+      "path": "manuscript/unified_eog/figures_v2/figure_4.svg",
+      "archive_path": "manuscript/unified_eog/figures_v2/figure_4.svg",
+      "blob_sha": "fb4f13366134cc1873781366c089d82bb4465547",
+      "kind": "figure"
+    },
+    {
+      "path": "manuscript/unified_eog/figures_v2/figure_5.svg",
+      "archive_path": "manuscript/unified_eog/figures_v2/figure_5.svg",
+      "blob_sha": "0b4d34081f3167c7d8c73c2bbe787c6d784e8cf4",
+      "kind": "figure"
+    },
+    {
+      "path": "manuscript/unified_eog/figures_v2/figure_6.svg",
+      "archive_path": "manuscript/unified_eog/figures_v2/figure_6.svg",
+      "blob_sha": "6175674c9b25e9e6eb5b049086d29dcde82b0ccb",
+      "kind": "figure"
+    },
+    {
+      "path": "manuscript/unified_eog/FRONTIER_PROJECTION_WITNESSES_V2.json",
+      "archive_path": "manuscript/unified_eog/FRONTIER_PROJECTION_WITNESSES_V2.json",
+      "blob_sha": "89c8054639baa24ce44f80a6d17639e37b80e260",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/MANUSCRIPT_V2_JBI.md",
+      "archive_path": "manuscript/unified_eog/MANUSCRIPT_V2_JBI.md",
+      "blob_sha": "c0688d4d5bb9d4fa485f92e18d8e73f97de1792a",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/schedule_reference_result.json",
+      "archive_path": "manuscript/unified_eog/schedule_reference_result.json",
+      "blob_sha": "16eaad3f325797f6edf566ccdeca52623fd9efe6",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/schedule_reference.py",
+      "archive_path": "manuscript/unified_eog/schedule_reference.py",
+      "blob_sha": "c888f707a0f2d560825476bbf16087b8d9034bf5",
+      "kind": "code"
+    },
+    {
+      "path": "manuscript/unified_eog/source_receipts_v2/cost.json",
+      "archive_path": "manuscript/unified_eog/source_receipts_v2/cost.json",
+      "blob_sha": "de76e2218881e5df4c21f8b37914f0a5470d1720",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/source_receipts_v2/cuts.json",
+      "archive_path": "manuscript/unified_eog/source_receipts_v2/cuts.json",
+      "blob_sha": "0201822d0dc9bd801179d83c060069b96afc1ea0",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/source_receipts_v2/repair.json",
+      "archive_path": "manuscript/unified_eog/source_receipts_v2/repair.json",
+      "blob_sha": "179013e14ad969c7a0123289e9d17027fe137ad6",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/SUPPORTING_THEORY_ATLAS_V2.md",
+      "archive_path": "manuscript/unified_eog/SUPPORTING_THEORY_ATLAS_V2.md",
+      "blob_sha": "726df424e873d343e5c3f77173d20d0552cd395f",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/SUPPORTING_THEORY_V1.md",
+      "archive_path": "manuscript/unified_eog/SUPPORTING_THEORY_V1.md",
+      "blob_sha": "1a8168ac5febfd911270c798029a3fe2db5441e6",
+      "kind": "summary"
+    },
+    {
+      "path": "src/eog/__init__.py",
+      "archive_path": "src/eog/__init__.py",
+      "blob_sha": "c36935870e81c2927c8059729e54d1ba06feac4d",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/aislands_species_screen.py",
+      "archive_path": "src/eog/aislands_species_screen.py",
+      "blob_sha": "4c5a53049fd5aca8d5d4d5367423443924ad0a2e",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/bam_geometry.py",
+      "archive_path": "src/eog/bam_geometry.py",
+      "blob_sha": "7b938b389918b15860fc93593ab9dc330de490f3",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/bam_support_topology.py",
+      "archive_path": "src/eog/bam_support_topology.py",
+      "blob_sha": "fd7f827d1fb4f6122a5a0358d8839f9da0ca0a02",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/bridge_builder.py",
+      "archive_path": "src/eog/bridge_builder.py",
+      "blob_sha": "7b8cfdc62afad1ee89779c795e65c10e3f5d4a3e",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/bridge_sensitivity.py",
+      "archive_path": "src/eog/bridge_sensitivity.py",
+      "blob_sha": "6e41949d7726c44b6985d2fd349cfa0470fd7d2d",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/bridge.py",
+      "archive_path": "src/eog/bridge.py",
+      "blob_sha": "44944aa89f48490a45fea186c1a1894da2ec4af8",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/chelsa.py",
+      "archive_path": "src/eog/chelsa.py",
+      "blob_sha": "e59f81c3410edc3f1951b171ff98040a22e89086",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/comparative.py",
+      "archive_path": "src/eog/comparative.py",
+      "blob_sha": "c9af46328b58100a2151c292b666e7a6792fd65c",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/comparators.py",
+      "archive_path": "src/eog/comparators.py",
+      "blob_sha": "e29d0682bdc65896845eb765f6e5986e8e0fd274",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/conditional_reachability.py",
+      "archive_path": "src/eog/conditional_reachability.py",
+      "blob_sha": "3ccca13525d0073e889d208c6693405602ca15b7",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/dynamic_island_reachability.py",
+      "archive_path": "src/eog/dynamic_island_reachability.py",
+      "blob_sha": "d3d57a8bef431c34f5d2c13e5e061ade40bcb64f",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/ecological_traversability.py",
+      "archive_path": "src/eog/ecological_traversability.py",
+      "blob_sha": "cbb1d3db83959325579d4b5c6389cf133fd7e5b2",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/eventual_genetic_connectivity.py",
+      "archive_path": "src/eog/eventual_genetic_connectivity.py",
+      "blob_sha": "9c48362b9cc75f3ec50a0fa4b71c356b55f62076",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/eventual_reachability_genetics.py",
+      "archive_path": "src/eog/eventual_reachability_genetics.py",
+      "blob_sha": "dcdfb92c40c4b7271517988311cd5fff4df86326",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/genetic_validation_cli.py",
+      "archive_path": "src/eog/genetic_validation_cli.py",
+      "blob_sha": "777fcfc36fbd595e00b8cbd6be3912fd2c260aa1",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/genetic_validation_io.py",
+      "archive_path": "src/eog/genetic_validation_io.py",
+      "blob_sha": "8f0677eb8179c31169c740831e00d5fa7079ffcf",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/genetic_validation.py",
+      "archive_path": "src/eog/genetic_validation.py",
+      "blob_sha": "756c45362bc6e24d4481e2b98541e6ffaf4ab586",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/geometry.py",
+      "archive_path": "src/eog/geometry.py",
+      "blob_sha": "b5f298e6a492a5f8b61960a7405726fc30d834c0",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/history_retention.py",
+      "archive_path": "src/eog/history_retention.py",
+      "blob_sha": "ee4ae265429456ac571245b045c5c94e5843dbe4",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/hypothesis_adapter.py",
+      "archive_path": "src/eog/hypothesis_adapter.py",
+      "blob_sha": "e7466db8c63dd3e0d95428b6fb73524b2d0ae80c",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/hypothesis_discrimination.py",
+      "archive_path": "src/eog/hypothesis_discrimination.py",
+      "blob_sha": "4700d56c10309b0d314d07ca9e11b4dd6c40a045",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/hypothesis_survey_cli.py",
+      "archive_path": "src/eog/hypothesis_survey_cli.py",
+      "blob_sha": "a5fa48bfc6c4fc966966d6ad66918e6569cb1dfa",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/hypothesis_survey_io.py",
+      "archive_path": "src/eog/hypothesis_survey_io.py",
+      "blob_sha": "e1fce0aa8965c479bf9a36f40dbe0c2e15ff17f6",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/hypothesis_survey_pipeline.py",
+      "archive_path": "src/eog/hypothesis_survey_pipeline.py",
+      "blob_sha": "6f4e9fab13f60234afafc4b5d50584d6c863ec80",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/hypothesis_survey_report_cli.py",
+      "archive_path": "src/eog/hypothesis_survey_report_cli.py",
+      "blob_sha": "06447829db63c0e020521d137874ccc03d007cba",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/hypothesis_survey_report.py",
+      "archive_path": "src/eog/hypothesis_survey_report.py",
+      "blob_sha": "6f05633a7f906cc6f30be3e69384db345dc1e72b",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/hypothesis_survey_verify_cli.py",
+      "archive_path": "src/eog/hypothesis_survey_verify_cli.py",
+      "blob_sha": "def4964e721dd1f055bd6839f74a2a64f914d0ed",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/hypothesis_survey_verify.py",
+      "archive_path": "src/eog/hypothesis_survey_verify.py",
+      "blob_sha": "ca106d82581917c61d79ef6cd45b8b2d02808d75",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/island_isolation_reference.py",
+      "archive_path": "src/eog/island_isolation_reference.py",
+      "blob_sha": "a722137014755b159cc4e3e6eb7b5ed67c22e6dd",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/island_reachability.py",
+      "archive_path": "src/eog/island_reachability.py",
+      "blob_sha": "d3b4bade629d7bbce02d06250bfd5d659c4d23ff",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/island_state_layers.py",
+      "archive_path": "src/eog/island_state_layers.py",
+      "blob_sha": "d6038d6fe4fab98cf072f47127f73e8408a9a3af",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/manifest.py",
+      "archive_path": "src/eog/manifest.py",
+      "blob_sha": "d736bd59d7391a12786cf84e8610a044da484064",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/n2_handoff.py",
+      "archive_path": "src/eog/n2_handoff.py",
+      "blob_sha": "c98f84c84645389250555ef463e18bca2af0c939",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/neutral_genetics_simulator.py",
+      "archive_path": "src/eog/neutral_genetics_simulator.py",
+      "blob_sha": "276f77ea88442b567cc6ad5625bf78d0ace530b6",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/prepared_island_bottleneck.py",
+      "archive_path": "src/eog/prepared_island_bottleneck.py",
+      "blob_sha": "a5c6a0c045082470f0432e785f079d3e52376c09",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/prepared_island_connectivity.py",
+      "archive_path": "src/eog/prepared_island_connectivity.py",
+      "blob_sha": "87d4ebfbec35134c6c386f5172b42657b336da0c",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/reachability_genetics.py",
+      "archive_path": "src/eog/reachability_genetics.py",
+      "blob_sha": "af3af1acfce80632249fbe12c1cb56c7ae8bdabc",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/reachability_html.py",
+      "archive_path": "src/eog/reachability_html.py",
+      "blob_sha": "316fca5e4d22875f86a22a01c86f31cb83b99ebf",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/reachability_network_diagnostics.py",
+      "archive_path": "src/eog/reachability_network_diagnostics.py",
+      "blob_sha": "0c30f14b4204b493800bac61c677eec573898a85",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/reachability_visualization.py",
+      "archive_path": "src/eog/reachability_visualization.py",
+      "blob_sha": "6ff20edaab5fc33eaa3af459141c4f27ec01f32a",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/reference_policy.py",
+      "archive_path": "src/eog/reference_policy.py",
+      "blob_sha": "824d2421c7eb06692b550fc68d1d825ac0c80590",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/runner.py",
+      "archive_path": "src/eog/runner.py",
+      "blob_sha": "6353a1c67677e76e483f31d8876a96f2ced5e50b",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/support_model.py",
+      "archive_path": "src/eog/support_model.py",
+      "blob_sha": "affad61cb107f9307a31335c7bc51ee72d24dd9e",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/support_topology_comparison_cli.py",
+      "archive_path": "src/eog/support_topology_comparison_cli.py",
+      "blob_sha": "33f127aac1de6b12655da175edfcf766b0a56265",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/support_topology_comparison.py",
+      "archive_path": "src/eog/support_topology_comparison.py",
+      "blob_sha": "2335033dd0458c5a0b3154c390e2fe554d63a137",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/support_topology.py",
+      "archive_path": "src/eog/support_topology.py",
+      "blob_sha": "f2f271947ecb7ba8c9b0637538707860020cd29c",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/survey_priority.py",
+      "archive_path": "src/eog/survey_priority.py",
+      "blob_sha": "c65186c21e1f75334979a280a2cf433b4a7c5fb5",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/synthetic_archipelago.py",
+      "archive_path": "src/eog/synthetic_archipelago.py",
+      "blob_sha": "5e25449d8d81893b8b8ec7c7ec7ec9fddbeb02a7",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/tanzania_current_flow_candidates.py",
+      "archive_path": "src/eog/tanzania_current_flow_candidates.py",
+      "blob_sha": "14790a90a9d4e4be0a58d29d903f0e2b3874930a",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/tanzania_current_flow_contract.py",
+      "archive_path": "src/eog/tanzania_current_flow_contract.py",
+      "blob_sha": "edc9726c423a7f72fbdd1cf21ba8cec67a80b394",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/tanzania_current_flow_selection.py",
+      "archive_path": "src/eog/tanzania_current_flow_selection.py",
+      "blob_sha": "9257f4691f42ee83c18d4978615519a14d74b097",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/tanzania_current_flow_solver.py",
+      "archive_path": "src/eog/tanzania_current_flow_solver.py",
+      "blob_sha": "9e98932f1c4cdfd00253e0b7785ff755421c3340",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/tanzania_design.py",
+      "archive_path": "src/eog/tanzania_design.py",
+      "blob_sha": "901bc63218625317649c8d03215a5e57c9793ed7",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/tanzania_eog_features.py",
+      "archive_path": "src/eog/tanzania_eog_features.py",
+      "blob_sha": "cadc9366b7d9b64d6bd6f79a7ebe5743bda8aa15",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/tanzania_heldout_benchmark.py",
+      "archive_path": "src/eog/tanzania_heldout_benchmark.py",
+      "blob_sha": "5e37efa72971302c9b0ab67e0cadce56d08a6bbc",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/tanzania_scoring.py",
+      "archive_path": "src/eog/tanzania_scoring.py",
+      "blob_sha": "58258cafb53bca5d7276a9d46061948466468a16",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/tanzania_source_acquisition.py",
+      "archive_path": "src/eog/tanzania_source_acquisition.py",
+      "blob_sha": "c153e34e4499f313658134674d80eb6e6710c85a",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/tanzania_survey_ladder.py",
+      "archive_path": "src/eog/tanzania_survey_ladder.py",
+      "blob_sha": "c8d7ba35a6bf5cb22a5bfc4920efe152541de083",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/uncertainty.py",
+      "archive_path": "src/eog/uncertainty.py",
+      "blob_sha": "ad0caf75c84fae1818a808fd5eb3a6a84d90924f",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2_empirical_occurrence_freeze_cli.py",
+      "archive_path": "src/eog/v2_empirical_occurrence_freeze_cli.py",
+      "blob_sha": "f75185f04b09bf18c9b7bdfdca6f3743dd3c1002",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2_empirical_occurrence_io.py",
+      "archive_path": "src/eog/v2_empirical_occurrence_io.py",
+      "blob_sha": "973bbcbac16827d6286c687710ec666ab8b7dc8f",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2_empirical_occurrence_validate_cli.py",
+      "archive_path": "src/eog/v2_empirical_occurrence_validate_cli.py",
+      "blob_sha": "dfdaf0a69a5cfbf1441853a8f285ead292fbe1d8",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2_empirical_occurrence_validation.py",
+      "archive_path": "src/eog/v2_empirical_occurrence_validation.py",
+      "blob_sha": "dd3256b266176b4c03bec5593757cc8037080a24",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/__init__.py",
+      "archive_path": "src/eog/v2/__init__.py",
+      "blob_sha": "304e105b9796fee3b26ddac49b664a6ffc0f9645",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/adaptive_evidence_tree.py",
+      "archive_path": "src/eog/v2/adaptive_evidence_tree.py",
+      "blob_sha": "045055d11a0d2fc9c6eeac375e53e4b731f6c519",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/adequacy_complete_ladder.py",
+      "archive_path": "src/eog/v2/adequacy_complete_ladder.py",
+      "blob_sha": "6ac43b0209b285f18a0a41913e57865b6d2d97bd",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/balanced_spatial_folds.py",
+      "archive_path": "src/eog/v2/balanced_spatial_folds.py",
+      "blob_sha": "54fee6b5e410c5328da969be87aab4ce9d3181b2",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/bam_counterfactual_identifiability.py",
+      "archive_path": "src/eog/v2/bam_counterfactual_identifiability.py",
+      "blob_sha": "1a7ea99fdcf691f3a187e3d475806685a3987970",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/bam_decision_robustness_margin.py",
+      "archive_path": "src/eog/v2/bam_decision_robustness_margin.py",
+      "blob_sha": "4a9d8164cdbba9adbea05b001a46d1a5531a4dbc",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/bam_ecological_expansion_margin.py",
+      "archive_path": "src/eog/v2/bam_ecological_expansion_margin.py",
+      "blob_sha": "5e78b4a464eea60525cc662efa7f4c218b040c56",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/bam_future_assay_observation.py",
+      "archive_path": "src/eog/v2/bam_future_assay_observation.py",
+      "blob_sha": "d23b9050ab89ac1a8b3070834e7f3338b9f76322",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/bam_future_target_evidence.py",
+      "archive_path": "src/eog/v2/bam_future_target_evidence.py",
+      "blob_sha": "4ae396f1f7491a37a3bbe5b2321a3ee17ebce39c",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/bam_greatlakes_barrier_external_bridge.py",
+      "archive_path": "src/eog/v2/bam_greatlakes_barrier_external_bridge.py",
+      "blob_sha": "2a6c0aa4c4e63ed06e354e4c066537b5265367a1",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/bam_identifiability_theory.py",
+      "archive_path": "src/eog/v2/bam_identifiability_theory.py",
+      "blob_sha": "22a0433b155372d6832425f1702a255285aa76cc",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/bam_joint_uncertainty_lattice.py",
+      "archive_path": "src/eog/v2/bam_joint_uncertainty_lattice.py",
+      "blob_sha": "2efd48bbd3432828876f8a298017e3d2079013fb",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/bam_stochastic_assay_risk.py",
+      "archive_path": "src/eog/v2/bam_stochastic_assay_risk.py",
+      "blob_sha": "29e6687a8fce5e3ddb7348b19fdc0f1cbfa70a21",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/bam_structured_counterfactuals.py",
+      "archive_path": "src/eog/v2/bam_structured_counterfactuals.py",
+      "blob_sha": "725dd88f09ecd347dea55e2f63218991fa082850",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/bam_target_quotient.py",
+      "archive_path": "src/eog/v2/bam_target_quotient.py",
+      "blob_sha": "8159d963f0eb4571a8315576d0ddb31f1fcda335",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/bam_targeted_measurement_audit.py",
+      "archive_path": "src/eog/v2/bam_targeted_measurement_audit.py",
+      "blob_sha": "852f228092dc328a704f2cecf97fce8a7d7c6de2",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/candidate_preflight.py",
+      "archive_path": "src/eog/v2/candidate_preflight.py",
+      "blob_sha": "f42bb0dc16aa1ce3139d4049e77168fe8b27d830",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/cli.py",
+      "archive_path": "src/eog/v2/cli.py",
+      "blob_sha": "4243f2a884839c8f750afd649f272814ba549593",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/contextual_innovation_summary.py",
+      "archive_path": "src/eog/v2/contextual_innovation_summary.py",
+      "blob_sha": "f581420b73df27c9343c45a41db5362cf97f8a8c",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/coordinate_registry.py",
+      "archive_path": "src/eog/v2/coordinate_registry.py",
+      "blob_sha": "8671760694de169452e6a494b3df214c5c2b4c49",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/distributional_history.py",
+      "archive_path": "src/eog/v2/distributional_history.py",
+      "blob_sha": "3b52a53934982a0842378c55de5818b8a66fb3c6",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/dryad_metadata.py",
+      "archive_path": "src/eog/v2/dryad_metadata.py",
+      "blob_sha": "6f909482cac2b8345274272db06cd07e10b19552",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/dryad_public_file.py",
+      "archive_path": "src/eog/v2/dryad_public_file.py",
+      "blob_sha": "e86d096f8ca3a4bcc7c3ccb3aeb98e8ef2ebb0df",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/effort_context.py",
+      "archive_path": "src/eog/v2/effort_context.py",
+      "blob_sha": "de04183fee7e1e941feff0772d1f8466d5a08caf",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/evidence_discrimination.py",
+      "archive_path": "src/eog/v2/evidence_discrimination.py",
+      "blob_sha": "4a4e458359a330c1fd6efed1c2255efb12d0a339",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/excluded_world_information.py",
+      "archive_path": "src/eog/v2/excluded_world_information.py",
+      "blob_sha": "12a88324e64970bc7870f7062a4e7cb227c24614",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/falsification_driven_design.py",
+      "archive_path": "src/eog/v2/falsification_driven_design.py",
+      "blob_sha": "eeab0947e8bfb88fce85609f3393ff5eb5c3efb9",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/generic_evidence_design.py",
+      "archive_path": "src/eog/v2/generic_evidence_design.py",
+      "blob_sha": "18efd517ab7948abc8e776750dea2b8bba94f425",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/git_blob_identity.py",
+      "archive_path": "src/eog/v2/git_blob_identity.py",
+      "blob_sha": "51dacd951099c424ce1f3dc97a188d102c8426a9",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/http_range_transport.py",
+      "archive_path": "src/eog/v2/http_range_transport.py",
+      "blob_sha": "7d387fb3fc0af3ba052fa376af0103965263afc3",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/joint_ecology_observation.py",
+      "archive_path": "src/eog/v2/joint_ecology_observation.py",
+      "blob_sha": "2e94bd456e197b65c59bfa98c76b65ef14d16347",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/known_truth_bam_direct_evidence.py",
+      "archive_path": "src/eog/v2/known_truth_bam_direct_evidence.py",
+      "blob_sha": "18c77c16afeb1643a92f3723c33595064f314b8e",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/known_truth_bam_direct_movement.py",
+      "archive_path": "src/eog/v2/known_truth_bam_direct_movement.py",
+      "blob_sha": "671b7a7c8a7862516b95af1a8bd1d8b69f8c29bf",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/known_truth_bam_generality.py",
+      "archive_path": "src/eog/v2/known_truth_bam_generality.py",
+      "blob_sha": "ab852b02bccdfb2f065717f89b482b7cf15778d3",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/known_truth_bam_v2_1.py",
+      "archive_path": "src/eog/v2/known_truth_bam_v2_1.py",
+      "blob_sha": "a60dba20a89e12ea47529a83b16ecf39f2b747d2",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/known_truth_bam_v2_2.py",
+      "archive_path": "src/eog/v2/known_truth_bam_v2_2.py",
+      "blob_sha": "c8c3edc895a2ee4b75871df13b6263ec451ba008",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/known_truth_bam_v2_3.py",
+      "archive_path": "src/eog/v2/known_truth_bam_v2_3.py",
+      "blob_sha": "385fbcb8d9d8b041c818bbfbc9e19b5248bc225a",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/known_truth_bam.py",
+      "archive_path": "src/eog/v2/known_truth_bam.py",
+      "blob_sha": "02c5c86fd263a6feb6638c66c8cba39450516934",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/known_truth_biogeography_fast.py",
+      "archive_path": "src/eog/v2/known_truth_biogeography_fast.py",
+      "blob_sha": "5a888df25b1a861914261fb662924fcd17af2fdf",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/known_truth_biogeography.py",
+      "archive_path": "src/eog/v2/known_truth_biogeography.py",
+      "blob_sha": "f3efdab8b8fb90f29b4d9037757bd95e9a2a5b5a",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/known_truth_detection.py",
+      "archive_path": "src/eog/v2/known_truth_detection.py",
+      "blob_sha": "59674e70e7090b78f7a5b04b805128946d510e08",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/layer_a_trajectory.py",
+      "archive_path": "src/eog/v2/layer_a_trajectory.py",
+      "blob_sha": "29e70bcf79a97e883f0011960eb442682fd85532",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/metacommunity_connectivity.py",
+      "archive_path": "src/eog/v2/metacommunity_connectivity.py",
+      "blob_sha": "a09ecd84d965ab4d2d0161f0567a8367ec7fec21",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/observation_process.py",
+      "archive_path": "src/eog/v2/observation_process.py",
+      "blob_sha": "4fb223f9c9195dac4ce2c877c815fae8228c7531",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/occurrence_constraints.py",
+      "archive_path": "src/eog/v2/occurrence_constraints.py",
+      "blob_sha": "211cd1a761ff9807c6966c0c980fbcd322995dc1",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/outcome_access.py",
+      "archive_path": "src/eog/v2/outcome_access.py",
+      "blob_sha": "bdc4577651dfa80b5d90f87d02db2b781dfed8a8",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/paper_ready_endpoint.py",
+      "archive_path": "src/eog/v2/paper_ready_endpoint.py",
+      "blob_sha": "8f50666506fb70be355cd7724e4fa685988826e3",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/pre_response_certificate.py",
+      "archive_path": "src/eog/v2/pre_response_certificate.py",
+      "blob_sha": "cd510f41f45b3e798e72448da6764664cd53a858",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/pre_response_manifest.py",
+      "archive_path": "src/eog/v2/pre_response_manifest.py",
+      "blob_sha": "17248585ce7fc2c5844a9eb6003eac9068924a32",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/predictive_complementarity.py",
+      "archive_path": "src/eog/v2/predictive_complementarity.py",
+      "blob_sha": "5fd6ae02004c48f655a9d392f723fd32afeaa663",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/predictive_signature_gate.py",
+      "archive_path": "src/eog/v2/predictive_signature_gate.py",
+      "blob_sha": "f2eaf3b1c2451699baa98a64fa24d18c4bdba5b4",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/predictive_state_gate.py",
+      "archive_path": "src/eog/v2/predictive_state_gate.py",
+      "blob_sha": "318c4efd326d5e82eb8ef6a5b5e0b4df3fb9f58f",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/problem_contract.py",
+      "archive_path": "src/eog/v2/problem_contract.py",
+      "blob_sha": "d032bbb53f2a61bb2f3354ca9576cdf3c19afdf2",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/prospective_estimability.py",
+      "archive_path": "src/eog/v2/prospective_estimability.py",
+      "blob_sha": "19c72f00f33165411b449399edd90e2e140b4b68",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/reachability.py",
+      "archive_path": "src/eog/v2/reachability.py",
+      "blob_sha": "8e53bb58bb8e8a4578d138c7e8cb1c1e929ed9e6",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/relaxation_family.py",
+      "archive_path": "src/eog/v2/relaxation_family.py",
+      "blob_sha": "e078adabfa19fcecce82ccc2b2bb753b2356ead3",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/response_firewall.py",
+      "archive_path": "src/eog/v2/response_firewall.py",
+      "blob_sha": "62c7bdfbd8af16d8441fcc63f4deabe2156ec226",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/response_header_schema.py",
+      "archive_path": "src/eog/v2/response_header_schema.py",
+      "blob_sha": "80ce4445a8291198ec27c6687a5799a582eea83a",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/response_row_admissibility.py",
+      "archive_path": "src/eog/v2/response_row_admissibility.py",
+      "blob_sha": "a3c09a616f8bd0c21e8811ff715245d6ac93a8a4",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/response_schema.py",
+      "archive_path": "src/eog/v2/response_schema.py",
+      "blob_sha": "2c4733ef51098c9c5cdad62f50a65e51bf64ffb9",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/response_transport_preflight.py",
+      "archive_path": "src/eog/v2/response_transport_preflight.py",
+      "blob_sha": "3ef133eb477bcbe6d3b33b1d72154962e4a10691",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/robust_evidence_design.py",
+      "archive_path": "src/eog/v2/robust_evidence_design.py",
+      "blob_sha": "89b402d3edeae9fc6517db461b465ecc24761534",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/schema_adapter.py",
+      "archive_path": "src/eog/v2/schema_adapter.py",
+      "blob_sha": "981c74c9eeb1ca6e0c18271baec4818064972a4c",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/sequential_world_forecast.py",
+      "archive_path": "src/eog/v2/sequential_world_forecast.py",
+      "blob_sha": "1b5619369158a3d76fffe4d2e4b5bc665a020dd5",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/source_discovery_firewall.py",
+      "archive_path": "src/eog/v2/source_discovery_firewall.py",
+      "blob_sha": "be59ec960395c98d21b70479b59b73df8fe96528",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/source_discovery_gate.py",
+      "archive_path": "src/eog/v2/source_discovery_gate.py",
+      "blob_sha": "4ab271ca2f8b1f52fb0b91a6da6251fce4769f4f",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/source_qualification_certificate.py",
+      "archive_path": "src/eog/v2/source_qualification_certificate.py",
+      "blob_sha": "c5bb8679f1fb0df08fb01ae82ce1c34d4a931f36",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/source_qualification_manifest.py",
+      "archive_path": "src/eog/v2/source_qualification_manifest.py",
+      "blob_sha": "edbbeee6280938d98819ef61a4d112fca574f59f",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/source_symmetric_predictive_summary.py",
+      "archive_path": "src/eog/v2/source_symmetric_predictive_summary.py",
+      "blob_sha": "936dd9a6d0a4becf3c0e64f777475a506e9cfdc2",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/source_transport_preflight.py",
+      "archive_path": "src/eog/v2/source_transport_preflight.py",
+      "blob_sha": "6ea66568a9ebec429cc6dfd36360402e69acb0f5",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/tabular_adapter.py",
+      "archive_path": "src/eog/v2/tabular_adapter.py",
+      "blob_sha": "1b4ae971328d7d1f3a26a33b61a0392c2fe16782",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/temporal_path_certificates.py",
+      "archive_path": "src/eog/v2/temporal_path_certificates.py",
+      "blob_sha": "f982ea0b613abd2c5b10b0a4f8c648b34049e82a",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/temporal_reachability.py",
+      "archive_path": "src/eog/v2/temporal_reachability.py",
+      "blob_sha": "00e1a915b6eac8a935aa113b1af83b71b5b5fe0f",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/temporal_reconstruction.py",
+      "archive_path": "src/eog/v2/temporal_reconstruction.py",
+      "blob_sha": "40ea1c038ade552ee6e201e8425f5186e3dd7de1",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/temporal_relaxation.py",
+      "archive_path": "src/eog/v2/temporal_relaxation.py",
+      "blob_sha": "c9fdb992954334e1736c1b811e5fe42bcad7615a",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/temporal_source_closure.py",
+      "archive_path": "src/eog/v2/temporal_source_closure.py",
+      "blob_sha": "191ad7e227ce9be7706a2c65a585ec4e8dfc8885",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/temporal_survey.py",
+      "archive_path": "src/eog/v2/temporal_survey.py",
+      "blob_sha": "5c0743a8e29ebfc0bd394883cc729b7e4b40b4bb",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/temporal_transition_landscape.py",
+      "archive_path": "src/eog/v2/temporal_transition_landscape.py",
+      "blob_sha": "0752d20c54fc4a5bb0c8403d67d058a6eeb49c51",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/traversability.py",
+      "archive_path": "src/eog/v2/traversability.py",
+      "blob_sha": "c08358c6fd0172ab9639a4a19d830c41e1f5cbcf",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/validation.py",
+      "archive_path": "src/eog/v2/validation.py",
+      "blob_sha": "e2d0dffa299570188da250afa05b2726e6210237",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/world_adequacy.py",
+      "archive_path": "src/eog/v2/world_adequacy.py",
+      "blob_sha": "207f761fa01f675f2da0bda95593fa64a7e903e3",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/world_forecast.py",
+      "archive_path": "src/eog/v2/world_forecast.py",
+      "blob_sha": "734d9ebc94c3793f78a6f2c4b59838cb26991e42",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/world_manifest_generator.py",
+      "archive_path": "src/eog/v2/world_manifest_generator.py",
+      "blob_sha": "796947ee36615573f890ca3e109866d1e57c7d6a",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/world_path_certificates.py",
+      "archive_path": "src/eog/v2/world_path_certificates.py",
+      "blob_sha": "1bb3a6108ec458596a9b3171ae0b659ec0778845",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/world_predictive_summary.py",
+      "archive_path": "src/eog/v2/world_predictive_summary.py",
+      "blob_sha": "5acdf877b6a7a1538298da8610ff6e8575f50461",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/world_reconstruction.py",
+      "archive_path": "src/eog/v2/world_reconstruction.py",
+      "blob_sha": "00f846f3aa39cd21da3614112a75ea2c34e37756",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/world_scale_ladder.py",
+      "archive_path": "src/eog/v2/world_scale_ladder.py",
+      "blob_sha": "056aade39fc0b3909e4202c099ed00bb006c393e",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/world_survival_identifiability.py",
+      "archive_path": "src/eog/v2/world_survival_identifiability.py",
+      "blob_sha": "504fce76bf5078d3e8d4b5f93849c287e9139638",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/world_survival_regime_v2.py",
+      "archive_path": "src/eog/v2/world_survival_regime_v2.py",
+      "blob_sha": "e0fefc67e3e49a39dd4966304153dafcff90e602",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/world_survival_regime.py",
+      "archive_path": "src/eog/v2/world_survival_regime.py",
+      "blob_sha": "af6548edd881c759471861c0110c8ee46c6a7106",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/worldset_contraction_audit.py",
+      "archive_path": "src/eog/v2/worldset_contraction_audit.py",
+      "blob_sha": "9024ba2984f0b4436c080938726b39456185c9ad",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v2/zip_safe_member.py",
+      "archive_path": "src/eog/v2/zip_safe_member.py",
+      "blob_sha": "c600644d556d178ee753cb69b2e81f5efd4fd1c8",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v3/__init__.py",
+      "archive_path": "src/eog/v3/__init__.py",
+      "blob_sha": "7068b952a807dcbf72d4162e573752e789acd08a",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v3/adaptive.py",
+      "archive_path": "src/eog/v3/adaptive.py",
+      "blob_sha": "7b78925fc527011b7907d8e4db04a0d163a54d1d",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v3/cli.py",
+      "archive_path": "src/eog/v3/cli.py",
+      "blob_sha": "dfa1e66509cf3e89b7830c939bf016164c4b4ea1",
+      "kind": "code"
+    },
+    {
+      "path": "src/eog/v3/joint_world_engine.py",
+      "archive_path": "src/eog/v3/joint_world_engine.py",
+      "blob_sha": "18481655758ce98d686d243f93ed4eb68fb886df",
+      "kind": "code"
+    },
+    {
+      "path": "tests/test_bam_counterfactual_identifiability.py",
+      "archive_path": "tests/test_bam_counterfactual_identifiability.py",
+      "blob_sha": "d2404bc60602338661636f409d2dd463aa0e6f92",
+      "kind": "test"
+    },
+    {
+      "path": "tests/test_bam_future_target_evidence.py",
+      "archive_path": "tests/test_bam_future_target_evidence.py",
+      "blob_sha": "62b9b6ec6be1a65051c6844631fd3427d5f7f294",
+      "kind": "test"
+    },
+    {
+      "path": "tests/test_bam_geometry_response_envelopes_v1.py",
+      "archive_path": "tests/test_bam_geometry_response_envelopes_v1.py",
+      "blob_sha": "33cfc4dd5a39bf856183718f505bbe2c01308cc0",
+      "kind": "test"
+    },
+    {
+      "path": "tests/test_bam_identifiability_theory.py",
+      "archive_path": "tests/test_bam_identifiability_theory.py",
+      "blob_sha": "8cbf22b64166761e9b0cf10401613a973d1aef81",
+      "kind": "test"
+    },
+    {
+      "path": "tests/test_bam_joint_uncertainty_lattice.py",
+      "archive_path": "tests/test_bam_joint_uncertainty_lattice.py",
+      "blob_sha": "19987eb11cbda610eaa7e904cabbdaa05dd340fd",
+      "kind": "test"
+    },
+    {
+      "path": "tests/test_bam_stochastic_assay_risk.py",
+      "archive_path": "tests/test_bam_stochastic_assay_risk.py",
+      "blob_sha": "db6c6a2252ccb7b2d58695b08b7036941a6390aa",
+      "kind": "test"
+    },
+    {
+      "path": "tests/test_bam_structured_counterfactuals.py",
+      "archive_path": "tests/test_bam_structured_counterfactuals.py",
+      "blob_sha": "2416f29666312e7676013ac58ee40020f7af241a",
+      "kind": "test"
+    },
+    {
+      "path": "tests/test_eog_original_idea_source_history_memory_v21.py",
+      "archive_path": "tests/test_eog_original_idea_source_history_memory_v21.py",
+      "blob_sha": "1ef067405f3a29f3bcc12bf8735787aa215f8056",
+      "kind": "test"
+    },
+    {
+      "path": "tests/test_eog_original_idea_source_placement_v18.py",
+      "archive_path": "tests/test_eog_original_idea_source_placement_v18.py",
+      "blob_sha": "fcf00b9802c2b2701a9def4724f1ce192bfb6268",
+      "kind": "test"
+    },
+    {
+      "path": "tests/test_known_truth_bam_generality.py",
+      "archive_path": "tests/test_known_truth_bam_generality.py",
+      "blob_sha": "c5db583b453d64dc1ae87c118af55c761911a50a",
+      "kind": "test"
+    },
+    {
+      "path": "tests/test_occurrence_conditioned_minrelax_v1.py",
+      "archive_path": "tests/test_occurrence_conditioned_minrelax_v1.py",
+      "blob_sha": "754b7ce5ed89e31cb5f40752a77dc923431f9cd2",
+      "kind": "test"
+    },
+    {
+      "path": "tests/test_occurrence_conditioned_source_analyst_v2.py",
+      "archive_path": "tests/test_occurrence_conditioned_source_analyst_v2.py",
+      "blob_sha": "9aecddbdf2d337c17fa8d7239b4dd73d601ec962",
+      "kind": "test"
+    },
+    {
+      "path": "tests/test_occurrence_conditioned_source_minrelax_v4.py",
+      "archive_path": "tests/test_occurrence_conditioned_source_minrelax_v4.py",
+      "blob_sha": "7ff10539151da2866eac30522c48414db8518ccc",
+      "kind": "test"
+    },
+    {
+      "path": "tests/test_temporal_path_certificates.py",
+      "archive_path": "tests/test_temporal_path_certificates.py",
+      "blob_sha": "f50ae1fd8590d66d5297930b9cba1f7bd5fc50b7",
+      "kind": "test"
+    },
+    {
+      "path": "tests/test_world_coherent_reachability_boundary.py",
+      "archive_path": "tests/test_world_coherent_reachability_boundary.py",
+      "blob_sha": "093751cd20e04494e2c6e9f5d67f8b634bec9f80",
+      "kind": "test"
+    },
+    {
+      "path": "tests/test_world_path_certificates.py",
+      "archive_path": "tests/test_world_path_certificates.py",
+      "blob_sha": "694185b9b955a72fc698b555692396b1ba3243a7",
+      "kind": "test"
+    },
+    {
+      "path": "tests/test_world_reconstruction.py",
+      "archive_path": "tests/test_world_reconstruction.py",
+      "blob_sha": "93b2f9e35bc18d9f49149bb026ab20b44ed3232d",
+      "kind": "test"
+    },
+    {
+      "path": "validation/bam_assay_bit_error_v1/protocol_v1.json",
+      "archive_path": "validation/bam_assay_bit_error_v1/protocol_v1.json",
+      "blob_sha": "1e5fc1d8ec4a8ba0d4bd2af08f0959824c95232a",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_assay_bit_error_v1/result_receipt_v1.json",
+      "archive_path": "validation/bam_assay_bit_error_v1/result_receipt_v1.json",
+      "blob_sha": "eeb91391aee0047ee10c0669dcbb2928193d762e",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_counterfactual_identifiability_v1/protocol_v1.json",
+      "archive_path": "validation/bam_counterfactual_identifiability_v1/protocol_v1.json",
+      "blob_sha": "d8c8a9ede1006d34690ed0427d5893f2ae2a3afd",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_counterfactual_identifiability_v1/result_summary_v1.json",
+      "archive_path": "validation/bam_counterfactual_identifiability_v1/result_summary_v1.json",
+      "blob_sha": "90e59063f106b2411a18d31a52f3628b6c958594",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_decision_robustness_margin_v1/protocol_v1.json",
+      "archive_path": "validation/bam_decision_robustness_margin_v1/protocol_v1.json",
+      "blob_sha": "39d555f663a1e7bd0997929fc557cc87b9eb6537",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_decision_robustness_margin_v1/result_summary_v1.json",
+      "archive_path": "validation/bam_decision_robustness_margin_v1/result_summary_v1.json",
+      "blob_sha": "45627b326e643f7234ffd8411805de6dc0ff7dbd",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_detection_effort_v1/protocol.json",
+      "archive_path": "validation/bam_detection_effort_v1/protocol.json",
+      "blob_sha": "5a3a7411f19d8bfbb2e3c63f44fecd74e589efe5",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_detection_effort_v1/result_receipt.json",
+      "archive_path": "validation/bam_detection_effort_v1/result_receipt.json",
+      "blob_sha": "8fb029cb3ad31cd706217d98be6dac3230da47a8",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_detection_prior_calibration_v1/protocol.json",
+      "archive_path": "validation/bam_detection_prior_calibration_v1/protocol.json",
+      "blob_sha": "4ec61435a715088591bcb3c004476d2f62ee4d09",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_detection_prior_calibration_v1/result_receipt.json",
+      "archive_path": "validation/bam_detection_prior_calibration_v1/result_receipt.json",
+      "blob_sha": "83101fcfc42b92f83014a03ace39d2398c3dd071",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_ecological_expansion_margin_v1/protocol_v1.json",
+      "archive_path": "validation/bam_ecological_expansion_margin_v1/protocol_v1.json",
+      "blob_sha": "25828766f7340d52a14ab0b6ae049a0543b2362a",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_ecological_expansion_margin_v1/result_summary_v1.json",
+      "archive_path": "validation/bam_ecological_expansion_margin_v1/result_summary_v1.json",
+      "blob_sha": "f45c5b6206c2bbe34f99ae206dc9ac6377fe7aa5",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_future_assay_observation_v1/protocol_v1.json",
+      "archive_path": "validation/bam_future_assay_observation_v1/protocol_v1.json",
+      "blob_sha": "e443c6f500879ca62605c4d2e537d45aa5a9ca92",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_future_assay_observation_v1/result_summary_v1.json",
+      "archive_path": "validation/bam_future_assay_observation_v1/result_summary_v1.json",
+      "blob_sha": "857bad57df8ed8bc689c1f30a7ebb96ce5fb7e14",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_future_target_evidence_v1/protocol_v1.json",
+      "archive_path": "validation/bam_future_target_evidence_v1/protocol_v1.json",
+      "blob_sha": "6e21e0a21f0e09fbb7efecdfa0d929699afd5794",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_future_target_evidence_v1/result_summary_v1.json",
+      "archive_path": "validation/bam_future_target_evidence_v1/result_summary_v1.json",
+      "blob_sha": "34f4da0fd7f93957a0e1d4554b4503a7189c4437",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_geometry_768_v1/protocol_v1.json",
+      "archive_path": "validation/bam_geometry_768_v1/protocol_v1.json",
+      "blob_sha": "8c3d776e214f90b495c0f8e310849864ea808ace",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_geometry_768_v1/result_receipt_v1.json",
+      "archive_path": "validation/bam_geometry_768_v1/result_receipt_v1.json",
+      "blob_sha": "8b2aadb429099e61160a47e824dc66fa20b9f79e",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_geometry_response_envelopes_v1/contract.json",
+      "archive_path": "validation/bam_geometry_response_envelopes_v1/contract.json",
+      "blob_sha": "8237e3b188cb083e693e7c844839c6a3b1c876fa",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_geometry_response_envelopes_v1/result_receipt.json",
+      "archive_path": "validation/bam_geometry_response_envelopes_v1/result_receipt.json",
+      "blob_sha": "6db09ea90d5a3993946f363e6967ead3383f46a9",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_identifiability_theory_v1/protocol_v1.json",
+      "archive_path": "validation/bam_identifiability_theory_v1/protocol_v1.json",
+      "blob_sha": "e89cf152f96d8865f5ebf8b6971e10bc05249494",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_identifiability_theory_v1/targeted_measurement_exact_audit_summary_v1.json",
+      "archive_path": "validation/bam_identifiability_theory_v1/targeted_measurement_exact_audit_summary_v1.json",
+      "blob_sha": "2209b3df3311db92345a3f627fd85e452447d7be",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_joint_uncertainty_lattice_v1/protocol_v1.json",
+      "archive_path": "validation/bam_joint_uncertainty_lattice_v1/protocol_v1.json",
+      "blob_sha": "e7ca6a40e3d1a39232368a479fc4e282b961e207",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_joint_uncertainty_lattice_v1/result_summary_v1.json",
+      "archive_path": "validation/bam_joint_uncertainty_lattice_v1/result_summary_v1.json",
+      "blob_sha": "c197cb298b1d20fd410a5abf7634b5784f904f64",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_one_axis_paired_v1/post_exposure_expected_v1.json",
+      "archive_path": "validation/bam_one_axis_paired_v1/post_exposure_expected_v1.json",
+      "blob_sha": "bd34423ba74aa017bfc7f5b8db61f99cdd42690f",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_one_axis_paired_v1/replay_receipt_v1.json",
+      "archive_path": "validation/bam_one_axis_paired_v1/replay_receipt_v1.json",
+      "blob_sha": "bb0305db42f00af5eb5f802604bf11fdb1b8f2a4",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_one_missed_G_v1/protocol_v1.json",
+      "archive_path": "validation/bam_one_missed_G_v1/protocol_v1.json",
+      "blob_sha": "93d86801b2bcad596fea5d94dacd33b9c6461032",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_one_missed_G_v1/result_receipt_v1.json",
+      "archive_path": "validation/bam_one_missed_G_v1/result_receipt_v1.json",
+      "blob_sha": "16c8fc47bf27547fa7a758e224d7b17240f8b12d",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_partial_local_assay_v1/protocol_v1.json",
+      "archive_path": "validation/bam_partial_local_assay_v1/protocol_v1.json",
+      "blob_sha": "38c07e6e0a28b655ead5f0bd80d68564413ac80a",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_partial_local_assay_v1/result_receipt_v1.json",
+      "archive_path": "validation/bam_partial_local_assay_v1/result_receipt_v1.json",
+      "blob_sha": "bbf4308513d5cb17046e2bae9419bd7b52f26d4f",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_stochastic_assay_risk_v1/protocol_v1.json",
+      "archive_path": "validation/bam_stochastic_assay_risk_v1/protocol_v1.json",
+      "blob_sha": "d2b250fba80bae88481053d1e51bc515001ec655",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_stochastic_assay_risk_v1/result_summary_v1.json",
+      "archive_path": "validation/bam_stochastic_assay_risk_v1/result_summary_v1.json",
+      "blob_sha": "d16c4638675618907bc358916aa77a037a027bcc",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_structured_counterfactuals_v1/protocol_v1.json",
+      "archive_path": "validation/bam_structured_counterfactuals_v1/protocol_v1.json",
+      "blob_sha": "e776687f3b0526fa42a30209126fde870b2ac0e7",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_structured_counterfactuals_v1/result_summary_v1.json",
+      "archive_path": "validation/bam_structured_counterfactuals_v1/result_summary_v1.json",
+      "blob_sha": "74172dbcc9359172617d5ef62e43f4e889e10595",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_systematic_site_error_v1/protocol_v1.json",
+      "archive_path": "validation/bam_systematic_site_error_v1/protocol_v1.json",
+      "blob_sha": "65a0a3dbbbdfe3234890670b98716f841adbc933",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_systematic_site_error_v1/result_receipt_v1.json",
+      "archive_path": "validation/bam_systematic_site_error_v1/result_receipt_v1.json",
+      "blob_sha": "3912e66bac72d1111cdfbb46e0d4d06c9da578b5",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_target_quotient_v1/protocol_v1.json",
+      "archive_path": "validation/bam_target_quotient_v1/protocol_v1.json",
+      "blob_sha": "75ace9e510d64281efc04d161955f137dcbae354",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/bam_target_quotient_v1/result_summary_v1.json",
+      "archive_path": "validation/bam_target_quotient_v1/result_summary_v1.json",
+      "blob_sha": "9a9eb191b0b750d8f2a5ad31d56e1471a7e79b73",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/continuous_schedule_theory_v1/protocol.json",
+      "archive_path": "validation/continuous_schedule_theory_v1/protocol.json",
+      "blob_sha": "b344edd162c77d41f1453de7aaa81d21d023297a",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/continuous_schedule_theory_v1/README.md",
+      "archive_path": "validation/continuous_schedule_theory_v1/README.md",
+      "blob_sha": "26d8d27ba56d80854124d2c712f258b440b35382",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/continuous_schedule_theory_v1/result.json",
+      "archive_path": "validation/continuous_schedule_theory_v1/result.json",
+      "blob_sha": "16eaad3f325797f6edf566ccdeca52623fd9efe6",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/continuous_schedule_theory_v1/run.py",
+      "archive_path": "validation/continuous_schedule_theory_v1/run.py",
+      "blob_sha": "c888f707a0f2d560825476bbf16087b8d9034bf5",
+      "kind": "code"
+    },
+    {
+      "path": "validation/eog_original_idea_analyst_worlds_v3/protocol_v3.json",
+      "archive_path": "validation/eog_original_idea_analyst_worlds_v3/protocol_v3.json",
+      "blob_sha": "45f05b630aea656c0b3cf450f11c9498589849a3",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_analyst_worlds_v3/result_summary_v3.json",
+      "archive_path": "validation/eog_original_idea_analyst_worlds_v3/result_summary_v3.json",
+      "blob_sha": "17369aec4ed2ef05bfa30722a58fca2de9047866",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_asof_time_source_v44/protocol_v44.json",
+      "archive_path": "validation/eog_original_idea_asof_time_source_v44/protocol_v44.json",
+      "blob_sha": "b0e18678d5730fdd5813c0bedebcc308ecd4b23a",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_asof_time_source_v44/result_frozen_v44.json",
+      "archive_path": "validation/eog_original_idea_asof_time_source_v44/result_frozen_v44.json",
+      "blob_sha": "50fa6bed5aad308bc0fe17cd835b0c0d20aec1a6",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_directed_temporal_flow_v5/protocol_v5.json",
+      "archive_path": "validation/eog_original_idea_directed_temporal_flow_v5/protocol_v5.json",
+      "blob_sha": "ce23e2d1fbe9d350a8c5fc16f69ea20b68cf7b7f",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_directed_temporal_flow_v5/result_summary_v5.json",
+      "archive_path": "validation/eog_original_idea_directed_temporal_flow_v5/result_summary_v5.json",
+      "blob_sha": "abac1d458cad6669020b452d4b17801d6cc320ef",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_marginal_topology_v10/protocol_v10.json",
+      "archive_path": "validation/eog_original_idea_marginal_topology_v10/protocol_v10.json",
+      "blob_sha": "1653f8956b4a6965e228ed895458afd953ec8bd4",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_marginal_topology_v10/result_summary_v10.json",
+      "archive_path": "validation/eog_original_idea_marginal_topology_v10/result_summary_v10.json",
+      "blob_sha": "b36dae775a5a55fbc7c5a182115ad3d0c11c9b1f",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_random_topology_v12/protocol_v12.json",
+      "archive_path": "validation/eog_original_idea_random_topology_v12/protocol_v12.json",
+      "blob_sha": "c586e20c1eba3942fba9ad88a9e8250086912559",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_random_topology_v12/result_summary_v12.json",
+      "archive_path": "validation/eog_original_idea_random_topology_v12/result_summary_v12.json",
+      "blob_sha": "f04d6f54d7c9366d93d65206c7fbbbc641df2dd7",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_source_confluence_v19/protocol_v19.json",
+      "archive_path": "validation/eog_original_idea_source_confluence_v19/protocol_v19.json",
+      "blob_sha": "fd584277f98a5d9accca80ce42eec6e1dbe9feec",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_source_confluence_v19/result_summary_v19.json",
+      "archive_path": "validation/eog_original_idea_source_confluence_v19/result_summary_v19.json",
+      "blob_sha": "e49b6cb8552a23bbd9ff22c8182ef545a0c3ad94",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_source_history_memory_v21/protocol_v21.json",
+      "archive_path": "validation/eog_original_idea_source_history_memory_v21/protocol_v21.json",
+      "blob_sha": "5b80f13d92bf9c537214639010c765b3fe6bfdfd",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_source_history_memory_v21/result_summary_v21.json",
+      "archive_path": "validation/eog_original_idea_source_history_memory_v21/result_summary_v21.json",
+      "blob_sha": "c8340b16f660ee652bfff2f8306e28e276736a1c",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_source_opportunity_v45/protocol_v45.json",
+      "archive_path": "validation/eog_original_idea_source_opportunity_v45/protocol_v45.json",
+      "blob_sha": "b45eb963f0dc46e5d045fb64d4455205ceae1912",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_source_opportunity_v45/result_frozen_v45.json",
+      "archive_path": "validation/eog_original_idea_source_opportunity_v45/result_frozen_v45.json",
+      "blob_sha": "11791aaf4d27701fb5e55ef179f3d52bfd132e4d",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_source_placement_v18/protocol_v18.json",
+      "archive_path": "validation/eog_original_idea_source_placement_v18/protocol_v18.json",
+      "blob_sha": "33ad07afbf97fc5273d2e63df1a8a819921e6deb",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_source_placement_v18/result_summary_v18.json",
+      "archive_path": "validation/eog_original_idea_source_placement_v18/result_summary_v18.json",
+      "blob_sha": "b6207de6a8da6367a9ca2500d54c8b9126842d61",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_source_turnover_v20/protocol_v20.json",
+      "archive_path": "validation/eog_original_idea_source_turnover_v20/protocol_v20.json",
+      "blob_sha": "37d782c7ff4e4a3caba07603606338e1abb16c1d",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_source_turnover_v20/result_summary_v20.json",
+      "archive_path": "validation/eog_original_idea_source_turnover_v20/result_summary_v20.json",
+      "blob_sha": "c2741baca3e0d00db0b94938da9d77b50f93c090",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_temporal_evidence_v43/protocol_v43.json",
+      "archive_path": "validation/eog_original_idea_temporal_evidence_v43/protocol_v43.json",
+      "blob_sha": "57b7227a93b2c50a11f505e226b965e64beecf53",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_temporal_evidence_v43/result_locked_v43.json",
+      "archive_path": "validation/eog_original_idea_temporal_evidence_v43/result_locked_v43.json",
+      "blob_sha": "4578053dda5cc99122dc147e1800199e9a662498",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_virtual_worlds_v1/protocol_v1.json",
+      "archive_path": "validation/eog_original_idea_virtual_worlds_v1/protocol_v1.json",
+      "blob_sha": "ce28fa0fd509ba4b4660587517540b17059c5f84",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_virtual_worlds_v1/result_summary_v1.json",
+      "archive_path": "validation/eog_original_idea_virtual_worlds_v1/result_summary_v1.json",
+      "blob_sha": "05a0ddd5f88502be3258d27240077c2e0f677dec",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_virtual_worlds_v2/protocol_v2.json",
+      "archive_path": "validation/eog_original_idea_virtual_worlds_v2/protocol_v2.json",
+      "blob_sha": "1c6c66355bd4c601674eb16d8ff20dca4d5e65fa",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_virtual_worlds_v2/result_summary_v2.json",
+      "archive_path": "validation/eog_original_idea_virtual_worlds_v2/result_summary_v2.json",
+      "blob_sha": "cee0c1c171e77cc29a409f13c18ed7636b88a00b",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_world_growth_v8/protocol_v8.json",
+      "archive_path": "validation/eog_original_idea_world_growth_v8/protocol_v8.json",
+      "blob_sha": "fdf445c7f64f3595aeb49eb3f959ad560d359ce5",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_world_growth_v8/result_summary_v8.json",
+      "archive_path": "validation/eog_original_idea_world_growth_v8/result_summary_v8.json",
+      "blob_sha": "fffc7e2420b7d315044d1348940282103b6c7f9e",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_world_universe_v6/protocol_v6.json",
+      "archive_path": "validation/eog_original_idea_world_universe_v6/protocol_v6.json",
+      "blob_sha": "2e96c8eaf167f217c555838e3545d5373f7c1475",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_original_idea_world_universe_v6/result_summary_v6.json",
+      "archive_path": "validation/eog_original_idea_world_universe_v6/result_summary_v6.json",
+      "blob_sha": "6ea00b7b23870c26e4f40a64a38c6891295685a7",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_v3_joint_world_engine/integrated_protocol_v1.json",
+      "archive_path": "validation/eog_v3_joint_world_engine/integrated_protocol_v1.json",
+      "blob_sha": "c5afe4ba6e9d56585de16e57832c4df31dae032a",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_v3_joint_world_engine/integrated_result_summary_v1.json",
+      "archive_path": "validation/eog_v3_joint_world_engine/integrated_result_summary_v1.json",
+      "blob_sha": "98037480d0ef6940da0b91634423a5bd1d112830",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_v3_joint_world_engine/public_api_contract_v1.json",
+      "archive_path": "validation/eog_v3_joint_world_engine/public_api_contract_v1.json",
+      "blob_sha": "c63e6c6d007d1acc28ca1aaa4f449335a94200e0",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/claim_ledger_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/claim_ledger_v1.json",
+      "blob_sha": "41dac5e67bced0f7d6c0a8e3bb7fdb8fa816b722",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/glanville_genetic_origin_preflight_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/glanville_genetic_origin_preflight_v1.json",
+      "blob_sha": "9adc2e0800d77061b6cceb9ef5cee0a929323d03",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_11island_habitat_paired_observed_frozen_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_11island_habitat_paired_observed_frozen_v1.json",
+      "blob_sha": "9271d57835d498db06f6bd79943cf9b09f4cf997",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_11island_habitat_paired_protocol_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_11island_habitat_paired_protocol_v1.json",
+      "blob_sha": "b4640c56a8acfd5be95bf81bd782be24e946fc08",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_2020_2021_island_literature_crosswalk_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_2020_2021_island_literature_crosswalk_v1.json",
+      "blob_sha": "fc667f4b6e9539708e277f808668a3962a60da1e",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_2026_april_boundary_postexposure_contract_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_2026_april_boundary_postexposure_contract_v1.json",
+      "blob_sha": "567f39075bfd3df19d6d4a4117881e62fd68af8e",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_2026_april_year_mapping_frozen_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_2026_april_year_mapping_frozen_v1.json",
+      "blob_sha": "cff7451ddd5dc53a7b7357e65056c6a821ce7633",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_2026_direct_observation_qc_protocol_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_2026_direct_observation_qc_protocol_v1.json",
+      "blob_sha": "a147914ed596371d6430cdcb07773d31c094a00a",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_2026_source_metadata_frozen_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_2026_source_metadata_frozen_v1.json",
+      "blob_sha": "2e4e9ab779ac18e40f144487d88bc94037d8c013",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_2026_structural_presence_qc_frozen_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_2026_structural_presence_qc_frozen_v1.json",
+      "blob_sha": "37cf1f5d8a1b149fde980ee45552b98a0005417d",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_2026_two_file_byte_parity_frozen_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_2026_two_file_byte_parity_frozen_v1.json",
+      "blob_sha": "5ed38bb51ce5f274e4afa567d6ad51755ad0f29c",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_2026_two_file_physical_headers_frozen_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_2026_two_file_physical_headers_frozen_v1.json",
+      "blob_sha": "7c507e37ee54739243b08b219b1011ca459f9c4b",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_2026_year_date_discordance_frozen_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_2026_year_date_discordance_frozen_v1.json",
+      "blob_sha": "de26454805d340ee1aff2d0c376c72b125615ae8",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_2026_year_date_exploratory_contract_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_2026_year_date_exploratory_contract_v1.json",
+      "blob_sha": "e27e7237cbbb05e500196594b6f71f3c2a681a8e",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_directional_origin_preflight_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_directional_origin_preflight_v1.json",
+      "blob_sha": "9800b7382c603d7eee06935321e37d9928f3018d",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_header_schema_contract_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_header_schema_contract_v1.json",
+      "blob_sha": "857c9c569febdde766d5d1d24fedd66fcf407df2",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_historical_public_vintages_frozen_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_historical_public_vintages_frozen_v1.json",
+      "blob_sha": "d50d9f1a87328e97f1eff45ee30848273987a748",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_island_0_33_sensitivity_observed_frozen_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_island_0_33_sensitivity_observed_frozen_v1.json",
+      "blob_sha": "63483286ceb782f6499493d1934ea1dfa175e730",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_island_0_33_sensitivity_protocol_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_island_0_33_sensitivity_protocol_v1.json",
+      "blob_sha": "09aa9e6a3034f4295f142741e3ba0cca7400b3b1",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_next_breeding_direct_positive_observed_frozen_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_next_breeding_direct_positive_observed_frozen_v1.json",
+      "blob_sha": "d2c3d5e4c89fd2083538932e1698160bd78e70ce",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_next_breeding_direct_positive_protocol_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_next_breeding_direct_positive_protocol_v1.json",
+      "blob_sha": "b7b86d30feda0caf1877ed22a68b6230f5229ca2",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_niskanen_v8_v10_registered_digest_match_frozen_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_niskanen_v8_v10_registered_digest_match_frozen_v1.json",
+      "blob_sha": "c2f03cb3b276daa6a92068fb78538aeeea285b61",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_parent_recruit_2025_sourceonly_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_parent_recruit_2025_sourceonly_v1.json",
+      "blob_sha": "fc1fa382b0b3296ab3daad0c68075cd614ae8bed",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_pre2015_direct_code_switch_protocol_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_pre2015_direct_code_switch_protocol_v1.json",
+      "blob_sha": "17e3f95566daeb0b3505f2bcfad4a009940fd4e0",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_pre2015_first_direct_site_code_frozen_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_pre2015_first_direct_site_code_frozen_v1.json",
+      "blob_sha": "edfb4e14a54dcecd9be9e14bed3ffbc5877a426f",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_pre2015_followup_horizon_observed_frozen_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_pre2015_followup_horizon_observed_frozen_v1.json",
+      "blob_sha": "b22686f1c14d32c944b6dce60b2cc5dd819b5c37",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_pre2015_followup_horizon_protocol_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_pre2015_followup_horizon_protocol_v1.json",
+      "blob_sha": "edd171dc895d0cb91b5a07e824c7dcc597aff30c",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_pre2015_island_location_crosswalk_observed_frozen_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_pre2015_island_location_crosswalk_observed_frozen_v1.json",
+      "blob_sha": "4ddbcc7460dd07a11d755c9dcf1341e7f4eb06a3",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_pre2015_island_location_crosswalk_protocol_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_pre2015_island_location_crosswalk_protocol_v1.json",
+      "blob_sha": "176c699793a87dc554874a03e808a31ff00fb9cc",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_pre2015_later_site_switch_observed_frozen_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_pre2015_later_site_switch_observed_frozen_v1.json",
+      "blob_sha": "c635080eef6f3293397ca7d3dcc0d4c84c2094f7",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_pre2015_later_site_switch_protocol_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_pre2015_later_site_switch_protocol_v1.json",
+      "blob_sha": "f54c5156bc452e20b694be21490d2c8b386914cc",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_ranke2021_published_comparator_frozen_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_ranke2021_published_comparator_frozen_v1.json",
+      "blob_sha": "c86dfe75cfb6606749c762b1c5ddd6ad0d0c9074",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_ranke2021_published_recruit_comparator_source_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_ranke2021_published_recruit_comparator_source_v1.json",
+      "blob_sha": "46f05c4201897672a9843132dc580eee599b5bd4",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_saatoglu2021_provenance_preflight_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_saatoglu2021_provenance_preflight_v1.json",
+      "blob_sha": "d0d88af5a14ba6ede113458af27509a1ab5ea19f",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_saatoglu2021_provenance_result_frozen_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_saatoglu2021_provenance_result_frozen_v1.json",
+      "blob_sha": "39de96d26ec5e8eaaf73868f7d929adec397d890",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_saatoglu2021_public_byte_probe_observed_frozen_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_saatoglu2021_public_byte_probe_observed_frozen_v1.json",
+      "blob_sha": "8248e2dc36258524ba4e215dfdf642f1a2e6b515",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_source_metadata_frozen_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/helgeland_source_metadata_frozen_v1.json",
+      "blob_sha": "a5565acf6b676dcf40500a94d1b7641ae46b54e5",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/lepanthes_pre_response_catalog_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/lepanthes_pre_response_catalog_v1.json",
+      "blob_sha": "604d216ed586b8dc5b6f6502157a664c090da77f",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/matched_readout_crossover_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/matched_readout_crossover_v1.json",
+      "blob_sha": "45303bece306176b8486b43aedcf0f16d84389e2",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/matched_source_history_exploratory_result_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/matched_source_history_exploratory_result_v1.json",
+      "blob_sha": "6f6d4372e2f6f9ed85666a1f2b3e1684c919a483",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/metadata_candidate_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/metadata_candidate_v1.json",
+      "blob_sha": "bba04a540dd2b5808f7128fead2885b040a0fc68",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/readout_marginal_value_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/readout_marginal_value_v1.json",
+      "blob_sha": "c1aad4e44cef0bee11c728df2927f51b35a394b5",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/v23_readout_synergy_decomposition_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/v23_readout_synergy_decomposition_v1.json",
+      "blob_sha": "5db39ca55785ee9ee7b0e317dafb51aa52123e36",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/eog_virtual_world_ecology_synthesis_v1/v23_readout_witness_boundary_v1.json",
+      "archive_path": "validation/eog_virtual_world_ecology_synthesis_v1/v23_readout_witness_boundary_v1.json",
+      "blob_sha": "66fa492bd558cd894fabce4d33c24df3179a72f7",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/independent_stochastic_bam_v3/protocol_v3.json",
+      "archive_path": "validation/independent_stochastic_bam_v3/protocol_v3.json",
+      "blob_sha": "70f2515be0245bf94f8fd1aa6f48487c68ffd757",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/independent_stochastic_bam_v3/result_summary_v3.json",
+      "archive_path": "validation/independent_stochastic_bam_v3/result_summary_v3.json",
+      "blob_sha": "90c4c3b50de37afd68c81dad5941aa4a2dc39ae6",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/independent_stochastic_temporal_v3_2/protocol_v3_2.json",
+      "archive_path": "validation/independent_stochastic_temporal_v3_2/protocol_v3_2.json",
+      "blob_sha": "510b00f1091d674a01ed4088b4551b98c651fd85",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/independent_stochastic_temporal_v3_2/result_summary_v3_2.json",
+      "archive_path": "validation/independent_stochastic_temporal_v3_2/result_summary_v3_2.json",
+      "blob_sha": "857d36a13d296f3c1a777878d3920f690962ff79",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/joint_clock_gap_speed_frontier_v1/protocol_v1.json",
+      "archive_path": "validation/joint_clock_gap_speed_frontier_v1/protocol_v1.json",
+      "blob_sha": "cb5e7414d15a2ca39083bad80ecad6bcd5d6ca48",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/joint_clock_gap_speed_frontier_v1/README.md",
+      "archive_path": "validation/joint_clock_gap_speed_frontier_v1/README.md",
+      "blob_sha": "1c084344f468e9139c5c6d57b36328419d325786",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/joint_clock_gap_speed_frontier_v1/result_v1.json",
+      "archive_path": "validation/joint_clock_gap_speed_frontier_v1/result_v1.json",
+      "blob_sha": "f6613f4e8cf7c9ad00b3d02bea800db5508ee3fb",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/joint_clock_gap_speed_frontier_v1/run.py",
+      "archive_path": "validation/joint_clock_gap_speed_frontier_v1/run.py",
+      "blob_sha": "5746fb370ba68333faf85c2bceec81540648a611",
+      "kind": "code"
+    },
+    {
+      "path": "validation/known_truth_bam_direct_evidence_v2_2/protocol_v2_2.json",
+      "archive_path": "validation/known_truth_bam_direct_evidence_v2_2/protocol_v2_2.json",
+      "blob_sha": "076a2d13267337c3e10165f8fffc4c62c010a94d",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/known_truth_bam_direct_evidence_v2_2/result_summary_v2_2.json",
+      "archive_path": "validation/known_truth_bam_direct_evidence_v2_2/result_summary_v2_2.json",
+      "blob_sha": "a453310521327300a89279f05a5dab38c426cd45",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/known_truth_bam_direct_movement_v2_3/result_summary_v2_3.json",
+      "archive_path": "validation/known_truth_bam_direct_movement_v2_3/result_summary_v2_3.json",
+      "blob_sha": "756541156b20c7d3adfaf324c69f8dc83d987107",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/known_truth_bam_v2_1/protocol_v2_1.json",
+      "archive_path": "validation/known_truth_bam_v2_1/protocol_v2_1.json",
+      "blob_sha": "a26cebad73260f49b566c8ee64de69f8894452e6",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/known_truth_bam_v2_1/residual_ambiguity_audit_contract_v2_1.json",
+      "archive_path": "validation/known_truth_bam_v2_1/residual_ambiguity_audit_contract_v2_1.json",
+      "blob_sha": "64bc6cfed505654a5fa25deb4511368bdc3501b5",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/known_truth_bam_v2_1/residual_ambiguity_summary_v2_1.json",
+      "archive_path": "validation/known_truth_bam_v2_1/residual_ambiguity_summary_v2_1.json",
+      "blob_sha": "a5520ddf6803bf78bd5870a0ad7c6919883c05c6",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/known_truth_bam_v2_1/result_summary_v2_1.json",
+      "archive_path": "validation/known_truth_bam_v2_1/result_summary_v2_1.json",
+      "blob_sha": "52005f415a9a38ed6884c2594bb32de7295d02fa",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/known_truth_bam_v2_2/parameter_alias_audit_contract_v2_2.json",
+      "archive_path": "validation/known_truth_bam_v2_2/parameter_alias_audit_contract_v2_2.json",
+      "blob_sha": "f100bcebe0740f78d2b9dc33c5939112f72b2887",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/known_truth_bam_v2_2/parameter_alias_summary_v2_2.json",
+      "archive_path": "validation/known_truth_bam_v2_2/parameter_alias_summary_v2_2.json",
+      "blob_sha": "b756ee633bb298b348b6ee89cfddcf9a316b62fa",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/known_truth_bam_v2_2/protocol_v2_2.json",
+      "archive_path": "validation/known_truth_bam_v2_2/protocol_v2_2.json",
+      "blob_sha": "450d6652317beb51cd80e4031adfd433edce690f",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/known_truth_bam_v2_2/result_summary_v2_2.json",
+      "archive_path": "validation/known_truth_bam_v2_2/result_summary_v2_2.json",
+      "blob_sha": "d4118a6a5141fd79fe1e8a9a76f4cb026fb3f0f7",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/known_truth_bam_v2_3/protocol_v2_3.json",
+      "archive_path": "validation/known_truth_bam_v2_3/protocol_v2_3.json",
+      "blob_sha": "4ca8e2a8a4200b57553dda94db9da8d087205206",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/known_truth_bam_v2_3/result_summary_v2_3.json",
+      "archive_path": "validation/known_truth_bam_v2_3/result_summary_v2_3.json",
+      "blob_sha": "651e191a1513dea720c7a2188cba6ff3c9f57c48",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/known_truth_bam_v2/factorial_summary_v2.json",
+      "archive_path": "validation/known_truth_bam_v2/factorial_summary_v2.json",
+      "blob_sha": "caa13d77658cc6278aaa931bcf1ee904cad9fcd4",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/known_truth_bam_v2/protocol_v2.json",
+      "archive_path": "validation/known_truth_bam_v2/protocol_v2.json",
+      "blob_sha": "b3473c18fbccc066d4d94d77803042173aa8131e",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/known_truth_bam_v3/protocol_v3.json",
+      "archive_path": "validation/known_truth_bam_v3/protocol_v3.json",
+      "blob_sha": "60664000a71a6fd55bc6a72f1925e0f97361ceef",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/known_truth_bam_v3/result_summary_v3.json",
+      "archive_path": "validation/known_truth_bam_v3/result_summary_v3.json",
+      "blob_sha": "a77ed32f40610e1e51567347a7e8fe3e572449d6",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/known_truth_programme_manifest_v1.json",
+      "archive_path": "validation/known_truth_programme_manifest_v1.json",
+      "blob_sha": "d098794eac9dd33928afcec1807483057465da93",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/multilandscape_stochastic_bam_v4/protocol_v4.json",
+      "archive_path": "validation/multilandscape_stochastic_bam_v4/protocol_v4.json",
+      "blob_sha": "cccd3feb7f271b9ff6e7d28ffefce8ddff609f39",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/multilandscape_stochastic_bam_v4/result_summary_v4.json",
+      "archive_path": "validation/multilandscape_stochastic_bam_v4/result_summary_v4.json",
+      "blob_sha": "f5f1c8e970d9840254420fe33dd550cef9c01062",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/occurrence_conditioned_minrelax_v1/protocol_v1.json",
+      "archive_path": "validation/occurrence_conditioned_minrelax_v1/protocol_v1.json",
+      "blob_sha": "48c313530fbb2eedc6acd78d079ae8df47137ae5",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/occurrence_conditioned_source_analyst_v2/protocol_v2.json",
+      "archive_path": "validation/occurrence_conditioned_source_analyst_v2/protocol_v2.json",
+      "blob_sha": "bbb6971517cdeda32bf28711556e60ca4dfc38d3",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/occurrence_conditioned_source_minrelax_v2/protocol_v2.json",
+      "archive_path": "validation/occurrence_conditioned_source_minrelax_v2/protocol_v2.json",
+      "blob_sha": "408633ec4209ba58f5492d7b1a71a51f8919ba2f",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/occurrence_conditioned_source_minrelax_v2/result_receipt_v2.json",
+      "archive_path": "validation/occurrence_conditioned_source_minrelax_v2/result_receipt_v2.json",
+      "blob_sha": "90b22087bbdd9a8cd5a7314da8cd4041c2a292d0",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/occurrence_conditioned_source_minrelax_v3/frozen_aggregate_summary_v3.json",
+      "archive_path": "validation/occurrence_conditioned_source_minrelax_v3/frozen_aggregate_summary_v3.json",
+      "blob_sha": "63111e496a685e5786f46e705b8794f54ffa04c7",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/occurrence_conditioned_source_minrelax_v3/protocol_v3.json",
+      "archive_path": "validation/occurrence_conditioned_source_minrelax_v3/protocol_v3.json",
+      "blob_sha": "942b40cbbfec7a3f97e69693b37005fac7616c13",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/occurrence_conditioned_source_minrelax_v4/frozen_aggregate_summary_v4.json",
+      "archive_path": "validation/occurrence_conditioned_source_minrelax_v4/frozen_aggregate_summary_v4.json",
+      "blob_sha": "6286275a37c614c21434a349293aafe349821c0a",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/occurrence_conditioned_source_minrelax_v4/protocol_v4.json",
+      "archive_path": "validation/occurrence_conditioned_source_minrelax_v4/protocol_v4.json",
+      "blob_sha": "0d82292740846822e0293c1913d1d9591afff320",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/restrictiveness_ambiguity_v3_1/audit_contract_v3_1.json",
+      "archive_path": "validation/restrictiveness_ambiguity_v3_1/audit_contract_v3_1.json",
+      "blob_sha": "f38eeb8a4733d825fcb659ac8ff577a1105bf9a2",
+      "kind": "summary"
+    },
+    {
+      "path": "validation/restrictiveness_ambiguity_v3_1/audit_summary_v3_1.json",
+      "archive_path": "validation/restrictiveness_ambiguity_v3_1/audit_summary_v3_1.json",
+      "blob_sha": "149b391bf87b37070b16002e250476db9193f4bf",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_landscape_antichain_v6/protocol.json",
+      "archive_path": "validation/temporal_landscape_antichain_v6/protocol.json",
+      "blob_sha": "5bc7e46b46dc6edea1667d15ede6e719f6f8a6d3",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_landscape_antichain_v6/README.md",
+      "archive_path": "validation/temporal_landscape_antichain_v6/README.md",
+      "blob_sha": "ecd3131668ca17a90b43064168b74c9180a09bf3",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_landscape_antichain_v6/result.json",
+      "archive_path": "validation/temporal_landscape_antichain_v6/result.json",
+      "blob_sha": "04dc666e6f4a84a3a66aba22925d1239d14bc8fa",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_landscape_antichain_v6/run.py",
+      "archive_path": "validation/temporal_landscape_antichain_v6/run.py",
+      "blob_sha": "3bc7d253dcf135da8801c766195ed6cc4b4a574b",
+      "kind": "code"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_landscape_antichain_v6/SYNTHESIS_V1_V6.md",
+      "archive_path": "validation/temporal_landscape_antichain_v6/SYNTHESIS_V1_V6.md",
+      "blob_sha": "498c8e30101c1e4c7b89a459aaf4c5712b984b0a",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_landscape_knockout_v3/protocol.json",
+      "archive_path": "validation/temporal_landscape_knockout_v3/protocol.json",
+      "blob_sha": "03f1716909a83997cac3d15e4171564aa57282eb",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_landscape_knockout_v3/README.md",
+      "archive_path": "validation/temporal_landscape_knockout_v3/README.md",
+      "blob_sha": "4f67ffd5ff3e521dfba835a4e6b2ccbcbeb6dc37",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_landscape_knockout_v3/result.json",
+      "archive_path": "validation/temporal_landscape_knockout_v3/result.json",
+      "blob_sha": "a3773c78c4802a8a2ebe840ec8d3f11b8a58e5bc",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_landscape_knockout_v3/run.py",
+      "archive_path": "validation/temporal_landscape_knockout_v3/run.py",
+      "blob_sha": "9247b2d8025f4b5f01923a5608a122ca3165c01c",
+      "kind": "code"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_landscape_mincost_v7/protocol.json",
+      "archive_path": "validation/temporal_landscape_mincost_v7/protocol.json",
+      "blob_sha": "fd0bdae2d26447e30cf7fc3e99e7b61d0ad23f07",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_landscape_mincost_v7/README.md",
+      "archive_path": "validation/temporal_landscape_mincost_v7/README.md",
+      "blob_sha": "5863d4332f5dc5a4724cf1bc605c7da5678f664b",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_landscape_mincost_v7/result.json",
+      "archive_path": "validation/temporal_landscape_mincost_v7/result.json",
+      "blob_sha": "de76e2218881e5df4c21f8b37914f0a5470d1720",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_landscape_mincost_v7/run.py",
+      "archive_path": "validation/temporal_landscape_mincost_v7/run.py",
+      "blob_sha": "55d10841ea91d38ad2e6d750d0163e24f5a2517d",
+      "kind": "code"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_landscape_minimal_cuts_v4/protocol.json",
+      "archive_path": "validation/temporal_landscape_minimal_cuts_v4/protocol.json",
+      "blob_sha": "68e2b5da9680647bcff4d6d7a65e97d10cb3d614",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_landscape_minimal_cuts_v4/README.md",
+      "archive_path": "validation/temporal_landscape_minimal_cuts_v4/README.md",
+      "blob_sha": "2e82e52e62967d557be6e2681a008cbf2aa06e21",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_landscape_minimal_cuts_v4/result.json",
+      "archive_path": "validation/temporal_landscape_minimal_cuts_v4/result.json",
+      "blob_sha": "0201822d0dc9bd801179d83c060069b96afc1ea0",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_landscape_minimal_cuts_v4/run.py",
+      "archive_path": "validation/temporal_landscape_minimal_cuts_v4/run.py",
+      "blob_sha": "c41e7e88c16d33adc33c392f3b54110f4e6f95cb",
+      "kind": "code"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_landscape_restoration_v5/protocol.json",
+      "archive_path": "validation/temporal_landscape_restoration_v5/protocol.json",
+      "blob_sha": "98ca4042d3d9499011f251797b1497504f33d536",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_landscape_restoration_v5/README.md",
+      "archive_path": "validation/temporal_landscape_restoration_v5/README.md",
+      "blob_sha": "779f196c188a896e1da78ebaf4c64f7306fbeddd",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_landscape_restoration_v5/result.json",
+      "archive_path": "validation/temporal_landscape_restoration_v5/result.json",
+      "blob_sha": "179013e14ad969c7a0123289e9d17027fe137ad6",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_landscape_restoration_v5/run.py",
+      "archive_path": "validation/temporal_landscape_restoration_v5/run.py",
+      "blob_sha": "919a121eb178cd34a0e32ee9592f548246ac7983",
+      "kind": "code"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_path_pareto_v2/protocol.json",
+      "archive_path": "validation/temporal_path_pareto_v2/protocol.json",
+      "blob_sha": "9d04e40413b2922f6cbd65b214daea748eba245b",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_path_pareto_v2/README.md",
+      "archive_path": "validation/temporal_path_pareto_v2/README.md",
+      "blob_sha": "0e69a26d654c36c99520078746cb581a52f5cd31",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_path_pareto_v2/result.json",
+      "archive_path": "validation/temporal_path_pareto_v2/result.json",
+      "blob_sha": "5eb8d9ef37fce342bf6fd86f91df6c53cdbd27a1",
+      "kind": "summary"
+    },
+    {
+      "path": "manuscript/unified_eog/review_temporal_v2/temporal_path_pareto_v2/run.py",
+      "archive_path": "validation/temporal_path_pareto_v2/run.py",
+      "blob_sha": "6ca89c68ef8ffd1950ef9257ff3e52278dd1a39f",
+      "kind": "code"
+    }
+  ],
+  "focused_tests": [
+    "tests/test_world_reconstruction.py",
+    "tests/test_known_truth_bam_generality.py",
+    "tests/test_bam_identifiability_theory.py",
+    "tests/test_bam_counterfactual_identifiability.py",
+    "tests/test_bam_structured_counterfactuals.py",
+    "tests/test_bam_future_target_evidence.py",
+    "tests/test_bam_geometry_response_envelopes_v1.py",
+    "tests/test_bam_joint_uncertainty_lattice.py",
+    "tests/test_bam_stochastic_assay_risk.py",
+    "tests/test_occurrence_conditioned_minrelax_v1.py",
+    "tests/test_occurrence_conditioned_source_analyst_v2.py",
+    "tests/test_occurrence_conditioned_source_minrelax_v4.py",
+    "tests/test_eog_original_idea_source_placement_v18.py",
+    "tests/test_eog_original_idea_source_history_memory_v21.py",
+    "tests/test_world_coherent_reachability_boundary.py",
+    "tests/test_world_path_certificates.py",
+    "tests/test_temporal_path_certificates.py"
+  ],
+  "temporal_replays": [
+    {
+      "directory": "validation/joint_clock_gap_speed_frontier_v1",
+      "result": "result_v1.json",
+      "args": [
+        "protocol_v1.json"
+      ]
+    },
+    {
+      "directory": "validation/temporal_path_pareto_v2",
+      "result": "result.json",
+      "args": []
+    },
+    {
+      "directory": "validation/temporal_landscape_knockout_v3",
+      "result": "result.json",
+      "args": []
+    },
+    {
+      "directory": "validation/temporal_landscape_minimal_cuts_v4",
+      "result": "result.json",
+      "args": []
+    },
+    {
+      "directory": "validation/temporal_landscape_restoration_v5",
+      "result": "result.json",
+      "args": []
+    },
+    {
+      "directory": "validation/temporal_landscape_antichain_v6",
+      "result": "result.json",
+      "args": []
+    },
+    {
+      "directory": "validation/temporal_landscape_mincost_v7",
+      "result": "result.json",
+      "args": []
+    },
+    {
+      "directory": "validation/continuous_schedule_theory_v1",
+      "result": "result.json",
+      "args": []
+    }
+  ]
+}
