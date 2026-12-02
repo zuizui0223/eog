@@ -1,0 +1,363 @@
+{
+  "schema": "eog.unified_figure_data.v2",
+  "scope": "Derived from pinned frozen receipts and independent recomputation of the small MRR witnesses. No new ecological scoring or independent biological replication.",
+  "sources": {
+    "prior": {
+      "ref": "cd0a0579d40269e14acfa856880b6d220d7b6dc3",
+      "path": "manuscript/unified_eog/FIGURE_DATA_V1.json",
+      "blob_sha": "e26d580b4787ceb0176f3dcbbbff0bf6a16435ca",
+      "local_path": "manuscript/unified_eog/FIGURE_DATA_V1.json"
+    },
+    "mrr": {
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "path": "validation/occurrence_conditioned_minrelax_v1/protocol_v1.json",
+      "blob_sha": "48c313530fbb2eedc6acd78d079ae8df47137ae5",
+      "local_path": "validation/occurrence_conditioned_minrelax_v1/protocol_v1.json"
+    },
+    "analyst": {
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "path": "validation/occurrence_conditioned_source_analyst_v2/protocol_v2.json",
+      "blob_sha": "bbb6971517cdeda32bf28711556e60ca4dfc38d3",
+      "local_path": "validation/occurrence_conditioned_source_analyst_v2/protocol_v2.json"
+    },
+    "hop": {
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "path": "validation/occurrence_conditioned_source_minrelax_v4/frozen_aggregate_summary_v4.json",
+      "blob_sha": "6286275a37c614c21434a349293aafe349821c0a",
+      "local_path": "validation/occurrence_conditioned_source_minrelax_v4/frozen_aggregate_summary_v4.json"
+    },
+    "geometry": {
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "path": "validation/bam_geometry_response_envelopes_v1/result_receipt.json",
+      "blob_sha": "6db09ea90d5a3993946f363e6967ead3383f46a9",
+      "local_path": "validation/bam_geometry_response_envelopes_v1/result_receipt.json"
+    },
+    "sources": {
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "path": "validation/eog_original_idea_source_placement_v18/result_summary_v18.json",
+      "blob_sha": "b6207de6a8da6367a9ca2500d54c8b9126842d61",
+      "local_path": "validation/eog_original_idea_source_placement_v18/result_summary_v18.json"
+    },
+    "cuts": {
+      "ref": "82ca3e5e12c36f82c8c366ea141c05ac947426ec",
+      "path": "validation/temporal_landscape_minimal_cuts_v4/result.json",
+      "blob_sha": "0201822d0dc9bd801179d83c060069b96afc1ea0",
+      "local_path": "manuscript/unified_eog/source_receipts_v2/cuts.json"
+    },
+    "repair": {
+      "ref": "82ca3e5e12c36f82c8c366ea141c05ac947426ec",
+      "path": "validation/temporal_landscape_restoration_v5/result.json",
+      "blob_sha": "179013e14ad969c7a0123289e9d17027fe137ad6",
+      "local_path": "manuscript/unified_eog/source_receipts_v2/repair.json"
+    },
+    "cost": {
+      "ref": "82ca3e5e12c36f82c8c366ea141c05ac947426ec",
+      "path": "validation/temporal_landscape_mincost_v7/result.json",
+      "blob_sha": "de76e2218881e5df4c21f8b37914f0a5470d1720",
+      "local_path": "manuscript/unified_eog/source_receipts_v2/cost.json"
+    },
+    "opportunity": {
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "path": "validation/eog_original_idea_source_opportunity_v45/result_frozen_v45.json",
+      "blob_sha": "11791aaf4d27701fb5e55ef179f3d52bfd132e4d",
+      "local_path": "validation/eog_original_idea_source_opportunity_v45/result_frozen_v45.json"
+    },
+    "assay": {
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "path": "validation/bam_stochastic_assay_risk_v1/result_summary_v1.json",
+      "blob_sha": "d16c4638675618907bc358916aa77a037a027bcc",
+      "local_path": "validation/bam_stochastic_assay_risk_v1/result_summary_v1.json"
+    }
+  },
+  "f2": {
+    "baseline": [
+      10,
+      1,
+      0
+    ],
+    "base_frontier": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        20,
+        0,
+        0
+      ]
+    ],
+    "added_positive_frontier": [
+      [
+        5,
+        0,
+        1
+      ],
+      [
+        5,
+        1,
+        0
+      ],
+      [
+        20,
+        0,
+        0
+      ]
+    ],
+    "some_frontier": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        15,
+        0,
+        0
+      ]
+    ],
+    "all_frontier": [
+      [
+        15,
+        1,
+        0
+      ],
+      [
+        20,
+        0,
+        0
+      ]
+    ],
+    "counts": {
+      "initial": [
+        7,
+        8
+      ],
+      "same_extended_graph_before": 10,
+      "after": 7,
+      "total": 12,
+      "source_analyst_decisions": 48
+    },
+    "hop": {
+      "panels": 192,
+      "worlds": 2172,
+      "increasing": 120,
+      "mean": {
+        "complete": 0.17317708333333334,
+        "star": 0.333984375,
+        "directed_cycle": 0.294921875
+      },
+      "refuted_cycle_greater": true
+    }
+  },
+  "f3": {
+    "denominator": 768,
+    "counts": [
+      25,
+      174,
+      636
+    ],
+    "unresolved_counts": [
+      149,
+      462,
+      132
+    ],
+    "release_axes": [
+      "A",
+      "B",
+      "M"
+    ],
+    "release_identification": [
+      [
+        652,
+        646,
+        34
+      ],
+      [
+        705,
+        693,
+        34
+      ],
+      [
+        732,
+        691,
+        34
+      ]
+    ],
+    "structured_identification": [
+      [
+        646,
+        636
+      ],
+      [
+        603,
+        498
+      ],
+      [
+        744,
+        700
+      ]
+    ]
+  },
+  "f4": {
+    "geometry": {
+      "denominator": 129,
+      "counts": [
+        [
+          110,
+          119
+        ],
+        [
+          96,
+          124
+        ],
+        [
+          95,
+          121
+        ]
+      ],
+      "opposite_M": 5
+    },
+    "placement": {
+      "denominator": 384,
+      "clustered": {
+        "coverage": 0.4041771190597578,
+        "multi_source_overlap": 0.6402527720370431,
+        "worst_source_loss_retention": 0.6933192815911929
+      },
+      "dispersed": {
+        "coverage": 0.4454058265058117,
+        "multi_source_overlap": 0.07785919158710324,
+        "worst_source_loss_retention": 0.26414472253441
+      },
+      "tradeoff": 280
+    },
+    "dormant": {
+      "system_id": "S11_9x5_gap",
+      "G_mask": 2138792820255,
+      "G_count": 29,
+      "truth_multiplicity": 2,
+      "W1_same_G_parameter_worlds": 36,
+      "current_bam_state_classes": 1,
+      "climate_shift_exact_map_classes": 2,
+      "climate_shift_binary_classes": 2,
+      "binary_values": [
+        false,
+        true
+      ]
+    }
+  },
+  "f5": {
+    "schedule": {
+      "demand_vectors": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "time_total": 4,
+      "first_window_bounds": [
+        1,
+        3
+      ],
+      "possible": "1",
+      "adaptive": "3/2",
+      "fixed": "3"
+    },
+    "topology": {
+      "nodes": 14,
+      "chain_critical": 12,
+      "star_critical": 0,
+      "chain_retained": 0.538,
+      "star_retained": 1
+    },
+    "cuts": {
+      "possible": 256,
+      "min_size": [
+        152,
+        62,
+        10
+      ],
+      "uncuttable": 32
+    },
+    "repair": {
+      "eligible": 20,
+      "greater": 18,
+      "equal": 2,
+      "intact_infeasible": 460,
+      "total": 480
+    },
+    "cost": {
+      "sites": 96,
+      "possible": 2,
+      "robust": 14
+    }
+  },
+  "f6": {
+    "transformations": [
+      "Climate shift",
+      "Biotic stress",
+      "Barrier restoration"
+    ],
+    "present_state_resolvable": [
+      122,
+      270,
+      58
+    ],
+    "present_state_insufficient": [
+      10,
+      0,
+      10
+    ],
+    "parameter_maxima": [
+      1,
+      2,
+      2
+    ],
+    "full_parameter_burden": {
+      "1": 2,
+      "2": 13,
+      "3": 59,
+      "4": 180,
+      "5": 233,
+      "6": 223,
+      "7": 58
+    },
+    "full_parameter_median": 5,
+    "full_parameter_max": 7,
+    "joint_interaction": 51,
+    "joint_calibration": 9,
+    "assay_risk": {
+      "unresolved": 67,
+      "exact": 0,
+      "risk": 67,
+      "calibration_saving": 0,
+      "threshold": 0.05
+    },
+    "cutoff": {
+      "uncertain": 126,
+      "random": [
+        105,
+        6
+      ],
+      "confluence": [
+        8,
+        8
+      ]
+    }
+  }
+}
