@@ -23,10 +23,13 @@ function buildFiguresV2(d){
  s+=dot(170,180,17,blue)+dot(182,180,11,teal)+txt(176,153,"A, B",19,{anchor:"middle",bold:true})+dot(460,180,16,gold)+txt(460,153,"X",19,{anchor:"middle",bold:true})+line(200,180,436,180,gray,2,"5 5")+txt(318,204,"Large intermediate gap",16,{anchor:"middle"});
  s+=node(690,180,"A",blue)+node(895,180,"X",gold)+node(1095,180,"B",teal)+arr(712,180,873,180)+arr(917,180,1073,180)+txt(790,152,"Transition 1",17,{anchor:"middle"})+txt(995,152,"Transition 2",17,{anchor:"middle"})+note(645,249,"Local viability is not route feasibility.");
  s+=title(25,310,"b  One observation-conditioned framework, distinct outputs");
- const b=[["Positive evidence","Fixed source and rules"],["Feasible worlds","Whole-world compatibility"],["Minimum requirements","Joint Pareto boundary"],["Target projections","Future, history, actions"]];
- b.forEach(([a,c],i)=>{let x=25+i*294;s+=rect(x,335,265,96,i===2?"#E0F0EA":pale,i===2?teal:light)+txt(x+132.5,371,a,20,{anchor:"middle",bold:true})+txt(x+132.5,400,c,16,{anchor:"middle",fill:gray});if(i<3)s+=arr(x+270,383,x+287,383);});
- s+=note(25,470,"Schematic only: compatibility does not identify a historical route or an occupancy probability.");
- out["figure_1.svg"]=svg(1200,500,"Environmental geometry and joint inference",s);
+ s+=rect(25,371,245,90,pale,light)+txt(147,405,"Positive evidence",20,{anchor:"middle",bold:true})+txt(147,433,"Fixed source and rules",16,{anchor:"middle",fill:gray});
+ s+=arr(276,416,327,416)+rect(335,371,290,90,pale,light)+txt(480,405,"Feasible worlds",20,{anchor:"middle",bold:true})+txt(480,433,"Whole-world compatibility",16,{anchor:"middle",fill:gray});
+ s+=arr(631,416,755,362)+arr(631,416,755,470);
+ s+=rect(765,325,407,75,"#E0F0EA",teal)+txt(968,354,"Minimum requirements",20,{anchor:"middle",bold:true})+txt(968,381,"Joint Pareto boundary",16,{anchor:"middle",fill:gray});
+ s+=rect(765,432,407,75,pale,light)+txt(968,461,"Target projections",20,{anchor:"middle",bold:true})+txt(968,488,"Future, history, actions",16,{anchor:"middle",fill:gray});
+ s+=note(25,547,"Schematic only: compatibility does not identify a historical route or an occupancy probability.");
+ out["figure_1.svg"]=svg(1200,570,"Environmental geometry and joint inference",s);
  }
  {
  let s=title(25,36,"a  Minimum required relaxation: joint, non-dominated increments")+note(25,65,"Baseline: 10 km geographic step, 1 environmental unit, barrier permission 0.");
