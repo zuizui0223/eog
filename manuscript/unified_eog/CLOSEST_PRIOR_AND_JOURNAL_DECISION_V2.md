@@ -2,7 +2,7 @@
 
 ## Status and boundary
 
-V2 figures/reproduction and full package workflows passed at e6f2784022230c241790111d3665d5cdbe76ece0 (3/3 workflows, including Unified EOG V2 figure audit run 46835664169). The rendered preview artifact 15581644248 exists. That verifies replay and rendering, not a human visual editorial pass. V2.1 updates literature positioning and clarifies frontier versus full-family projection; original source values and six SVGs are unchanged. The new argument in atlas S2.1 is a direct finite-set consequence and constructive editorial illustration, not new ecological scoring. No new biological data, no EOG-WF endpoint and no main merge.
+V2 figures/reproduction and full package workflows passed at e6f2784022230c241790111d3665d5cdbe76ece0 (3/3 workflows, including Unified EOG V2 figure audit run 46835664169). The rendered preview artifact 15581644248 exists. That verifies replay and rendering, not a human visual editorial pass. V2.1 updates literature positioning and clarifies frontier versus full-family projection; original source values and six SVGs are unchanged. Beale et al. (2014; https://doi.org/10.1111/2041-210X.12174) and Kervellec et al. (2024) are explicitly cited as statistical process-model precedents. The new argument in atlas S2.1 is a direct finite-set consequence and constructive editorial illustration, not new ecological scoring. No new biological data, no EOG-WF endpoint and no main merge.
 
 ## Search scope
 
