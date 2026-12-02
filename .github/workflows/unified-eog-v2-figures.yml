@@ -1,0 +1,37 @@
+name: Unified EOG V2 figure audit
+on:
+  pull_request:
+    paths:
+      - "manuscript/unified_eog/**"
+      - ".github/workflows/unified-eog-v2-figures.yml"
+permissions:
+  contents: read
+jobs:
+  replay-and-render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Reconstruct V2 figure inputs and exact SVGs
+        run: |
+          node manuscript/unified_eog/extract_figure_data_v2.mjs --check
+          node manuscript/unified_eog/build_figures_v2.mjs --check
+          python manuscript/unified_eog/schedule_reference.py > /tmp/schedule_reference.json
+          python -c 'import json; assert json.load(open("/tmp/schedule_reference.json")) == json.load(open("manuscript/unified_eog/schedule_reference_result.json"))'
+      - name: Install figure-render dependencies
+        run: python -m pip install --disable-pip-version-check CairoSVG==2.7.1 Pillow==11.3.0
+      - name: Render review contact sheet
+        run: python manuscript/unified_eog/render_figures_v2.py --out build/unified_eog_v2_preview
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unified-eog-v2-figure-preview
+          path: build/unified_eog_v2_preview/
+          retention-days: 30

@@ -17,7 +17,8 @@
     "neon_small_mammal_continuity",
     "paper_ready",
     "result_tables",
-    "submission"
+    "submission",
+    "unified_eog"
   ],
   "legacy_redirect_only": {
     "manuscript/neon_metacommunity_redundancy": "https://github.com/zuizui0223/neon",

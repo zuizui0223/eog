@@ -1,0 +1,15 @@
+{
+  "schema": "eog.continuous_schedule_theory.v1",
+  "status": "FROZEN_BEFORE_EXACT_CALCULATION",
+  "base_sha": "e4fe5b31605ec6846e0e8a8c4145b1c7e9d17505",
+  "archived_case_study": "PR #766 head d39c1724c493da0fd23b21aeac8bd312a9d4c473, CI 7/7; preserved, no new individual-study reanalysis",
+  "scope": "Finite path-demand frontier, continuous positive time windows under fixed total time and box constraints. Exact rational theory and constructive witnesses, not empirical frequency or new mathematical algorithm novelty claim.",
+  "estimands": [
+    "possible capacity min_w min_d max_i d_i/w_i",
+    "world-adaptive robust capacity max_w min_d max_i d_i/w_i",
+    "precommitted path capacity min_d max_w max_i d_i/w_i"
+  ],
+  "theorem": "For each assignment f from demand vectors to a bottleneck coordinate, c_i=min assigned d_i, absent=unconstrained. Max over w of min_i c_i/w_i equals min of c_i/l_i and all subset bounds sum_{i in S} c_i/(T-sum_{i notin S}u_i) with positive denominator. Max over assignments is adaptive robust value; return rational witness. Possible value via fixed-demand upper rate feasibility or direct formula. Fixed path uses coordinatewise attainable minima.",
+  "validation": "Exactly execute 2-window example demands (1,3),(3,1), l=(1,1),u=(3,3),T=4; exact worst 3/2, possible 1, fixed 3, coverage at v=5/4 exactly 3/5 of feasible duration line. Positive-demand epsilon family eps=1/4,1/10,1/100,1/1000 (T=1; demands (eps,1-eps),(1-eps,eps); l=eps,u=1-eps), expected adaptive 2(1-eps), fixed (1-eps)/eps, ratio 1/(2eps). Two-window independent exact breakpoint oracle (all equality intersections for coordinate ratios and endpoints), cross-check all witnesses. Three-window case d=(1,4,1),(4,1,1),(1,1,4), l=(1,1,1),u=(4,4,4),T=6; vertices all pass at1, interior (2,2,2) requires2; independent exact rational arrangement vertex oracle in 2D. Degenerate fixed schedule and zero-demand boundaries. No random benchmark or pseudo-replicate frequency.",
+  "limits": "No global macro result, no individual study response, no EOG-WF endpoint; fixed graph and demand family, perfect schedule knowledge allowed for adaptive paths, not an online policy. Strictly positive minimum durations; zero duration case outside theorem. Exponential reference method, no scalability claim. Draft branch from #765 separates methods from archived #766; no merge."
+}

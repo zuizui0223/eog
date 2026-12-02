@@ -1,0 +1,127 @@
+{
+  "scope": "Exact constructed theory witnesses, no empirical frequency or biology.",
+  "cases": [
+    {
+      "name": "interior_worst_2",
+      "possible": "1",
+      "adaptive": "3/2",
+      "fixed": "3",
+      "worst_schedule": [
+        "2",
+        "2"
+      ],
+      "oracle_vertices": 3,
+      "ratio_fixed_adaptive": "2",
+      "coverage_at_5_over_4": "3/5",
+      "feasible_w1_intervals": [
+        [
+          "1",
+          "8/5"
+        ],
+        [
+          "12/5",
+          "3"
+        ]
+      ]
+    },
+    {
+      "name": "epsilon_1/4",
+      "possible": "1",
+      "adaptive": "3/2",
+      "fixed": "3",
+      "worst_schedule": [
+        "1/2",
+        "1/2"
+      ],
+      "oracle_vertices": 3,
+      "ratio_fixed_adaptive": "2"
+    },
+    {
+      "name": "epsilon_1/10",
+      "possible": "1",
+      "adaptive": "9/5",
+      "fixed": "9",
+      "worst_schedule": [
+        "1/2",
+        "1/2"
+      ],
+      "oracle_vertices": 3,
+      "ratio_fixed_adaptive": "5"
+    },
+    {
+      "name": "epsilon_1/100",
+      "possible": "1",
+      "adaptive": "99/50",
+      "fixed": "99",
+      "worst_schedule": [
+        "1/2",
+        "1/2"
+      ],
+      "oracle_vertices": 3,
+      "ratio_fixed_adaptive": "50"
+    },
+    {
+      "name": "epsilon_1/1000",
+      "possible": "1",
+      "adaptive": "999/500",
+      "fixed": "999",
+      "worst_schedule": [
+        "1/2",
+        "1/2"
+      ],
+      "oracle_vertices": 3,
+      "ratio_fixed_adaptive": "500"
+    },
+    {
+      "name": "interior_worst_3",
+      "possible": "1",
+      "adaptive": "2",
+      "fixed": "4",
+      "worst_schedule": [
+        "2",
+        "2",
+        "2"
+      ],
+      "oracle_vertices": 7,
+      "ratio_fixed_adaptive": "2"
+    },
+    {
+      "name": "fixed_schedule",
+      "possible": "3/2",
+      "adaptive": "3/2",
+      "fixed": "3/2",
+      "worst_schedule": [
+        "2",
+        "2"
+      ],
+      "oracle_vertices": 1,
+      "ratio_fixed_adaptive": "1"
+    },
+    {
+      "name": "zero_demand_path",
+      "possible": "0",
+      "adaptive": "0",
+      "fixed": "0",
+      "worst_schedule": [
+        "3",
+        "1"
+      ],
+      "oracle_vertices": 3,
+      "ratio_fixed_adaptive": null
+    },
+    {
+      "name": "partial_zero",
+      "possible": "10/9",
+      "adaptive": "2",
+      "fixed": "10",
+      "worst_schedule": [
+        "1/2",
+        "1/2"
+      ],
+      "oracle_vertices": 3,
+      "ratio_fixed_adaptive": "5"
+    }
+  ],
+  "independent_arrangement_checks": 18,
+  "mismatches": 0
+}

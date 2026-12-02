@@ -1,0 +1,147 @@
+{
+  "schema": "eog.unified_editorial_audit.v2.1",
+  "status": "THEORY_POSITIONING_REVISED_REVIEW_PACKAGE_PENDING",
+  "base_before_editorial": "e6f2784022230c241790111d3665d5cdbe76ece0",
+  "parent": "be5476b7151bc1e4f78da9a86bce8412d73e0b7b",
+  "prior_full_ci": "3/3 successful",
+  "figures": "unchanged from validated V2",
+  "main_words_whitespace": 5107,
+  "abstract_words_whitespace": 235,
+  "reference_count": 21,
+  "reference_to_text_presence_check": [
+    {
+      "author": "Atkinson",
+      "year": "1974",
+      "cited": true
+    },
+    {
+      "author": "Beale",
+      "year": "2014",
+      "cited": true
+    },
+    {
+      "author": "Ben-Tal",
+      "year": "2004",
+      "cited": true
+    },
+    {
+      "author": "Beven",
+      "year": "2001",
+      "cited": true
+    },
+    {
+      "author": "Elith",
+      "year": "2009",
+      "cited": true
+    },
+    {
+      "author": "Gorski",
+      "year": "2012",
+      "cited": true
+    },
+    {
+      "author": "Haider",
+      "year": "2018",
+      "cited": true
+    },
+    {
+      "author": "Hall",
+      "year": "2018",
+      "cited": true
+    },
+    {
+      "author": "Holme",
+      "year": "2012",
+      "cited": true
+    },
+    {
+      "author": "Kalouptsidi",
+      "year": "2020",
+      "cited": true
+    },
+    {
+      "author": "Keitt",
+      "year": "1997",
+      "cited": true
+    },
+    {
+      "author": "Kempe",
+      "year": "2002",
+      "cited": true
+    },
+    {
+      "author": "Kervellec",
+      "year": "2024",
+      "cited": true
+    },
+    {
+      "author": "Masten",
+      "year": "2021",
+      "cited": true
+    },
+    {
+      "author": "Simpson",
+      "year": "2024",
+      "cited": true
+    },
+    {
+      "author": "Soberón",
+      "year": "2009",
+      "cited": true
+    },
+    {
+      "author": "Soberón",
+      "year": "2023",
+      "cited": true
+    },
+    {
+      "author": "Soberón",
+      "year": "2005",
+      "cited": true
+    },
+    {
+      "author": "Van Moorter",
+      "year": "2023",
+      "cited": true
+    },
+    {
+      "author": "Yanco",
+      "year": "2020",
+      "cited": true
+    },
+    {
+      "author": "Zeigler",
+      "year": "2014",
+      "cited": true
+    }
+  ],
+  "reference_check_limit": "Author/year co-occurrence check; not a complete bidirectional reference metadata audit",
+  "frontier_witness_replay": {
+    "fixed_hypothesis": {
+      "minimum_targets": [
+        false,
+        false
+      ],
+      "full_targets": [
+        false,
+        false,
+        true
+      ]
+    },
+    "pooled": {
+      "global_minimum": 1,
+      "frontier_robust": true,
+      "full_robust": false
+    },
+    "scope": "Constructive logical verification only; no new empirical or generator panel"
+  },
+  "journal": "Journal of Biogeography — Research Article (theory)",
+  "alternative": "The American Naturalist — Major Article",
+  "remaining": [
+    "Visual inspection of rendered figures",
+    "Full reference metadata and citation audit",
+    "Anonymized reproduction bundle covering unified scope",
+    "Author metadata and disclosures",
+    "Explicit author approval before external submission"
+  ]
+}

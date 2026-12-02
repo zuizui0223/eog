@@ -1,0 +1,228 @@
+{
+  "schema": "eog.unified_eog_figure_data.v1",
+  "source_note": "All quantities reproduced from frozen source receipts; no new scoring. F2–4 and F6 share deterministic truth cases. F5 topology and schedule are constructed examples.",
+  "sources": [
+    {
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "path": "validation/known_truth_bam_v3/result_summary_v3.json",
+      "blob_sha": "a77ed32f40610e1e51567347a7e8fe3e572449d6"
+    },
+    {
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "path": "validation/bam_counterfactual_identifiability_v1/result_summary_v1.json",
+      "blob_sha": "90e59063f106b2411a18d31a52f3628b6c958594"
+    },
+    {
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "path": "validation/bam_ecological_expansion_margin_v1/result_summary_v1.json",
+      "blob_sha": "f45c5b6206c2bbe34f99ae206dc9ac6377fe7aa5"
+    },
+    {
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "path": "validation/bam_structured_counterfactuals_v1/result_summary_v1.json",
+      "blob_sha": "74172dbcc9359172617d5ef62e43f4e889e10595"
+    },
+    {
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "path": "validation/bam_future_target_evidence_v1/result_summary_v1.json",
+      "blob_sha": "34f4da0fd7f93957a0e1d4554b4503a7189c4437"
+    },
+    {
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "path": "validation/independent_stochastic_temporal_v3_2/result_summary_v3_2.json",
+      "blob_sha": "857d36a13d296f3c1a777878d3920f690962ff79"
+    },
+    {
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "path": "validation/restrictiveness_ambiguity_v3_1/audit_summary_v3_1.json",
+      "blob_sha": "149b391bf87b37070b16002e250476db9193f4bf"
+    },
+    {
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "path": "validation/bam_joint_uncertainty_lattice_v1/result_summary_v1.json",
+      "blob_sha": "c197cb298b1d20fd410a5abf7634b5784f904f64"
+    },
+    {
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "path": "docs/eog_original_idea_marginal_topology_v10_result.md",
+      "blob_sha": "15c21a6df88f76d84165e430f8d7b60832717ae0"
+    },
+    {
+      "ref": "82ca3e5e12c36f82c8c366ea141c05ac947426ec",
+      "path": "validation/continuous_schedule_theory_v1/result.json",
+      "blob_sha": "16eaad3f325797f6edf566ccdeca52623fd9efe6"
+    }
+  ],
+  "f2": {
+    "denominator": 768,
+    "stage_counts": [
+      0,
+      25,
+      159,
+      275,
+      565,
+      768,
+      768
+    ],
+    "stages": [
+      "Positive support",
+      "Complete G",
+      "Arrival timing",
+      "Direct A",
+      "Direct B",
+      "Direct M",
+      "Full arrival state"
+    ],
+    "temporal_strict_gain": 256,
+    "stochastic_runs": 384,
+    "nested_support_pairs": 304
+  },
+  "f3": {
+    "denominator": 768,
+    "counts": [
+      25,
+      174,
+      636
+    ],
+    "unresolved_counts": [
+      149,
+      462,
+      132
+    ]
+  },
+  "f4": {
+    "release_axes": [
+      "A",
+      "B",
+      "M"
+    ],
+    "release_identification": [
+      [
+        652,
+        646,
+        34
+      ],
+      [
+        705,
+        693,
+        34
+      ],
+      [
+        732,
+        691,
+        34
+      ]
+    ],
+    "transformations": [
+      "Climate shift",
+      "Biotic stress",
+      "Barrier restoration"
+    ],
+    "structured_identification": [
+      [
+        646,
+        636
+      ],
+      [
+        603,
+        498
+      ],
+      [
+        744,
+        700
+      ]
+    ],
+    "structured_exact_map_identification": [
+      [
+        622,
+        610
+      ],
+      [
+        558,
+        442
+      ],
+      [
+        604,
+        604
+      ]
+    ],
+    "dormant": {
+      "system_id": "S11_9x5_gap",
+      "G_mask": 2138792820255,
+      "G_count": 29,
+      "truth_multiplicity": 2,
+      "W1_same_G_parameter_worlds": 36,
+      "current_bam_state_classes": 1,
+      "climate_shift_exact_map_classes": 2,
+      "climate_shift_binary_classes": 2,
+      "binary_values": [
+        false,
+        true
+      ]
+    }
+  },
+  "f5": {
+    "topology": {
+      "nodes": 14,
+      "chain_critical": 12,
+      "star_critical": 0,
+      "chain_retained": 0.538,
+      "star_retained": 1
+    },
+    "schedule": {
+      "demand_vectors": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "time_total": 4,
+      "first_window_bounds": [
+        1,
+        3
+      ],
+      "possible": "1",
+      "adaptive": "3/2",
+      "fixed": "3"
+    }
+  },
+  "f6": {
+    "transformations": [
+      "Climate shift",
+      "Biotic stress",
+      "Barrier restoration"
+    ],
+    "present_state_resolvable": [
+      122,
+      270,
+      58
+    ],
+    "present_state_insufficient": [
+      10,
+      0,
+      10
+    ],
+    "parameter_maxima": [
+      1,
+      2,
+      2
+    ],
+    "full_parameter_burden": {
+      "1": 2,
+      "2": 13,
+      "3": 59,
+      "4": 180,
+      "5": 233,
+      "6": 223,
+      "7": 58
+    },
+    "full_parameter_median": 5,
+    "full_parameter_max": 7,
+    "joint_interaction": 51,
+    "joint_calibration": 9
+  }
+}

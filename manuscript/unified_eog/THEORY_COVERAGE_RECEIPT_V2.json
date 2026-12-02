@@ -1,0 +1,312 @@
+{
+  "schema": "eog.unified_theory_coverage_audit.v2",
+  "status": "V2_DRAFT_AND_ATLAS_WRITTEN_NOT_SUBMISSION_READY",
+  "v1_baseline": "d7800731e9eebe23bacd4b19ea4b3c441d90554b",
+  "theory_families": 25,
+  "source_path_pins_verified": 54,
+  "sources": [
+    {
+      "path": "docs/bam_counterfactual_identifiability_v1_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "ea07459d29a723bfd4810bbb8a56305982afbb71"
+    },
+    {
+      "path": "docs/bam_decision_robustness_margin_v1.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "68fe114dcc0aa07213b2bdd1b5b70ed92107be88"
+    },
+    {
+      "path": "docs/bam_ecological_expansion_margin_v1_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "f898f5e67cba48e0a03d0481b017734c22eb1bf0"
+    },
+    {
+      "path": "docs/bam_future_target_evidence_v1_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "529e995424ea9f5f39681b1710b5926c16107488"
+    },
+    {
+      "path": "docs/bam_geometry_768_v1.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "344b493c24f6139fcfb7af8dfa90c286f4269dd5"
+    },
+    {
+      "path": "docs/bam_geometry_response_envelopes_v1.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "b70541737c650a9966cf6d7c4166b2bc9d86b159"
+    },
+    {
+      "path": "docs/bam_joint_uncertainty_lattice_v1_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "67c169251ccea18f7e60b2c8124891ca2f07b9d3"
+    },
+    {
+      "path": "docs/bam_stochastic_assay_risk_v1_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "664f400749d14980147e84dd7c90341b8505bf99"
+    },
+    {
+      "path": "docs/bam_structured_counterfactuals_v1_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "2fc791a926e114643a2e578f1b2fded063a52d35"
+    },
+    {
+      "path": "docs/eog_distributional_history_mainline_v1.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "3b5a4f60ad72fbf4b35200e6e34bc3b1d1b873b7"
+    },
+    {
+      "path": "docs/eog_original_idea_analyst_worlds_v3_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "080cca2a8dbc483f343fb2849b27ba1d0368f558"
+    },
+    {
+      "path": "docs/eog_original_idea_cost_aware_adaptive_v15_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "d7aea85582bb54e3bf7540a8b5364ff04971b0d9"
+    },
+    {
+      "path": "docs/eog_original_idea_cost_information_value_v17_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "e35fbfb3aa9d1873bd49c130f82e8f6ddd4525ea"
+    },
+    {
+      "path": "docs/eog_original_idea_cost_uncertain_policy_v16_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "b4a58d4ea0395ee1d6b6bd72cba1de8e720c6e98"
+    },
+    {
+      "path": "docs/eog_original_idea_directed_temporal_flow_v5_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "287ae02361a83f1f9de9c98921dedfd0e9c32df9"
+    },
+    {
+      "path": "docs/eog_original_idea_future_proof_evidence_v9_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "6abd54f862d67408f2aacfd512ed0ef857cb8c75"
+    },
+    {
+      "path": "docs/eog_original_idea_history_to_state_process_family_v26_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "349e59fae03d467ab1c3cc386eab1d50b1df0cf0"
+    },
+    {
+      "path": "docs/eog_original_idea_marginal_topology_v10_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "15c21a6df88f76d84165e430f8d7b60832717ae0"
+    },
+    {
+      "path": "docs/eog_original_idea_provenance_observability_v23_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "701de5ae29e8dd4e614bf04edd5f57c0d08252d7"
+    },
+    {
+      "path": "docs/eog_original_idea_random_relational_v14_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "ff33b5218bce70227628fe792001d60038ead49d"
+    },
+    {
+      "path": "docs/eog_original_idea_random_topology_v12_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "2aae856b335ae48d88e6ef0affc6b7ec89d1e99a"
+    },
+    {
+      "path": "docs/eog_original_idea_source_history_memory_v21_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "ff332f65ec0a22e46ed243f0b5a47e01fd07e930"
+    },
+    {
+      "path": "docs/eog_original_idea_source_placement_v18_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "e94fb0c8b9f1a2b609eb8832889de73f0b9846c0"
+    },
+    {
+      "path": "docs/eog_original_idea_target_aware_evidence_planning_v7_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "7c2dc18c45d6f835a4f318d2f5712eccbf056858"
+    },
+    {
+      "path": "docs/eog_original_idea_virtual_worlds_v1_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "3023140f573c01f3374eb8408ffa2d8b9b7891e4"
+    },
+    {
+      "path": "docs/eog_original_idea_virtual_worlds_v2_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "341ac38657b08fdde8bd0cd30570aab4a0827a38"
+    },
+    {
+      "path": "docs/eog_provenance_placement_multiseed_v40.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "d862b751e1cbbdce5e94783a6d1d788c3bc0517b"
+    },
+    {
+      "path": "docs/eog_source_opportunity_vs_target_diagnosticity_v45.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "3d76ab70dbf2986524fe06615ae72bc2e7178f6e"
+    },
+    {
+      "path": "docs/eog_v3_joint_world_engine.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "7d9cb4c9f28460f35a9d876c11ef6802f060482e"
+    },
+    {
+      "path": "docs/eog_virtual_world_ecology_synthesis_v1.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "9d4a29bb6032ede08d047b1c4319294ccabcc135"
+    },
+    {
+      "path": "docs/glanville_latent_source_audit_v1_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "afb20515ae7a2b838705bc44a2b81406e88ebc56"
+    },
+    {
+      "path": "docs/glanville_minrelax_exception_budget_v1_result.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "358c8c49a5068c017ccf02e6562037b2a3ac934f"
+    },
+    {
+      "path": "docs/known_truth_development_mainline.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "9a5af2c6141e732062638772b7cb289d96e56d2e"
+    },
+    {
+      "path": "docs/occurrence_conditioned_minrelax_v1.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "5951d7dd8dc470c9e583f682175493194fadd4d8"
+    },
+    {
+      "path": "docs/occurrence_conditioned_source_analyst_v2.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "8a67687d9ca6694b0e471afe914f65c8e62d0c71"
+    },
+    {
+      "path": "docs/occurrence_conditioned_source_minrelax_v2.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "5e321075d676114b6214f70fb9b25714965d2aff"
+    },
+    {
+      "path": "docs/occurrence_conditioned_source_minrelax_v3.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "b4521e7534af6ff2066eda216906e29e2232c219"
+    },
+    {
+      "path": "docs/occurrence_conditioned_source_minrelax_v4.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "a589545f5a65c5058adbe1d797ceee680d598220"
+    },
+    {
+      "path": "docs/result_inventory/MATHEMATICAL_AND_KNOWN_TRUTH.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "aa13a5ba5107265e244ceb2f8d43aeffc1d2a837"
+    },
+    {
+      "path": "docs/result_inventory/MATHEMATICAL_DEEP_AUDIT_20261120.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "71ce1b998bc1e834a5e5b3e0d6926711729e9a36"
+    },
+    {
+      "path": "docs/result_inventory/MINIMUM_REQUIRED_RELAXATION_AUDIT_20261120.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "8f230a78a20ac0552dbd2e681fb2f62e9f8f21df"
+    },
+    {
+      "path": "docs/support_topology_stress_results.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "1815f1207ccf1a87c9c7a97ae3791619e809d6b1"
+    },
+    {
+      "path": "docs/temporal_path_quantifier_certificate_20261122.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "888d3ed5aa72b118f89ab47020539d177a54be18"
+    },
+    {
+      "path": "docs/tern_known_origin_geographic_minrelax_v1.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "8e17d1a97aebae7255eed82da88657b421392460"
+    },
+    {
+      "path": "docs/world_coherent_reachability_boundary_20261122.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "c2e6d89a7ae5f3c34178733c4446937bde59b6e5"
+    },
+    {
+      "path": "docs/world_path_quantifier_certificate_20261122.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "da9aa093ad2aa87b9edff6a002d9efa27554bdc8"
+    },
+    {
+      "path": "docs/world_survival_identifiability_boundary.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "421bcfd5a1ee954e4c567c9eebe279db36652149"
+    },
+    {
+      "path": "manuscript/bam_identifiability/MANUSCRIPT_DRAFT_V4_JBI.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "54ddc7449b34ac779cb42e4ba75b16ea925b0a20"
+    },
+    {
+      "path": "validation/continuous_schedule_theory_v1/README.md",
+      "ref": "82ca3e5e12c36f82c8c366ea141c05ac947426ec",
+      "git_blob": "26d8d27ba56d80854124d2c712f258b440b35382"
+    },
+    {
+      "path": "validation/temporal_corridor_mckee2024/POST_STOP_GLOBAL_TIME_WINDOW_COHERENCE_20261124.md",
+      "ref": "39bf420cc83465165678c2f202b11ba8ea250e6d",
+      "git_blob": "e1b945cd92b983a8ad7a2dbf7727596e43b55858"
+    },
+    {
+      "path": "validation/temporal_landscape_antichain_v6/SYNTHESIS_V1_V6.md",
+      "ref": "82ca3e5e12c36f82c8c366ea141c05ac947426ec",
+      "git_blob": "498c8e30101c1e4c7b89a459aaf4c5712b984b0a"
+    },
+    {
+      "path": "validation/temporal_landscape_mincost_v7/README.md",
+      "ref": "82ca3e5e12c36f82c8c366ea141c05ac947426ec",
+      "git_blob": "5863d4332f5dc5a4724cf1bc605c7da5678f664b"
+    },
+    {
+      "path": "validation/temporal_landscape_minimal_cuts_v4/README.md",
+      "ref": "82ca3e5e12c36f82c8c366ea141c05ac947426ec",
+      "git_blob": "2e82e52e62967d557be6e2681a008cbf2aa06e21"
+    },
+    {
+      "path": "validation/temporal_landscape_restoration_v5/README.md",
+      "ref": "82ca3e5e12c36f82c8c366ea141c05ac947426ec",
+      "git_blob": "779f196c188a896e1da78ebaf4c64f7306fbeddd"
+    }
+  ],
+  "documents": [
+    {
+      "path": "manuscript/unified_eog/THEORY_COVERAGE_AUDIT_V2.md",
+      "git_blob": "373724b699c5f537e4467ff075a34d90d369ec28"
+    },
+    {
+      "path": "manuscript/unified_eog/MANUSCRIPT_SPINE_V2.md",
+      "git_blob": "b08f4592d80682b54a311dc8091fa72b827ce8d8"
+    },
+    {
+      "path": "manuscript/unified_eog/MANUSCRIPT_V2_JBI.md",
+      "git_blob": "c8f9cb43d01d32901aa24259cad8c97e4cb25294"
+    },
+    {
+      "path": "manuscript/unified_eog/SUPPORTING_THEORY_ATLAS_V2.md",
+      "git_blob": "07ceb9ca223120639131c084bd771c47d4fb6c7e"
+    }
+  ],
+  "word_count_whitespace": {
+    "abstract": 235,
+    "main_text": 4547
+  },
+  "scope": "Canonical inventory and later temporal stack coverage audit. Source-path existence and pinned blobs, not complete numerical replay of all historical experiments.",
+  "remaining": [
+    "Rebuild six V2 figures; V1 figures remain archival",
+    "Audit full atlas and V2 manuscript against all source numbers and closest prior work",
+    "Reconstruct and test new anonymised review archive",
+    "Confirm authorship and submission approval"
+  ],
+  "new_experiments": 0,
+  "raw_response_access": 0,
+  "eogwf": "unchanged 3/31/3",
+  "main_merge": false
+}
